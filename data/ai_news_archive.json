@@ -1,7 +1,72 @@
 {
   "version": 1,
-  "updated_at": "2026-11-27T21:36:58.235686+00:00",
+  "updated_at": "2026-11-28T20:32:46.797688+00:00",
   "articles": [
+    {
+      "path": "news/2026/11/28/google-deepmind-s-humanity-s-first-exam-shows-top-ai-models-still-fail-simple-ever.html",
+      "created_at": "2026-11-28T20:32:46.797688+00:00",
+      "source": {
+        "title": "Google Deepmind's \"Humanity's First Exam\" shows top AI models still fail simple everyday tasks under repeated runs",
+        "url": "https://the-decoder.com/google-deepminds-humanitys-first-exam-shows-top-ai-models-still-fail-simple-everyday-tasks-under-repeated-runs/",
+        "source": "The Decoder",
+        "published_at": "2026-11-28T11:12:30+00:00",
+        "display_date": "Nov 28, 2026",
+        "category": "Models & LLMs",
+        "description": "Google Deepmind tests the reliability of 18 AI models with \"Humanity's First Exam.\" Top models solve nearly every task family at least once, but even leaders like OpenAI's GPT-6.2 Astra stumble when asked for 16 straight correct answers. Visual perception accounts for 73 percent of errors, and more compute time doesn't fix the problem. The article Google Deepmind's \"Humanity's First Exam\" shows top AI models still fail simple everyday tasks under repeated runs appeared first on The Decoder .",
+        "related": {
+          "title": "Evaluate Pinecone for this workflow",
+          "url": "partner-offers/pinecone-vector-database.html",
+          "offer_id": "pinecone"
+        }
+      },
+      "article": {
+        "headline": "AI Models Struggle with Repeated Tasks Despite Advanced Capabilities",
+        "summary": "Google Deepmind's 'Humanity's First Exam' reveals that even top AI models fail simple tasks when tested repeatedly, highlighting reliability issues in AI performance.",
+        "facts": [
+          {
+            "statement": "Top AI models can solve most tasks at least once but fail under repeated runs.",
+            "evidence": "no model stays error-free across all repeated runs and variations"
+          },
+          {
+            "statement": "Visual perception is a major source of errors in AI models.",
+            "evidence": "visual perception accounts for 73 percent of errors"
+          },
+          {
+            "statement": "More compute time does not resolve AI reliability issues.",
+            "evidence": "more compute time doesn't fix the problem"
+          }
+        ],
+        "why_it_matters": "The findings highlight a critical flaw in current AI systems: they may excel at individual tasks but struggle with consistency and reliability under repeated use. This has significant implications for real-world applications where AI is expected to perform reliably over time, such as in healthcare, finance, or autonomous systems.",
+        "elephant_take": "🐘 鼋AI models are like humans who can solve a puzzle once but forget the rules after a few tries. The 'Humanity's First Exam' shows that even top models have trouble with repeated tasks, suggesting a need for better reliability testing in AI development.",
+        "caveat": "The study focuses on specific task families and may not reflect broader AI capabilities.",
+        "who_should_care": [
+          "AI developers",
+          "Researchers",
+          "Industry leaders"
+        ],
+        "what_to_do": [
+          "Improve reliability testing for AI models",
+          "Focus on consistent performance in real-world applications",
+          "Invest in better error correction mechanisms"
+        ],
+        "sensitive": false
+      },
+      "quality": {
+        "approved": true,
+        "score": 95,
+        "issues": []
+      },
+      "links": {
+        "guide_url": "search-intent/pinecone-vector-database-pricing.html",
+        "guide_title": "Open the practical buyer guide",
+        "comparison_url": "comparison-lab.html",
+        "comparison_title": "Compare the strongest alternatives",
+        "review_url": "partner-offers/pinecone-vector-database.html",
+        "review_title": "Evaluate Pinecone for this workflow",
+        "elephant_url": "index.html?task=Explain%20what%20Google%20Deepmind%27s%20%22Humanity%27s%20First%20Exam%22%20shows%20top%20AI%20models%20still%20fail%20simple%20everyday%20tasks%20under%20repeated%20runs%20changes%20for%20my%20workflow%20and%20help%20me%20choose%20the%20right%20tools#build",
+        "offer_id": "pinecone"
+      }
+    },
     {
       "path": "news/2026/11/27/three-studies-from-meta-and-ami-labs-back-yann-lecun-s-bet-on-jepa-world-models-ov.html",
       "created_at": "2026-11-27T21:36:58.235686+00:00",
@@ -26377,6 +26442,36 @@
   ],
   "last_failures": [
     {
+      "url": "https://the-decoder.com/new-study-casts-doubt-on-how-ai-companies-test-the-safety-systems-meant-to-keep-their-agents-in-check/",
+      "reason": "quality gate rejected draft: headline length is outside the publication range",
+      "at": "2026-11-28T20:32:46.797688+00:00",
+      "pipeline_version": "2"
+    },
+    {
+      "url": "https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/",
+      "reason": "quality gate rejected draft: a fact has no exact source evidence",
+      "at": "2026-11-28T20:32:46.797688+00:00",
+      "pipeline_version": "2"
+    },
+    {
+      "url": "https://the-decoder.com/terence-tao-sees-ai-ushering-in-big-math-but-calls-major-tech-firms-proofs-toxic-waste/",
+      "reason": "quality gate rejected draft: a fact has no exact source evidence; a fact has no exact source evidence",
+      "at": "2026-11-28T20:32:46.797688+00:00",
+      "pipeline_version": "2"
+    },
+    {
+      "url": "https://techcrunch.com/2026/11/28/sakana-ais-ceo-says-its-homegrown-models-are-about-more-than-japans-national-security/",
+      "reason": "quality gate rejected draft: a fact has no exact source evidence",
+      "at": "2026-11-28T20:32:46.797688+00:00",
+      "pipeline_version": "2"
+    },
+    {
+      "url": "https://the-decoder.com/uk-parliament-demands-unredacted-metr-safety-report-after-anthropic-redacts-most-of-the-evidence/",
+      "reason": "quality gate rejected draft: a fact has no exact source evidence",
+      "at": "2026-11-28T20:32:46.797688+00:00",
+      "pipeline_version": "2"
+    },
+    {
       "url": "https://the-decoder.com/gpt-6-2-astra-users-now-hit-limits-40-faster-after-openai-patched-a-pricing-error/",
       "reason": "quality gate rejected draft: a fact has no exact source evidence",
       "at": "2026-11-28T08:24:27.135846+00:00",
@@ -26584,36 +26679,6 @@
       "url": "https://the-decoder.com/us-technology-stocks-suffer-their-worst-weekly-loss-since-the-pandemic-as-ai-doubts-pile-up/",
       "reason": "quality gate rejected draft: Elephant commentary is not specific to this story",
       "at": "2026-11-22T07:25:14.014914+00:00",
-      "pipeline_version": "2"
-    },
-    {
-      "url": "https://the-decoder.com/bytedance-argues-most-ai-training-phases-are-unnecessary-and-backs-it-up-with-a-competitive-open-model/",
-      "reason": "quality gate rejected draft: a fact has no exact source evidence",
-      "at": "2026-11-22T07:25:14.014914+00:00",
-      "pipeline_version": "2"
-    },
-    {
-      "url": "https://arstechnica.com/security/2026/11/a-leaky-ai-supply-chain-is-exposing-secret-user-data-at-an-alarming-rate/",
-      "reason": "quality gate rejected draft: a fact has no exact source evidence; a fact has no exact source evidence; a fact has no exact source evidence",
-      "at": "2026-11-22T07:25:14.014914+00:00",
-      "pipeline_version": "2"
-    },
-    {
-      "url": "https://the-decoder.com/openai-shares-new-prompting-tips-for-gpt-6-2-astra-and-sol-to-fix-brief-answers-and-unnecessary-questions/",
-      "reason": "quality gate rejected draft: a fact has no exact source evidence; a fact has no exact source evidence",
-      "at": "2026-11-21T19:46:03.104248+00:00",
-      "pipeline_version": "2"
-    },
-    {
-      "url": "https://www.theverge.com/podcast/1038701/anthropic-ipo-ai-safety-openai-nvidia-structure",
-      "reason": "quality gate rejected draft: a fact has no exact source evidence; a fact has no exact source evidence",
-      "at": "2026-11-21T19:46:03.104248+00:00",
-      "pipeline_version": "2"
-    },
-    {
-      "url": "https://the-decoder.com/openai-makes-it-much-harder-for-attackers-to-extract-how-its-latest-ai-models-think/",
-      "reason": "quality gate rejected draft: a fact has no exact source evidence; hype language is present",
-      "at": "2026-11-21T07:40:38.230795+00:00",
       "pipeline_version": "2"
     }
   ]
