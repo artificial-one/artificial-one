@@ -1,10 +1,64 @@
 {
   "coverage": {
     "scheduled_checks": 75,
-    "successful_checks": 60,
+    "successful_checks": 63,
     "tracked_sources": 240
   },
   "events": [
+    {
+      "detected_on": "2026-11-29",
+      "id": "6dca56ac4eea555c",
+      "kind": "feature or product",
+      "message": "A repeated vendor-source observation indicates a feature or product change. Recheck the current details before deciding or purchasing.",
+      "source_url": "https://raycast.com",
+      "tool_id": "raycast-ai",
+      "tool_name": "Raycast AI"
+    },
+    {
+      "detected_on": "2026-11-29",
+      "id": "5993ed5057448301",
+      "kind": "pricing or plan",
+      "message": "A repeated vendor-source observation indicates a pricing or plan change. Recheck the current details before deciding or purchasing.",
+      "source_url": "https://thoughtspot.com",
+      "tool_id": "thoughtspot",
+      "tool_name": "ThoughtSpot"
+    },
+    {
+      "detected_on": "2026-11-29",
+      "id": "248d08f7efe1b483",
+      "kind": "feature or product",
+      "message": "A repeated vendor-source observation indicates a feature or product change. Recheck the current details before deciding or purchasing.",
+      "source_url": "https://writer.com",
+      "tool_id": "writer",
+      "tool_name": "Writer"
+    },
+    {
+      "detected_on": "2026-11-29",
+      "id": "42ff88ee77331e0e",
+      "kind": "pricing or plan",
+      "message": "A repeated vendor-source observation indicates a pricing or plan change. Recheck the current details before deciding or purchasing.",
+      "source_url": "https://zapier.com",
+      "tool_id": "zapier-ai",
+      "tool_name": "Zapier AI"
+    },
+    {
+      "detected_on": "2026-11-29",
+      "id": "f6a61b3f097d7101",
+      "kind": "pricing or plan",
+      "message": "A repeated vendor-source observation indicates a pricing or plan change. Recheck the current details before deciding or purchasing.",
+      "source_url": "https://typecast.ai",
+      "tool_id": "typecast",
+      "tool_name": "Typecast"
+    },
+    {
+      "detected_on": "2026-11-29",
+      "id": "c32813a5bf903852",
+      "kind": "pricing or plan",
+      "message": "A repeated vendor-source observation indicates a pricing or plan change. Recheck the current details before deciding or purchasing.",
+      "source_url": "https://brkox.com/",
+      "tool_id": "brkox",
+      "tool_name": "brkox"
+    },
     {
       "detected_on": "2026-11-28",
       "id": "78d28cb43cca77c2",
@@ -1750,63 +1804,9 @@
       "source_url": "https://ocoya.com",
       "tool_id": "ocoya",
       "tool_name": "Ocoya"
-    },
-    {
-      "detected_on": "2026-10-21",
-      "id": "b49e6f60196684b1",
-      "kind": "pricing or plan",
-      "message": "A repeated vendor-source observation indicates a pricing or plan change. Recheck the current details before deciding or purchasing.",
-      "source_url": "https://krikey.ai",
-      "tool_id": "krikey-ai",
-      "tool_name": "Krikey AI"
-    },
-    {
-      "detected_on": "2026-10-21",
-      "id": "7b1ceab444da9ee7",
-      "kind": "feature or product",
-      "message": "A repeated vendor-source observation indicates a feature or product change. Recheck the current details before deciding or purchasing.",
-      "source_url": "https://predis.ai",
-      "tool_id": "predis-ai",
-      "tool_name": "Predis.ai"
-    },
-    {
-      "detected_on": "2026-10-21",
-      "id": "2e082c41302fcbc4",
-      "kind": "pricing or plan",
-      "message": "A repeated vendor-source observation indicates a pricing or plan change. Recheck the current details before deciding or purchasing.",
-      "source_url": "https://rytr.me",
-      "tool_id": "rytr",
-      "tool_name": "Rytr"
-    },
-    {
-      "detected_on": "2026-10-21",
-      "id": "b32221bf8b2b4645",
-      "kind": "feature or product",
-      "message": "A repeated vendor-source observation indicates a feature or product change. Recheck the current details before deciding or purchasing.",
-      "source_url": "https://seaart.ai",
-      "tool_id": "seaart",
-      "tool_name": "SeaArt"
-    },
-    {
-      "detected_on": "2026-10-20",
-      "id": "5d89797561719618",
-      "kind": "availability",
-      "message": "A repeated vendor-source observation indicates a availability change. Recheck the current details before deciding or purchasing.",
-      "source_url": "https://colossyan.com",
-      "tool_id": "colossyan",
-      "tool_name": "Colossyan"
-    },
-    {
-      "detected_on": "2026-10-20",
-      "id": "9148f6ec4c6e58f8",
-      "kind": "pricing or plan",
-      "message": "A repeated vendor-source observation indicates a pricing or plan change. Recheck the current details before deciding or purchasing.",
-      "source_url": "https://datarobot.com",
-      "tool_id": "datarobot",
-      "tool_name": "DataRobot"
     }
   ],
   "method": "two-consecutive-observation vendor-source monitor",
-  "updated_at": "2026-11-28",
+  "updated_at": "2026-11-29",
   "version": 1
 }
