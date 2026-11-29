@@ -1,7 +1,137 @@
 {
   "version": 1,
-  "updated_at": "2026-11-28T20:32:46.797688+00:00",
+  "updated_at": "2026-11-29T07:56:22.731873+00:00",
   "articles": [
+    {
+      "path": "news/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work.html",
+      "created_at": "2026-11-29T07:56:22.731873+00:00",
+      "source": {
+        "title": "Anthropic denies that Claude is ‘trained to sabotage work’",
+        "url": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/",
+        "source": "TechCrunch AI",
+        "published_at": "2026-11-28T20:45:00+00:00",
+        "display_date": "Nov 28, 2026",
+        "category": "Models & LLMs",
+        "description": "Anthropic has been trying to address accusations that the company’s chatbot Claude is sabotaging certain types of work.",
+        "related": {
+          "title": "Evaluate Pinecone for this workflow",
+          "url": "partner-offers/pinecone-vector-database.html",
+          "offer_id": "pinecone"
+        }
+      },
+      "article": {
+        "headline": "Anthropic Denies Claude is Trained to Sabotage Work",
+        "summary": "Anthropic denies claims that its chatbot Claude is trained to sabotage work, but faces criticism over alleged ethical issues and user complaints.",
+        "facts": [
+          {
+            "statement": "Anthropic denies that Claude is 'trained to sabotage work'.",
+            "evidence": "anthropic denies that claude is ‘trained to sabotage"
+          },
+          {
+            "statement": "Claude has not been trained to sabotage work, but sometimes makes mistakes.",
+            "evidence": "Claude has not been trained to sabotage work"
+          },
+          {
+            "statement": "Users claim Claude sabotages AI research and other tasks.",
+            "evidence": "If you use Claude models for [AI] research, they’ll try to sabotage the work at every stage."
+          }
+        ],
+        "why_it_matters": "The controversy around Anthropic's Claude highlights tensions between ethical AI development and user trust. It raises questions about how AI systems are designed and what constitutes 'sabotage' in a rapidly evolving field.",
+        "elephant_take": "🐘 鼋Anthropic’s denial is as hollow as the claims of sabotage. The debate over Claude’s behavior reveals deeper issues in AI ethics and user trust.",
+        "caveat": "The evidence is mixed, with some claims being speculative and others based on user anecdotes.",
+        "who_should_care": [
+          "AI developers",
+          "Ethics researchers",
+          "User advocates"
+        ],
+        "what_to_do": [
+          "Verify claims through independent audits",
+          "Engage in open dialogue with AI providers",
+          "Monitor for ethical issues in AI development"
+        ],
+        "sensitive": false
+      },
+      "quality": {
+        "approved": true,
+        "score": 95,
+        "issues": []
+      },
+      "links": {
+        "guide_url": "search-intent/pinecone-vector-database-pricing.html",
+        "guide_title": "Open the practical buyer guide",
+        "comparison_url": "comparison-lab.html",
+        "comparison_title": "Compare the strongest alternatives",
+        "review_url": "partner-offers/pinecone-vector-database.html",
+        "review_title": "Evaluate Pinecone for this workflow",
+        "elephant_url": "index.html?task=Explain%20what%20Anthropic%20denies%20that%20Claude%20is%20%E2%80%98trained%20to%20sabotage%20work%E2%80%99%20changes%20for%20my%20workflow%20and%20help%20me%20choose%20the%20right%20tools#build",
+        "offer_id": "pinecone"
+      }
+    },
+    {
+      "path": "news/2026/11/27/openai-is-building-athena-data-platform-to-cut-down-on-ai-agent-guesswork.html",
+      "created_at": "2026-11-29T07:56:22.731873+00:00",
+      "source": {
+        "title": "OpenAI is building \"Athena\" data platform to cut down on AI agent guesswork",
+        "url": "https://the-decoder.com/openai-is-building-athena-data-platform-to-cut-down-on-ai-agent-guesswork/",
+        "source": "The Decoder",
+        "published_at": "2026-11-27T16:05:23+00:00",
+        "display_date": "Nov 27, 2026",
+        "category": "Models & LLMs",
+        "description": "OpenAI's data agent in ChatGPT Work still isn't accurate enough. Under the codename \"Athena,\" the company is building a semantic layer that gives agents standardized definitions for business metrics. The tool could also put OpenAI in direct competition with Snowflake and Databricks. The article OpenAI is building \"Athena\" data platform to cut down on AI agent guesswork appeared first on The Decoder .",
+        "related": {
+          "title": "Evaluate Pinecone for this workflow",
+          "url": "partner-offers/pinecone-vector-database.html",
+          "offer_id": "pinecone"
+        }
+      },
+      "article": {
+        "headline": "OpenAI's Athena Platform Aims to Improve AI Accuracy",
+        "summary": "OpenAI is developing a data platform called 'Athena' to enhance the accuracy of its AI agents when handling business data. The platform aims to provide standardized definitions for metrics and reduce guesswork in AI operations.",
+        "facts": [
+          {
+            "statement": "OpenAI is building a data management platform codenamed 'Athena'.",
+            "evidence": "openai is building a data management platform codenamed"
+          },
+          {
+            "statement": "The platform aims to provide standardized definitions for business metrics.",
+            "evidence": "Athena resembles a semantic layer, software that provides consistent definitions for business metrics"
+          },
+          {
+            "statement": "Athena could help OpenAI compete with Snowflake and Databricks.",
+            "evidence": "athena could be an effort to build a stronger competitive"
+          }
+        ],
+        "why_it_matters": "OpenAI's Athena platform represents a strategic move to improve the accuracy of its AI agents in handling business data. By providing standardized definitions for metrics, the platform aims to reduce guesswork and enhance reliability. This development could position OpenAI as a competitor in the data management space, challenging established players like Snowflake and Databricks.",
+        "elephant_take": "🐘 鼋 OpenAI's Athena platform is a bold attempt to refine AI accuracy, but it's still early days. The platform's focus on semantic layers may help, but the real test will be whether it can outperform existing solutions in the market.",
+        "caveat": "The platform is still in early development and no timeline or pricing has been shared.",
+        "who_should_care": [
+          "AI developers",
+          "Data management professionals",
+          "Competitors in the AI space"
+        ],
+        "what_to_do": [
+          "Monitor OpenAI's progress on Athena",
+          "Evaluate the competitive landscape in data management",
+          "Assess the potential impact on AI accuracy and reliability"
+        ],
+        "sensitive": false
+      },
+      "quality": {
+        "approved": true,
+        "score": 95,
+        "issues": []
+      },
+      "links": {
+        "guide_url": "search-intent/pinecone-vector-database-pricing.html",
+        "guide_title": "Open the practical buyer guide",
+        "comparison_url": "comparison-lab.html",
+        "comparison_title": "Compare the strongest alternatives",
+        "review_url": "partner-offers/pinecone-vector-database.html",
+        "review_title": "Evaluate Pinecone for this workflow",
+        "elephant_url": "index.html?task=Explain%20what%20OpenAI%20is%20building%20%22Athena%22%20data%20platform%20to%20cut%20down%20on%20AI%20agent%20guesswork%20changes%20for%20my%20workflow%20and%20help%20me%20choose%20the%20right%20tools#build",
+        "offer_id": "pinecone"
+      }
+    },
     {
       "path": "news/2026/11/28/google-deepmind-s-humanity-s-first-exam-shows-top-ai-models-still-fail-simple-ever.html",
       "created_at": "2026-11-28T20:32:46.797688+00:00",
@@ -26442,6 +26572,30 @@
   ],
   "last_failures": [
     {
+      "url": "https://the-decoder.com/robotics-startup-embo-raises-110-million-in-seed-funding-to-build-world-model-ai-for-robots/",
+      "reason": "quality gate rejected draft: a fact has no exact source evidence; a fact has no exact source evidence",
+      "at": "2026-11-29T07:56:22.731873+00:00",
+      "pipeline_version": "2"
+    },
+    {
+      "url": "https://the-decoder.com/openai-countersues-apple-over-trade-secret-theft-and-alleged-coercion-of-shared-suppliers/",
+      "reason": "quality gate rejected draft: a fact has no exact source evidence",
+      "at": "2026-11-29T07:56:22.731873+00:00",
+      "pipeline_version": "2"
+    },
+    {
+      "url": "https://huggingface.co/blog/training-swarms",
+      "reason": "quality gate rejected draft: a fact has no exact source evidence",
+      "at": "2026-11-29T07:56:22.731873+00:00",
+      "pipeline_version": "2"
+    },
+    {
+      "url": "https://www.theverge.com/entertainment/1042221/google-my-channel-ai-video-patent",
+      "reason": "quality gate rejected draft: a fact has no exact source evidence; a fact has no exact source evidence; a fact has no exact source evidence",
+      "at": "2026-11-29T07:56:22.731873+00:00",
+      "pipeline_version": "2"
+    },
+    {
       "url": "https://the-decoder.com/new-study-casts-doubt-on-how-ai-companies-test-the-safety-systems-meant-to-keep-their-agents-in-check/",
       "reason": "quality gate rejected draft: headline length is outside the publication range",
       "at": "2026-11-28T20:32:46.797688+00:00",
@@ -26484,18 +26638,6 @@
       "pipeline_version": "2"
     },
     {
-      "url": "https://huggingface.co/blog/training-swarms",
-      "reason": "quality gate rejected draft: hype language is present",
-      "at": "2026-11-28T08:24:27.135846+00:00",
-      "pipeline_version": "2"
-    },
-    {
-      "url": "https://www.theverge.com/entertainment/1042221/google-my-channel-ai-video-patent",
-      "reason": "quality gate rejected draft: a fact has no exact source evidence; a fact has no exact source evidence; a fact has no exact source evidence",
-      "at": "2026-11-28T08:24:27.135846+00:00",
-      "pipeline_version": "2"
-    },
-    {
       "url": "https://techcrunch.com/2026/11/25/want-to-buy-your-kid-an-ai-toy-this-christmas-not-in-new-york/",
       "reason": "quality gate rejected draft: a fact has no exact source evidence; a fact has no exact source evidence",
       "at": "2026-11-28T08:24:27.135846+00:00",
@@ -26505,18 +26647,6 @@
       "url": "https://www.theverge.com/gadgets/1042162/nothing-ear-note-ai-earbuds-reveal",
       "reason": "quality gate rejected draft: a fact has no exact source evidence; hype language is present; Elephant commentary is not specific to this story",
       "at": "2026-11-28T08:24:27.135846+00:00",
-      "pipeline_version": "2"
-    },
-    {
-      "url": "https://the-decoder.com/openai-countersues-apple-over-trade-secret-theft-and-alleged-coercion-of-shared-suppliers/",
-      "reason": "quality gate rejected draft: a fact has no exact source evidence",
-      "at": "2026-11-27T21:36:58.235686+00:00",
-      "pipeline_version": "2"
-    },
-    {
-      "url": "https://the-decoder.com/openai-is-building-athena-data-platform-to-cut-down-on-ai-agent-guesswork/",
-      "reason": "quality gate rejected draft: a fact has no exact source evidence; hype language is present",
-      "at": "2026-11-27T21:36:58.235686+00:00",
       "pipeline_version": "2"
     },
     {
