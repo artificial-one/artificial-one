@@ -1,7 +1,72 @@
 {
   "version": 1,
-  "updated_at": "2026-11-29T20:52:33.146599+00:00",
+  "updated_at": "2026-11-30T08:58:18.051344+00:00",
   "articles": [
+    {
+      "path": "news/2026/11/29/whatever-you-do-with-ai-don-t-use-it-to-secretly-record-your-dates.html",
+      "created_at": "2026-11-30T08:58:18.051344+00:00",
+      "source": {
+        "title": "Whatever you do with AI, don’t use it to secretly record your dates",
+        "url": "https://techcrunch.com/2026/11/29/whatever-you-do-with-ai-dont-use-it-to-secretly-record-your-dates/",
+        "source": "TechCrunch AI",
+        "published_at": "2026-11-29T21:29:31+00:00",
+        "display_date": "Nov 29, 2026",
+        "category": "AI Tools & Products",
+        "description": "A hedge fund manager was so obsessed with optimizing his pursuit of romance that he secretly recorded his dates.",
+        "related": {
+          "title": "Find the right AI tool for the job",
+          "url": "ai-tool-finder.html",
+          "offer_id": ""
+        }
+      },
+      "article": {
+        "headline": "AI and dating: A man's obsession leads to privacy invasion",
+        "summary": "A hedge fund manager used AI to secretly record dates, seeking feedback from a chatbot. The practice raised privacy concerns despite legal allowances in New York.",
+        "facts": [
+          {
+            "statement": "A man used AI to secretly record his dates to gain insights.",
+            "evidence": "he’d place his phone face down on the table"
+          },
+          {
+            "statement": "The recordings were analyzed by an AI chatbot for feedback.",
+            "evidence": "upload the transcript to Anthropic’s chatbot Claude"
+          },
+          {
+            "statement": "The practice raised privacy concerns despite legal allowances.",
+            "evidence": "something can be both legal and very creepy"
+          }
+        ],
+        "why_it_matters": "This story highlights the ethical dilemmas of using AI in personal relationships. It shows how technology can be used to invade privacy, even when it's legally allowed. The case also raises questions about the role of AI in shaping dating behaviors.",
+        "elephant_take": "🐘 鼋 The man’s obsession with AI turned his dates into a privacy invasion, revealing how tech can turn intimacy into surveillance. It’s a reminder that even legal actions can have unsettling consequences.",
+        "caveat": "The story is based on a single individual's behavior and may not reflect broader trends.",
+        "who_should_care": [
+          "Tech companies",
+          "Privacy advocates",
+          "Dating app users"
+        ],
+        "what_to_do": [
+          "Review AI usage policies for dating apps",
+          "Be aware of legal implications of recording conversations",
+          "Consider the ethical impact of using AI in personal relationships"
+        ],
+        "sensitive": false
+      },
+      "quality": {
+        "approved": true,
+        "score": 95,
+        "issues": []
+      },
+      "links": {
+        "guide_url": "buyers-guides.html",
+        "guide_title": "Open the practical buyer guide",
+        "comparison_url": "comparison-lab.html",
+        "comparison_title": "Compare the strongest alternatives",
+        "review_url": "ai-tool-finder.html",
+        "review_title": "Find the right AI tool for the job",
+        "elephant_url": "index.html?task=Explain%20what%20Whatever%20you%20do%20with%20AI%2C%20don%E2%80%99t%20use%20it%20to%20secretly%20record%20your%20dates%20changes%20for%20my%20workflow%20and%20help%20me%20choose%20the%20right%20tools#build",
+        "offer_id": ""
+      }
+    },
     {
       "path": "news/2026/11/29/an-expert-cryptography-panel-is-preparing-a-statement-as-signs-mount-that-ai-labs.html",
       "created_at": "2026-11-29T20:52:33.146599+00:00",
@@ -26769,6 +26834,36 @@
   ],
   "last_failures": [
     {
+      "url": "https://the-decoder.com/new-study-casts-doubt-on-how-ai-companies-test-the-safety-systems-meant-to-keep-their-agents-in-check/",
+      "reason": "quality gate rejected draft: a fact has no exact source evidence",
+      "at": "2026-11-30T08:58:18.051344+00:00",
+      "pipeline_version": "2"
+    },
+    {
+      "url": "https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/",
+      "reason": "quality gate rejected draft: a fact has no exact source evidence",
+      "at": "2026-11-30T08:58:18.051344+00:00",
+      "pipeline_version": "2"
+    },
+    {
+      "url": "https://the-decoder.com/terence-tao-sees-ai-ushering-in-big-math-but-calls-major-tech-firms-proofs-toxic-waste/",
+      "reason": "quality gate rejected draft: a fact has no exact source evidence",
+      "at": "2026-11-30T08:58:18.051344+00:00",
+      "pipeline_version": "2"
+    },
+    {
+      "url": "https://techcrunch.com/2026/11/28/sakana-ais-ceo-says-its-homegrown-models-are-about-more-than-japans-national-security/",
+      "reason": "quality gate rejected draft: a fact has no exact source evidence",
+      "at": "2026-11-30T08:58:18.051344+00:00",
+      "pipeline_version": "2"
+    },
+    {
+      "url": "https://huggingface.co/blog/training-swarms",
+      "reason": "quality gate rejected draft: hype language is present",
+      "at": "2026-11-30T08:58:18.051344+00:00",
+      "pipeline_version": "2"
+    },
+    {
       "url": "https://the-decoder.com/philosopher-thomas-nagel-calls-the-idea-of-ai-consciousness-just-ridiculous/",
       "reason": "quality gate rejected draft: a fact has no exact source evidence",
       "at": "2026-11-29T20:52:33.146599+00:00",
@@ -26799,39 +26894,9 @@
       "pipeline_version": "2"
     },
     {
-      "url": "https://huggingface.co/blog/training-swarms",
-      "reason": "quality gate rejected draft: a fact has no exact source evidence",
-      "at": "2026-11-29T07:56:22.731873+00:00",
-      "pipeline_version": "2"
-    },
-    {
       "url": "https://www.theverge.com/entertainment/1042221/google-my-channel-ai-video-patent",
       "reason": "quality gate rejected draft: a fact has no exact source evidence; a fact has no exact source evidence; a fact has no exact source evidence",
       "at": "2026-11-29T07:56:22.731873+00:00",
-      "pipeline_version": "2"
-    },
-    {
-      "url": "https://the-decoder.com/new-study-casts-doubt-on-how-ai-companies-test-the-safety-systems-meant-to-keep-their-agents-in-check/",
-      "reason": "quality gate rejected draft: headline length is outside the publication range",
-      "at": "2026-11-28T20:32:46.797688+00:00",
-      "pipeline_version": "2"
-    },
-    {
-      "url": "https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/",
-      "reason": "quality gate rejected draft: a fact has no exact source evidence",
-      "at": "2026-11-28T20:32:46.797688+00:00",
-      "pipeline_version": "2"
-    },
-    {
-      "url": "https://the-decoder.com/terence-tao-sees-ai-ushering-in-big-math-but-calls-major-tech-firms-proofs-toxic-waste/",
-      "reason": "quality gate rejected draft: a fact has no exact source evidence; a fact has no exact source evidence",
-      "at": "2026-11-28T20:32:46.797688+00:00",
-      "pipeline_version": "2"
-    },
-    {
-      "url": "https://techcrunch.com/2026/11/28/sakana-ais-ceo-says-its-homegrown-models-are-about-more-than-japans-national-security/",
-      "reason": "quality gate rejected draft: a fact has no exact source evidence",
-      "at": "2026-11-28T20:32:46.797688+00:00",
       "pipeline_version": "2"
     },
     {
