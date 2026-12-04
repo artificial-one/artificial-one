@@ -6,6 +6,42 @@
   },
   "events": [
     {
+      "detected_on": "2026-12-04",
+      "id": "4aaab7831d9d42a9",
+      "kind": "pricing or plan",
+      "message": "A repeated vendor-source observation indicates a pricing or plan change. Recheck the current details before deciding or purchasing.",
+      "source_url": "https://cursor.sh",
+      "tool_id": "cursor",
+      "tool_name": "Cursor"
+    },
+    {
+      "detected_on": "2026-12-04",
+      "id": "5e141c646d65073d",
+      "kind": "pricing or plan",
+      "message": "A repeated vendor-source observation indicates a pricing or plan change. Recheck the current details before deciding or purchasing.",
+      "source_url": "https://grain.com",
+      "tool_id": "grain",
+      "tool_name": "Grain"
+    },
+    {
+      "detected_on": "2026-12-04",
+      "id": "0a9c2aade03fcdec",
+      "kind": "pricing or plan",
+      "message": "A repeated vendor-source observation indicates a pricing or plan change. Recheck the current details before deciding or purchasing.",
+      "source_url": "https://github.com/features/copilot",
+      "tool_id": "github-copilot",
+      "tool_name": "GitHub Copilot"
+    },
+    {
+      "detected_on": "2026-12-04",
+      "id": "9666878cced55691",
+      "kind": "pricing or plan",
+      "message": "A repeated vendor-source observation indicates a pricing or plan change. Recheck the current details before deciding or purchasing.",
+      "source_url": "https://krisp.ai",
+      "tool_id": "krisp",
+      "tool_name": "Krisp"
+    },
+    {
       "detected_on": "2026-12-03",
       "id": "34d85e4c6d323b62",
       "kind": "pricing or plan",
@@ -1768,45 +1804,9 @@
       "source_url": "https://circleback.ai",
       "tool_id": "circleback",
       "tool_name": "Circleback"
-    },
-    {
-      "detected_on": "2026-10-26",
-      "id": "b5ef029b0ea2f573",
-      "kind": "pricing or plan",
-      "message": "A repeated vendor-source observation indicates a pricing or plan change. Recheck the current details before deciding or purchasing.",
-      "source_url": "https://clickup.com",
-      "tool_id": "clickup-ai",
-      "tool_name": "ClickUp AI"
-    },
-    {
-      "detected_on": "2026-10-26",
-      "id": "1c7d19b356bab563",
-      "kind": "feature or product",
-      "message": "A repeated vendor-source observation indicates a feature or product change. Recheck the current details before deciding or purchasing.",
-      "source_url": "https://codewp.ai",
-      "tool_id": "codewp",
-      "tool_name": "CodeWP"
-    },
-    {
-      "detected_on": "2026-10-25",
-      "id": "80db957f0036ffd4",
-      "kind": "pricing or plan",
-      "message": "A repeated vendor-source observation indicates a pricing or plan change. Recheck the current details before deciding or purchasing.",
-      "source_url": "https://tactiq.io",
-      "tool_id": "tactiq",
-      "tool_name": "Tactiq"
-    },
-    {
-      "detected_on": "2026-10-25",
-      "id": "860e3dc948471c22",
-      "kind": "pricing or plan",
-      "message": "A repeated vendor-source observation indicates a pricing or plan change. Recheck the current details before deciding or purchasing.",
-      "source_url": "https://timelyapp.com",
-      "tool_id": "timely",
-      "tool_name": "Timely"
     }
   ],
   "method": "two-consecutive-observation vendor-source monitor",
-  "updated_at": "2026-12-03",
+  "updated_at": "2026-12-04",
   "version": 1
 }
