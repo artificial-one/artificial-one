@@ -1,10 +1,19 @@
 {
   "coverage": {
     "scheduled_checks": 75,
-    "successful_checks": 65,
+    "successful_checks": 66,
     "tracked_sources": 240
   },
   "events": [
+    {
+      "detected_on": "2026-12-07",
+      "id": "d188205664958387",
+      "kind": "pricing or plan",
+      "message": "A repeated vendor-source observation indicates a pricing or plan change. Recheck the current details before deciding or purchasing.",
+      "source_url": "https://bing.com/create",
+      "tool_id": "bing-image-creator",
+      "tool_name": "Bing Image Creator"
+    },
     {
       "detected_on": "2026-12-06",
       "id": "2f8b54c324711ebd",
@@ -1795,18 +1804,9 @@
       "source_url": "https://heygen.com",
       "tool_id": "heygen",
       "tool_name": "HeyGen"
-    },
-    {
-      "detected_on": "2026-10-27",
-      "id": "88254a41514d6eb2",
-      "kind": "pricing or plan",
-      "message": "A repeated vendor-source observation indicates a pricing or plan change. Recheck the current details before deciding or purchasing.",
-      "source_url": "https://jenni.ai",
-      "tool_id": "jenni-ai",
-      "tool_name": "Jenni AI"
     }
   ],
   "method": "two-consecutive-observation vendor-source monitor",
-  "updated_at": "2026-12-06",
+  "updated_at": "2026-12-07",
   "version": 1
 }
