@@ -1,10 +1,100 @@
 {
   "coverage": {
     "scheduled_checks": 75,
-    "successful_checks": 57,
+    "successful_checks": 66,
     "tracked_sources": 240
   },
   "events": [
+    {
+      "detected_on": "2026-12-12",
+      "id": "1efe51362a9da8c9",
+      "kind": "feature or product",
+      "message": "A repeated vendor-source observation indicates a feature or product change. Recheck the current details before deciding or purchasing.",
+      "source_url": "https://stockimg.ai",
+      "tool_id": "stockimg-ai",
+      "tool_name": "Stockimg.ai"
+    },
+    {
+      "detected_on": "2026-12-12",
+      "id": "36bb0b90637b0a35",
+      "kind": "pricing or plan",
+      "message": "A repeated vendor-source observation indicates a pricing or plan change. Recheck the current details before deciding or purchasing.",
+      "source_url": "https://surferseo.com",
+      "tool_id": "surfer-seo",
+      "tool_name": "Surfer SEO"
+    },
+    {
+      "detected_on": "2026-12-12",
+      "id": "48fff77e5f588705",
+      "kind": "pricing or plan",
+      "message": "A repeated vendor-source observation indicates a pricing or plan change. Recheck the current details before deciding or purchasing.",
+      "source_url": "https://todoist.com",
+      "tool_id": "todoist-ai",
+      "tool_name": "Todoist AI"
+    },
+    {
+      "detected_on": "2026-12-12",
+      "id": "fbbf3fb22878d046",
+      "kind": "pricing or plan",
+      "message": "A repeated vendor-source observation indicates a pricing or plan change. Recheck the current details before deciding or purchasing.",
+      "source_url": "https://zapier.com",
+      "tool_id": "zapier-ai",
+      "tool_name": "Zapier AI"
+    },
+    {
+      "detected_on": "2026-12-12",
+      "id": "6aad68485ea87d09",
+      "kind": "pricing or plan",
+      "message": "A repeated vendor-source observation indicates a pricing or plan change. Recheck the current details before deciding or purchasing.",
+      "source_url": "https://www.carepatron.com/",
+      "tool_id": "carepatron",
+      "tool_name": "Carepatron"
+    },
+    {
+      "detected_on": "2026-12-12",
+      "id": "4b5a220ba4ac0f35",
+      "kind": "pricing or plan",
+      "message": "A repeated vendor-source observation indicates a pricing or plan change. Recheck the current details before deciding or purchasing.",
+      "source_url": "https://www.beautiful.ai/",
+      "tool_id": "beautiful-ai",
+      "tool_name": "Beautiful.ai"
+    },
+    {
+      "detected_on": "2026-12-12",
+      "id": "9a775bee53e3f42a",
+      "kind": "pricing or plan",
+      "message": "A repeated vendor-source observation indicates a pricing or plan change. Recheck the current details before deciding or purchasing.",
+      "source_url": "https://elevenlabs.io/",
+      "tool_id": "elevenlabs",
+      "tool_name": "ElevenLabs"
+    },
+    {
+      "detected_on": "2026-12-12",
+      "id": "d6111c73f50c5367",
+      "kind": "pricing or plan",
+      "message": "A repeated vendor-source observation indicates a pricing or plan change. Recheck the current details before deciding or purchasing.",
+      "source_url": "https://apps.apple.com/us/app/esign-sign-pdf-docx-documents/id6755193759",
+      "tool_id": "esign-sign-pdf-docx-documents-ios-only",
+      "tool_name": "eSign: Sign PDF DOCX Documents (iOS only)"
+    },
+    {
+      "detected_on": "2026-12-12",
+      "id": "e1310a21b401e967",
+      "kind": "pricing or plan",
+      "message": "A repeated vendor-source observation indicates a pricing or plan change. Recheck the current details before deciding or purchasing.",
+      "source_url": "https://omniseo.com/",
+      "tool_id": "omniseo",
+      "tool_name": "OmniSEO"
+    },
+    {
+      "detected_on": "2026-12-12",
+      "id": "e8d36143667f6689",
+      "kind": "pricing or plan",
+      "message": "A repeated vendor-source observation indicates a pricing or plan change. Recheck the current details before deciding or purchasing.",
+      "source_url": "https://kartra.com/",
+      "tool_id": "kartra",
+      "tool_name": "Kartra"
+    },
     {
       "detected_on": "2026-12-11",
       "id": "b52ac40afc877cf6",
@@ -1714,99 +1804,9 @@
       "source_url": "https://jasper.ai",
       "tool_id": "jasper",
       "tool_name": "Jasper"
-    },
-    {
-      "detected_on": "2026-11-02",
-      "id": "50a66f7ce93e0214",
-      "kind": "feature or product",
-      "message": "A repeated vendor-source observation indicates a feature or product change. Recheck the current details before deciding or purchasing.",
-      "source_url": "https://kapwing.com",
-      "tool_id": "kapwing",
-      "tool_name": "Kapwing"
-    },
-    {
-      "detected_on": "2026-11-02",
-      "id": "4c11032eb42bb264",
-      "kind": "pricing or plan",
-      "message": "A repeated vendor-source observation indicates a pricing or plan change. Recheck the current details before deciding or purchasing.",
-      "source_url": "https://krikey.ai",
-      "tool_id": "krikey-ai",
-      "tool_name": "Krikey AI"
-    },
-    {
-      "detected_on": "2026-11-01",
-      "id": "e958cb3a1c86cf51",
-      "kind": "pricing or plan",
-      "message": "A repeated vendor-source observation indicates a pricing or plan change. Recheck the current details before deciding or purchasing.",
-      "source_url": "https://www.pinecone.io/",
-      "tool_id": "pinecone",
-      "tool_name": "Pinecone"
-    },
-    {
-      "detected_on": "2026-11-01",
-      "id": "4639147edf4605ef",
-      "kind": "pricing or plan",
-      "message": "A repeated vendor-source observation indicates a pricing or plan change. Recheck the current details before deciding or purchasing.",
-      "source_url": "https://trainual.com/",
-      "tool_id": "trainual",
-      "tool_name": "Trainual"
-    },
-    {
-      "detected_on": "2026-11-01",
-      "id": "cfc41cdcbfa1e097",
-      "kind": "pricing or plan",
-      "message": "A repeated vendor-source observation indicates a pricing or plan change. Recheck the current details before deciding or purchasing.",
-      "source_url": "https://www.learnworlds.com/",
-      "tool_id": "learnworlds",
-      "tool_name": "LearnWorlds"
-    },
-    {
-      "detected_on": "2026-11-01",
-      "id": "d175bc711f64cf5b",
-      "kind": "pricing or plan",
-      "message": "A repeated vendor-source observation indicates a pricing or plan change. Recheck the current details before deciding or purchasing.",
-      "source_url": "https://ocoya.com",
-      "tool_id": "ocoya",
-      "tool_name": "Ocoya"
-    },
-    {
-      "detected_on": "2026-11-01",
-      "id": "2872d720f10bfb9a",
-      "kind": "pricing or plan",
-      "message": "A repeated vendor-source observation indicates a pricing or plan change. Recheck the current details before deciding or purchasing.",
-      "source_url": "https://wave.video",
-      "tool_id": "wave-video",
-      "tool_name": "Wave.video"
-    },
-    {
-      "detected_on": "2026-11-01",
-      "id": "f4d88e3fb1488353",
-      "kind": "pricing or plan",
-      "message": "A repeated vendor-source observation indicates a pricing or plan change. Recheck the current details before deciding or purchasing.",
-      "source_url": "https://bluewillow.ai",
-      "tool_id": "bluewillow",
-      "tool_name": "BlueWillow"
-    },
-    {
-      "detected_on": "2026-11-01",
-      "id": "3fb3d5997d3f9362",
-      "kind": "pricing or plan",
-      "message": "A repeated vendor-source observation indicates a pricing or plan change. Recheck the current details before deciding or purchasing.",
-      "source_url": "https://articleforge.com",
-      "tool_id": "article-forge",
-      "tool_name": "Article Forge"
-    },
-    {
-      "detected_on": "2026-11-01",
-      "id": "8d841909161aee26",
-      "kind": "pricing or plan",
-      "message": "A repeated vendor-source observation indicates a pricing or plan change. Recheck the current details before deciding or purchasing.",
-      "source_url": "https://circleback.ai",
-      "tool_id": "circleback",
-      "tool_name": "Circleback"
     }
   ],
   "method": "two-consecutive-observation vendor-source monitor",
-  "updated_at": "2026-12-11",
+  "updated_at": "2026-12-12",
   "version": 1
 }
