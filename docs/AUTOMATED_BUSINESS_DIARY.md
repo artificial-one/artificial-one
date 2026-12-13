@@ -4,7 +4,7 @@ This is the evidence-based diary of productive work completed by artificial.one�
 
 **Timezone:** Europe/Prague  
 **History begins:** 2026-09-15  
-**Latest recorded activity:** 2026-12-12T01:40:19+01:00
+**Latest recorded activity:** 2026-12-13T00:15:04+01:00
 
 ## Daily productive system
 
@@ -28,8 +28,32 @@ GitHub schedules are stated in UTC; Prague local time is UTC+2 during summer and
 
 ## Diary
 
+### 2026-12-13
+
+- **00:15** — [Updated webpage: Turn one recording into a week of content — AI Workflow Recipe | artificial.one](https://www.artificial.one/workflow-recipes/turn-recordings-into-content.html)
+- **00:15** — [Updated webpage: Ship an AI-powered product — AI Workflow Recipe | artificial.one](https://www.artificial.one/workflow-recipes/ship-an-ai-powered-product.html)
+- **00:15** — [Updated webpage: Onboard and operate a growing team — AI Workflow Recipe | artificial.one](https://www.artificial.one/workflow-recipes/onboard-a-growing-team.html)
+- **00:15** — [Updated webpage: Build a business website that captures demand — AI Workflow Recipe | artificial.one](https://www.artificial.one/workflow-recipes/build-a-business-website.html)
+
 ### 2026-12-12
 
+- **21:00** — Published 10 confirmed vendor pricing, plan, or availability changes.
+  - Stockimg.ai
+  - Surfer SEO
+  - Todoist AI
+  - Zapier AI
+  - Carepatron
+  - Beautiful.ai
+  - ElevenLabs
+  - eSign: Sign PDF DOCX Documents (iOS only)
+  - OmniSEO
+  - Kartra
+- **21:00** — [Updated webpage: Turn one recording into a week of content — AI Workflow Recipe | artificial.one](https://www.artificial.one/workflow-recipes/turn-recordings-into-content.html)
+- **21:00** — [Updated webpage: Ship an AI-powered product — AI Workflow Recipe | artificial.one](https://www.artificial.one/workflow-recipes/ship-an-ai-powered-product.html)
+- **21:00** — [Updated webpage: Onboard and operate a growing team — AI Workflow Recipe | artificial.one](https://www.artificial.one/workflow-recipes/onboard-a-growing-team.html)
+- **21:00** — [Updated webpage: Build a business website that captures demand — AI Workflow Recipe | artificial.one](https://www.artificial.one/workflow-recipes/build-a-business-website.html)
+- **21:00** — [Updated webpage: AI Tool Price & Product Changes | artificial.one](https://www.artificial.one/ai-tool-observatory.html)
+- **21:00** — [Updated webpage: AI Tool Pricing & Feature Change History | artificial.one](https://www.artificial.one/ai-tool-changes.html)
 - **01:40** — [Updated webpage: Turn one recording into a week of content — AI Workflow Recipe | artificial.one](https://www.artificial.one/workflow-recipes/turn-recordings-into-content.html)
 - **01:40** — [Updated webpage: Ship an AI-powered product — AI Workflow Recipe | artificial.one](https://www.artificial.one/workflow-recipes/ship-an-ai-powered-product.html)
 - **01:40** — [Updated webpage: Onboard and operate a growing team — AI Workflow Recipe | artificial.one](https://www.artificial.one/workflow-recipes/onboard-a-growing-team.html)
