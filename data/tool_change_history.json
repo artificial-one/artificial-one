@@ -1,10 +1,127 @@
 {
   "coverage": {
     "scheduled_checks": 75,
-    "successful_checks": 64,
+    "successful_checks": 61,
     "tracked_sources": 240
   },
   "events": [
+    {
+      "detected_on": "2026-12-14",
+      "id": "99b05fe8df80ffd9",
+      "kind": "feature or product",
+      "message": "A repeated vendor-source observation indicates a feature or product change. Recheck the current details before deciding or purchasing.",
+      "source_url": "https://fireflies.ai",
+      "tool_id": "fireflies-ai",
+      "tool_name": "Fireflies.ai"
+    },
+    {
+      "detected_on": "2026-12-14",
+      "id": "4f9d07c32893e0dc",
+      "kind": "pricing or plan",
+      "message": "A repeated vendor-source observation indicates a pricing or plan change. Recheck the current details before deciding or purchasing.",
+      "source_url": "https://jasper.ai",
+      "tool_id": "jasper",
+      "tool_name": "Jasper"
+    },
+    {
+      "detected_on": "2026-12-14",
+      "id": "be87004c003463ab",
+      "kind": "pricing or plan",
+      "message": "A repeated vendor-source observation indicates a pricing or plan change. Recheck the current details before deciding or purchasing.",
+      "source_url": "https://jenni.ai",
+      "tool_id": "jenni-ai",
+      "tool_name": "Jenni AI"
+    },
+    {
+      "detected_on": "2026-12-14",
+      "id": "b0cb9df5fb3baf3a",
+      "kind": "pricing or plan",
+      "message": "A repeated vendor-source observation indicates a pricing or plan change. Recheck the current details before deciding or purchasing.",
+      "source_url": "https://jasper.ai",
+      "tool_id": "jasper-art",
+      "tool_name": "Jasper Art"
+    },
+    {
+      "detected_on": "2026-12-14",
+      "id": "3370ec0aa9dc8006",
+      "kind": "feature or product",
+      "message": "A repeated vendor-source observation indicates a feature or product change. Recheck the current details before deciding or purchasing.",
+      "source_url": "https://iris.ai",
+      "tool_id": "iris-ai",
+      "tool_name": "Iris.ai"
+    },
+    {
+      "detected_on": "2026-12-14",
+      "id": "c0139946830963bb",
+      "kind": "pricing or plan",
+      "message": "A repeated vendor-source observation indicates a pricing or plan change. Recheck the current details before deciding or purchasing.",
+      "source_url": "https://kittl.com",
+      "tool_id": "kittl",
+      "tool_name": "Kittl"
+    },
+    {
+      "detected_on": "2026-12-14",
+      "id": "fbbbcb5657d3c74e",
+      "kind": "availability",
+      "message": "A repeated vendor-source observation indicates a availability change. Recheck the current details before deciding or purchasing.",
+      "source_url": "https://murf.ai",
+      "tool_id": "murf-ai",
+      "tool_name": "Murf AI"
+    },
+    {
+      "detected_on": "2026-12-14",
+      "id": "38338940582b534b",
+      "kind": "availability",
+      "message": "A repeated vendor-source observation indicates a availability change. Recheck the current details before deciding or purchasing.",
+      "source_url": "https://murf.ai",
+      "tool_id": "murf-studio",
+      "tool_name": "Murf Studio"
+    },
+    {
+      "detected_on": "2026-12-14",
+      "id": "ed6fb251acdfb48d",
+      "kind": "feature or product",
+      "message": "A repeated vendor-source observation indicates a feature or product change. Recheck the current details before deciding or purchasing.",
+      "source_url": "https://notebooklm.google",
+      "tool_id": "notebooklm",
+      "tool_name": "NotebookLM"
+    },
+    {
+      "detected_on": "2026-12-14",
+      "id": "f0e6a27b989142f2",
+      "kind": "feature or product",
+      "message": "A repeated vendor-source observation indicates a feature or product change. Recheck the current details before deciding or purchasing.",
+      "source_url": "https://pictory.ai",
+      "tool_id": "pictory-ai",
+      "tool_name": "Pictory AI"
+    },
+    {
+      "detected_on": "2026-12-14",
+      "id": "0ac841b16f531d6b",
+      "kind": "feature or product",
+      "message": "A repeated vendor-source observation indicates a feature or product change. Recheck the current details before deciding or purchasing.",
+      "source_url": "https://notion.so",
+      "tool_id": "notion-ai",
+      "tool_name": "Notion AI"
+    },
+    {
+      "detected_on": "2026-12-14",
+      "id": "3ccbf9c3f100b9d0",
+      "kind": "feature or product",
+      "message": "A repeated vendor-source observation indicates a feature or product change. Recheck the current details before deciding or purchasing.",
+      "source_url": "https://predis.ai",
+      "tool_id": "predis-ai",
+      "tool_name": "Predis.ai"
+    },
+    {
+      "detected_on": "2026-12-14",
+      "id": "08240974b4dbd0b2",
+      "kind": "pricing or plan",
+      "message": "A repeated vendor-source observation indicates a pricing or plan change. Recheck the current details before deciding or purchasing.",
+      "source_url": "https://prowritingaid.com",
+      "tool_id": "prowritingaid",
+      "tool_name": "ProWritingAid"
+    },
     {
       "detected_on": "2026-12-13",
       "id": "be9fbc4fabcbd8b2",
@@ -1687,126 +1804,9 @@
       "source_url": "https://www.whatconverts.com/",
       "tool_id": "whatconverts",
       "tool_name": "WhatConverts"
-    },
-    {
-      "detected_on": "2026-11-07",
-      "id": "79907c8c6629cb2a",
-      "kind": "pricing or plan",
-      "message": "A repeated vendor-source observation indicates a pricing or plan change. Recheck the current details before deciding or purchasing.",
-      "source_url": "https://ocoya.com",
-      "tool_id": "ocoya",
-      "tool_name": "Ocoya"
-    },
-    {
-      "detected_on": "2026-11-06",
-      "id": "b8cc63de90d8d004",
-      "kind": "pricing or plan",
-      "message": "A repeated vendor-source observation indicates a pricing or plan change. Recheck the current details before deciding or purchasing.",
-      "source_url": "https://opus.pro",
-      "tool_id": "opus-clip",
-      "tool_name": "Opus Clip"
-    },
-    {
-      "detected_on": "2026-11-06",
-      "id": "da13e086d86a9590",
-      "kind": "pricing or plan",
-      "message": "A repeated vendor-source observation indicates a pricing or plan change. Recheck the current details before deciding or purchasing.",
-      "source_url": "https://runwayml.com",
-      "tool_id": "runway",
-      "tool_name": "Runway"
-    },
-    {
-      "detected_on": "2026-11-05",
-      "id": "61597c433f2f2069",
-      "kind": "pricing or plan",
-      "message": "A repeated vendor-source observation indicates a pricing or plan change. Recheck the current details before deciding or purchasing.",
-      "source_url": "https://bearly.ai",
-      "tool_id": "bearly-ai",
-      "tool_name": "Bearly AI"
-    },
-    {
-      "detected_on": "2026-11-05",
-      "id": "43edfa9907ea2cd5",
-      "kind": "pricing or plan",
-      "message": "A repeated vendor-source observation indicates a pricing or plan change. Recheck the current details before deciding or purchasing.",
-      "source_url": "https://clearscope.io",
-      "tool_id": "clearscope",
-      "tool_name": "Clearscope"
-    },
-    {
-      "detected_on": "2026-11-04",
-      "id": "fc527334b748ffa7",
-      "kind": "pricing or plan",
-      "message": "A repeated vendor-source observation indicates a pricing or plan change. Recheck the current details before deciding or purchasing.",
-      "source_url": "https://writecream.com",
-      "tool_id": "writecream",
-      "tool_name": "Writecream"
-    },
-    {
-      "detected_on": "2026-11-04",
-      "id": "eaab905e884bcb56",
-      "kind": "pricing or plan",
-      "message": "A repeated vendor-source observation indicates a pricing or plan change. Recheck the current details before deciding or purchasing.",
-      "source_url": "https://www.beautiful.ai/",
-      "tool_id": "beautiful-ai",
-      "tool_name": "Beautiful.ai"
-    },
-    {
-      "detected_on": "2026-11-04",
-      "id": "293428575920529d",
-      "kind": "pricing or plan",
-      "message": "A repeated vendor-source observation indicates a pricing or plan change. Recheck the current details before deciding or purchasing.",
-      "source_url": "https://www.close.com/partners/partner-program-agreement",
-      "tool_id": "close",
-      "tool_name": "Close"
-    },
-    {
-      "detected_on": "2026-11-04",
-      "id": "8a8719fe14e01db5",
-      "kind": "pricing or plan",
-      "message": "A repeated vendor-source observation indicates a pricing or plan change. Recheck the current details before deciding or purchasing.",
-      "source_url": "https://everleakproof.com",
-      "tool_id": "everleakproof-us",
-      "tool_name": "EverLeakProof US"
-    },
-    {
-      "detected_on": "2026-11-04",
-      "id": "37fde4eb8116b846",
-      "kind": "pricing or plan",
-      "message": "A repeated vendor-source observation indicates a pricing or plan change. Recheck the current details before deciding or purchasing.",
-      "source_url": "https://taskade.com",
-      "tool_id": "taskade",
-      "tool_name": "Taskade"
-    },
-    {
-      "detected_on": "2026-11-03",
-      "id": "e771288a76a456fe",
-      "kind": "feature or product",
-      "message": "A repeated vendor-source observation indicates a feature or product change. Recheck the current details before deciding or purchasing.",
-      "source_url": "https://pictory.ai",
-      "tool_id": "pictory-ai",
-      "tool_name": "Pictory AI"
-    },
-    {
-      "detected_on": "2026-11-03",
-      "id": "5be92eaf76ed3816",
-      "kind": "pricing or plan",
-      "message": "A repeated vendor-source observation indicates a pricing or plan change. Recheck the current details before deciding or purchasing.",
-      "source_url": "https://postly.ai",
-      "tool_id": "postly",
-      "tool_name": "Postly"
-    },
-    {
-      "detected_on": "2026-11-03",
-      "id": "0644643701f7903b",
-      "kind": "pricing or plan",
-      "message": "A repeated vendor-source observation indicates a pricing or plan change. Recheck the current details before deciding or purchasing.",
-      "source_url": "https://replit.com",
-      "tool_id": "replit-ai",
-      "tool_name": "Replit AI"
     }
   ],
   "method": "two-consecutive-observation vendor-source monitor",
-  "updated_at": "2026-12-13",
+  "updated_at": "2026-12-14",
   "version": 1
 }
