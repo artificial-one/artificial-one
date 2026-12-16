@@ -1,10 +1,73 @@
 {
   "coverage": {
     "scheduled_checks": 75,
-    "successful_checks": 63,
+    "successful_checks": 64,
     "tracked_sources": 240
   },
   "events": [
+    {
+      "detected_on": "2026-12-16",
+      "id": "06a8f0f9c1a94d8f",
+      "kind": "pricing or plan",
+      "message": "A repeated vendor-source observation indicates a pricing or plan change. Recheck the current details before deciding or purchasing.",
+      "source_url": "https://www.leadpages.com",
+      "tool_id": "leadpages",
+      "tool_name": "Leadpages"
+    },
+    {
+      "detected_on": "2026-12-16",
+      "id": "65c674a4558f9b02",
+      "kind": "pricing or plan",
+      "message": "A repeated vendor-source observation indicates a pricing or plan change. Recheck the current details before deciding or purchasing.",
+      "source_url": "https://www.whatconverts.com/",
+      "tool_id": "whatconverts",
+      "tool_name": "WhatConverts"
+    },
+    {
+      "detected_on": "2026-12-16",
+      "id": "28ea08291165f833",
+      "kind": "pricing or plan",
+      "message": "A repeated vendor-source observation indicates a pricing or plan change. Recheck the current details before deciding or purchasing.",
+      "source_url": "https://ocoya.com",
+      "tool_id": "ocoya",
+      "tool_name": "Ocoya"
+    },
+    {
+      "detected_on": "2026-12-16",
+      "id": "e0bbff6481c6384d",
+      "kind": "pricing or plan",
+      "message": "A repeated vendor-source observation indicates a pricing or plan change. Recheck the current details before deciding or purchasing.",
+      "source_url": "https://turbotic.com/",
+      "tool_id": "turbotic",
+      "tool_name": "Turbotic"
+    },
+    {
+      "detected_on": "2026-12-16",
+      "id": "e9f7f88d5f0c4949",
+      "kind": "pricing or plan",
+      "message": "A repeated vendor-source observation indicates a pricing or plan change. Recheck the current details before deciding or purchasing.",
+      "source_url": "https://blaze.ai",
+      "tool_id": "blaze-ai",
+      "tool_name": "Blaze AI"
+    },
+    {
+      "detected_on": "2026-12-16",
+      "id": "7a01687a79c71435",
+      "kind": "pricing or plan",
+      "message": "A repeated vendor-source observation indicates a pricing or plan change. Recheck the current details before deciding or purchasing.",
+      "source_url": "https://bearly.ai",
+      "tool_id": "bearly-ai",
+      "tool_name": "Bearly AI"
+    },
+    {
+      "detected_on": "2026-12-16",
+      "id": "619bec4d4aee50b0",
+      "kind": "pricing or plan",
+      "message": "A repeated vendor-source observation indicates a pricing or plan change. Recheck the current details before deciding or purchasing.",
+      "source_url": "https://clickup.com",
+      "tool_id": "clickup-ai",
+      "tool_name": "ClickUp AI"
+    },
     {
       "detected_on": "2026-12-16",
       "id": "78eb53636cd1c729",
@@ -1741,69 +1804,6 @@
       "source_url": "https://dovetail.com",
       "tool_id": "dovetail",
       "tool_name": "Dovetail"
-    },
-    {
-      "detected_on": "2026-11-08",
-      "id": "477907753bb64f48",
-      "kind": "pricing or plan",
-      "message": "A repeated vendor-source observation indicates a pricing or plan change. Recheck the current details before deciding or purchasing.",
-      "source_url": "https://grain.com",
-      "tool_id": "grain",
-      "tool_name": "Grain"
-    },
-    {
-      "detected_on": "2026-11-07",
-      "id": "2be2a25ee958d3e6",
-      "kind": "pricing or plan",
-      "message": "A repeated vendor-source observation indicates a pricing or plan change. Recheck the current details before deciding or purchasing.",
-      "source_url": "https://synthesia.io",
-      "tool_id": "synthesia",
-      "tool_name": "Synthesia"
-    },
-    {
-      "detected_on": "2026-11-07",
-      "id": "3346b1c7df0e5e73",
-      "kind": "pricing or plan",
-      "message": "A repeated vendor-source observation indicates a pricing or plan change. Recheck the current details before deciding or purchasing.",
-      "source_url": "https://thoughtspot.com",
-      "tool_id": "thoughtspot",
-      "tool_name": "ThoughtSpot"
-    },
-    {
-      "detected_on": "2026-11-07",
-      "id": "d28cc534f5b29533",
-      "kind": "pricing or plan",
-      "message": "A repeated vendor-source observation indicates a pricing or plan change. Recheck the current details before deciding or purchasing.",
-      "source_url": "https://www.carepatron.com/",
-      "tool_id": "carepatron",
-      "tool_name": "Carepatron"
-    },
-    {
-      "detected_on": "2026-11-07",
-      "id": "19ef77e7d67a83b4",
-      "kind": "pricing or plan",
-      "message": "A repeated vendor-source observation indicates a pricing or plan change. Recheck the current details before deciding or purchasing.",
-      "source_url": "https://brkox.com/",
-      "tool_id": "brkox",
-      "tool_name": "brkox"
-    },
-    {
-      "detected_on": "2026-11-07",
-      "id": "997f15d187234ad8",
-      "kind": "feature or product",
-      "message": "A repeated vendor-source observation indicates a feature or product change. Recheck the current details before deciding or purchasing.",
-      "source_url": "https://elevenlabs.io/",
-      "tool_id": "elevenlabs",
-      "tool_name": "ElevenLabs"
-    },
-    {
-      "detected_on": "2026-11-07",
-      "id": "f098fa9f4edb789d",
-      "kind": "pricing or plan",
-      "message": "A repeated vendor-source observation indicates a pricing or plan change. Recheck the current details before deciding or purchasing.",
-      "source_url": "https://www.mindstudio.ai",
-      "tool_id": "mindstudio",
-      "tool_name": "MindStudio"
     }
   ],
   "method": "two-consecutive-observation vendor-source monitor",
