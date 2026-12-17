@@ -6,6 +6,24 @@
   },
   "events": [
     {
+      "detected_on": "2026-12-17",
+      "id": "c3b2b6dd180fc4db",
+      "kind": "pricing or plan",
+      "message": "A repeated vendor-source observation indicates a pricing or plan change. Recheck the current details before deciding or purchasing.",
+      "source_url": "https://elicit.org",
+      "tool_id": "elicit",
+      "tool_name": "Elicit"
+    },
+    {
+      "detected_on": "2026-12-17",
+      "id": "f97d27eb745c2f25",
+      "kind": "pricing or plan",
+      "message": "A repeated vendor-source observation indicates a pricing or plan change. Recheck the current details before deciding or purchasing.",
+      "source_url": "https://heygen.com",
+      "tool_id": "heygen",
+      "tool_name": "HeyGen"
+    },
+    {
       "detected_on": "2026-12-16",
       "id": "06a8f0f9c1a94d8f",
       "kind": "pricing or plan",
@@ -1786,27 +1804,9 @@
       "source_url": "https://brand24.com",
       "tool_id": "brand24",
       "tool_name": "Brand24"
-    },
-    {
-      "detected_on": "2026-11-08",
-      "id": "8f4e4f8d637a9194",
-      "kind": "availability",
-      "message": "A repeated vendor-source observation indicates a availability change. Recheck the current details before deciding or purchasing.",
-      "source_url": "https://colossyan.com",
-      "tool_id": "colossyan",
-      "tool_name": "Colossyan"
-    },
-    {
-      "detected_on": "2026-11-08",
-      "id": "46ffd7dd6785f4a9",
-      "kind": "pricing or plan",
-      "message": "A repeated vendor-source observation indicates a pricing or plan change. Recheck the current details before deciding or purchasing.",
-      "source_url": "https://dovetail.com",
-      "tool_id": "dovetail",
-      "tool_name": "Dovetail"
     }
   ],
   "method": "two-consecutive-observation vendor-source monitor",
-  "updated_at": "2026-12-16",
+  "updated_at": "2026-12-17",
   "version": 1
 }

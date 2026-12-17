@@ -1,6 +1,24 @@
 {
   "changes": [
     {
+      "detected_on": "2026-12-17",
+      "id": "c3b2b6dd180fc4db",
+      "kind": "pricing or plan",
+      "message": "A repeated vendor-source observation indicates a pricing or plan change. Recheck the current details before deciding or purchasing.",
+      "source_url": "https://elicit.org",
+      "tool_id": "elicit",
+      "tool_name": "Elicit"
+    },
+    {
+      "detected_on": "2026-12-17",
+      "id": "f97d27eb745c2f25",
+      "kind": "pricing or plan",
+      "message": "A repeated vendor-source observation indicates a pricing or plan change. Recheck the current details before deciding or purchasing.",
+      "source_url": "https://heygen.com",
+      "tool_id": "heygen",
+      "tool_name": "HeyGen"
+    },
+    {
       "detected_on": "2026-12-16",
       "id": "06a8f0f9c1a94d8f",
       "kind": "pricing or plan",
@@ -881,24 +899,6 @@
       "source_url": "https://peppertype.ai",
       "tool_id": "peppertype-ai",
       "tool_name": "Peppertype.ai"
-    },
-    {
-      "detected_on": "2026-11-27",
-      "id": "ad9511eb4a94cd5a",
-      "kind": "pricing or plan",
-      "message": "A repeated vendor-source observation indicates a pricing or plan change. Recheck the current details before deciding or purchasing.",
-      "source_url": "https://www.plesk.com/",
-      "tool_id": "plesk",
-      "tool_name": "Plesk"
-    },
-    {
-      "detected_on": "2026-11-27",
-      "id": "afe57045e32dc204",
-      "kind": "availability",
-      "message": "A repeated vendor-source observation indicates a availability change. Recheck the current details before deciding or purchasing.",
-      "source_url": "https://reply.io/terms-of-service/",
-      "tool_id": "reply-io",
-      "tool_name": "Reply.io"
     }
   ],
   "methodology": "Catalogue-grounded browser-side recommendations; monetization is a one-point tie-break only.",
@@ -14718,6 +14718,6 @@
       "summary": "Complete Zenler review covering features, pricing, and exclusive lifetime deal. See if this tool is worth it for your business"
     }
   ],
-  "updated_at": "2026-12-16",
+  "updated_at": "2026-12-17",
   "version": 1
 }
