@@ -1,10 +1,37 @@
 {
   "coverage": {
     "scheduled_checks": 75,
-    "successful_checks": 64,
+    "successful_checks": 59,
     "tracked_sources": 240
   },
   "events": [
+    {
+      "detected_on": "2026-12-18",
+      "id": "9dbdaee50991f530",
+      "kind": "pricing or plan",
+      "message": "A repeated vendor-source observation indicates a pricing or plan change. Recheck the current details before deciding or purchasing.",
+      "source_url": "https://speechify.com",
+      "tool_id": "speechify",
+      "tool_name": "Speechify"
+    },
+    {
+      "detected_on": "2026-12-18",
+      "id": "4b635fb35a2be811",
+      "kind": "pricing or plan",
+      "message": "A repeated vendor-source observation indicates a pricing or plan change. Recheck the current details before deciding or purchasing.",
+      "source_url": "https://sanebox.com",
+      "tool_id": "sanebox",
+      "tool_name": "SaneBox"
+    },
+    {
+      "detected_on": "2026-12-18",
+      "id": "75b8255875e8aa79",
+      "kind": "feature or product",
+      "message": "A repeated vendor-source observation indicates a feature or product change. Recheck the current details before deciding or purchasing.",
+      "source_url": "https://tavily.com",
+      "tool_id": "tavily",
+      "tool_name": "Tavily"
+    },
     {
       "detected_on": "2026-12-17",
       "id": "c3b2b6dd180fc4db",
@@ -1777,36 +1804,9 @@
       "source_url": "https://resemble.ai",
       "tool_id": "resemble-ai",
       "tool_name": "Resemble AI"
-    },
-    {
-      "detected_on": "2026-11-08",
-      "id": "4f632f2b16df73d6",
-      "kind": "pricing or plan",
-      "message": "A repeated vendor-source observation indicates a pricing or plan change. Recheck the current details before deciding or purchasing.",
-      "source_url": "https://wave.video",
-      "tool_id": "wave-video",
-      "tool_name": "Wave.video"
-    },
-    {
-      "detected_on": "2026-11-08",
-      "id": "c7c765fb0624d4b8",
-      "kind": "pricing or plan",
-      "message": "A repeated vendor-source observation indicates a pricing or plan change. Recheck the current details before deciding or purchasing.",
-      "source_url": "https://alteryx.com",
-      "tool_id": "alteryx-ai",
-      "tool_name": "Alteryx AI"
-    },
-    {
-      "detected_on": "2026-11-08",
-      "id": "3e67919c4564819d",
-      "kind": "pricing or plan",
-      "message": "A repeated vendor-source observation indicates a pricing or plan change. Recheck the current details before deciding or purchasing.",
-      "source_url": "https://brand24.com",
-      "tool_id": "brand24",
-      "tool_name": "Brand24"
     }
   ],
   "method": "two-consecutive-observation vendor-source monitor",
-  "updated_at": "2026-12-17",
+  "updated_at": "2026-12-18",
   "version": 1
 }
