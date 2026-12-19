@@ -1,10 +1,55 @@
 {
   "coverage": {
     "scheduled_checks": 75,
-    "successful_checks": 59,
+    "successful_checks": 65,
     "tracked_sources": 240
   },
   "events": [
+    {
+      "detected_on": "2026-12-19",
+      "id": "04c6377ff74e4143",
+      "kind": "pricing or plan",
+      "message": "A repeated vendor-source observation indicates a pricing or plan change. Recheck the current details before deciding or purchasing.",
+      "source_url": "https://brkox.com/",
+      "tool_id": "brkox",
+      "tool_name": "brkox"
+    },
+    {
+      "detected_on": "2026-12-19",
+      "id": "2e3257c580007073",
+      "kind": "pricing or plan",
+      "message": "A repeated vendor-source observation indicates a pricing or plan change. Recheck the current details before deciding or purchasing.",
+      "source_url": "https://apps.apple.com/us/app/esign-sign-pdf-docx-documents/id6755193759",
+      "tool_id": "esign-sign-pdf-docx-documents-ios-only",
+      "tool_name": "eSign: Sign PDF DOCX Documents (iOS only)"
+    },
+    {
+      "detected_on": "2026-12-19",
+      "id": "2daf7a722f93df48",
+      "kind": "pricing or plan",
+      "message": "A repeated vendor-source observation indicates a pricing or plan change. Recheck the current details before deciding or purchasing.",
+      "source_url": "https://elevenlabs.io/",
+      "tool_id": "elevenlabs",
+      "tool_name": "ElevenLabs"
+    },
+    {
+      "detected_on": "2026-12-19",
+      "id": "85f679c97a8a6143",
+      "kind": "feature or product",
+      "message": "A repeated vendor-source observation indicates a feature or product change. Recheck the current details before deciding or purchasing.",
+      "source_url": "https://www.rewarx.com/",
+      "tool_id": "rewarx-studio-ai",
+      "tool_name": "Rewarx Studio AI"
+    },
+    {
+      "detected_on": "2026-12-19",
+      "id": "0771f264e7bdcd04",
+      "kind": "pricing or plan",
+      "message": "A repeated vendor-source observation indicates a pricing or plan change. Recheck the current details before deciding or purchasing.",
+      "source_url": "https://articleforge.com",
+      "tool_id": "article-forge",
+      "tool_name": "Article Forge"
+    },
     {
       "detected_on": "2026-12-18",
       "id": "9dbdaee50991f530",
@@ -1759,54 +1804,9 @@
       "source_url": "https://www.amplemarket.com",
       "tool_id": "amplemarket",
       "tool_name": "Amplemarket"
-    },
-    {
-      "detected_on": "2026-11-10",
-      "id": "c73a450c109d831a",
-      "kind": "pricing or plan",
-      "message": "A repeated vendor-source observation indicates a pricing or plan change. Recheck the current details before deciding or purchasing.",
-      "source_url": "https://www.mrpeasy.com/",
-      "tool_id": "mrpeasy",
-      "tool_name": "MRPeasy"
-    },
-    {
-      "detected_on": "2026-11-10",
-      "id": "ff5de9db37162ab9",
-      "kind": "pricing or plan",
-      "message": "A repeated vendor-source observation indicates a pricing or plan change. Recheck the current details before deciding or purchasing.",
-      "source_url": "https://www.learnworlds.com/",
-      "tool_id": "learnworlds",
-      "tool_name": "LearnWorlds"
-    },
-    {
-      "detected_on": "2026-11-09",
-      "id": "f4a8b3cc5f350a78",
-      "kind": "pricing or plan",
-      "message": "A repeated vendor-source observation indicates a pricing or plan change. Recheck the current details before deciding or purchasing.",
-      "source_url": "https://otter.ai",
-      "tool_id": "otter-ai",
-      "tool_name": "Otter.ai"
-    },
-    {
-      "detected_on": "2026-11-09",
-      "id": "58263baeb76bcb7b",
-      "kind": "feature or product",
-      "message": "A repeated vendor-source observation indicates a feature or product change. Recheck the current details before deciding or purchasing.",
-      "source_url": "https://prowritingaid.com",
-      "tool_id": "prowritingaid",
-      "tool_name": "ProWritingAid"
-    },
-    {
-      "detected_on": "2026-11-09",
-      "id": "b6084656220ab65b",
-      "kind": "availability",
-      "message": "A repeated vendor-source observation indicates a availability change. Recheck the current details before deciding or purchasing.",
-      "source_url": "https://resemble.ai",
-      "tool_id": "resemble-ai",
-      "tool_name": "Resemble AI"
     }
   ],
   "method": "two-consecutive-observation vendor-source monitor",
-  "updated_at": "2026-12-18",
+  "updated_at": "2026-12-19",
   "version": 1
 }
