@@ -1,10 +1,37 @@
 {
   "coverage": {
     "scheduled_checks": 75,
-    "successful_checks": 65,
+    "successful_checks": 64,
     "tracked_sources": 240
   },
   "events": [
+    {
+      "detected_on": "2026-12-20",
+      "id": "c044fc4916131cc9",
+      "kind": "pricing or plan",
+      "message": "A repeated vendor-source observation indicates a pricing or plan change. Recheck the current details before deciding or purchasing.",
+      "source_url": "https://grammarly.com",
+      "tool_id": "grammarly",
+      "tool_name": "Grammarly"
+    },
+    {
+      "detected_on": "2026-12-20",
+      "id": "c8a3a59d7e247d04",
+      "kind": "pricing or plan",
+      "message": "A repeated vendor-source observation indicates a pricing or plan change. Recheck the current details before deciding or purchasing.",
+      "source_url": "https://invideo.io",
+      "tool_id": "invideo",
+      "tool_name": "InVideo"
+    },
+    {
+      "detected_on": "2026-12-20",
+      "id": "661b06138f566b96",
+      "kind": "availability",
+      "message": "A repeated vendor-source observation indicates a availability change. Recheck the current details before deciding or purchasing.",
+      "source_url": "https://listnr.tech",
+      "tool_id": "listnr",
+      "tool_name": "Listnr"
+    },
     {
       "detected_on": "2026-12-19",
       "id": "04c6377ff74e4143",
@@ -1777,36 +1804,9 @@
       "source_url": "https://seaart.ai",
       "tool_id": "seaart",
       "tool_name": "SeaArt"
-    },
-    {
-      "detected_on": "2026-11-10",
-      "id": "d8f73c1f16a71056",
-      "kind": "feature or product",
-      "message": "A repeated vendor-source observation indicates a feature or product change. Recheck the current details before deciding or purchasing.",
-      "source_url": "https://veed.io",
-      "tool_id": "veed-io",
-      "tool_name": "Veed.io"
-    },
-    {
-      "detected_on": "2026-11-10",
-      "id": "db52d7d4b25e04b9",
-      "kind": "pricing or plan",
-      "message": "A repeated vendor-source observation indicates a pricing or plan change. Recheck the current details before deciding or purchasing.",
-      "source_url": "https://zapier.com",
-      "tool_id": "zapier-ai",
-      "tool_name": "Zapier AI"
-    },
-    {
-      "detected_on": "2026-11-10",
-      "id": "8095ef8d8f837a1d",
-      "kind": "pricing or plan",
-      "message": "A repeated vendor-source observation indicates a pricing or plan change. Recheck the current details before deciding or purchasing.",
-      "source_url": "https://www.amplemarket.com",
-      "tool_id": "amplemarket",
-      "tool_name": "Amplemarket"
     }
   ],
   "method": "two-consecutive-observation vendor-source monitor",
-  "updated_at": "2026-12-19",
+  "updated_at": "2026-12-20",
   "version": 1
 }
