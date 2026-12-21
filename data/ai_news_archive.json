@@ -1,7 +1,72 @@
 {
   "version": 1,
-  "updated_at": "2026-12-20T21:55:50.690998+00:00",
+  "updated_at": "2026-12-21T06:16:25.312056+00:00",
   "articles": [
+    {
+      "path": "news/2026/12/20/tech-companies-are-using-terms-of-service-to-block-independent-ai-tests.html",
+      "created_at": "2026-12-21T06:16:25.312056+00:00",
+      "source": {
+        "title": "Tech companies are using terms of service to block independent AI tests",
+        "url": "https://the-decoder.com/tech-companies-are-using-terms-of-service-to-block-independent-ai-tests/",
+        "source": "The Decoder",
+        "published_at": "2026-12-20T15:54:23+00:00",
+        "display_date": "Dec 20, 2026",
+        "category": "Research",
+        "description": "Stanford researchers analyzed more than 30,000 sets of terms of service and licensing agreements from tech companies and other providers. The share of product agreements that restrict testing rose roughly 70 percent between 2019 and 2026, and the restrictions were especially common among software companies with more than $1 billion in annual revenue. They can make it harder for independent researchers to evaluate the safety and quality of AI systems. The article Tech companies are using terms of",
+        "related": {
+          "title": "Evaluate Rank Prompt for this workflow",
+          "url": "partner-offers/rank-prompt-ai-visibility.html",
+          "offer_id": "rank-prompt"
+        }
+      },
+      "article": {
+        "headline": "Tech Companies Restrict AI Testing Through Terms of Service",
+        "summary": "Research shows that tech companies are increasingly using terms of service to limit independent AI testing, raising concerns about transparency and safety evaluation.",
+        "facts": [
+          {
+            "statement": "Stanford researchers analyzed over 30,000 terms of service from tech companies.",
+            "evidence": "Stanford University researchers analyzed 30,003 current terms of service"
+          },
+          {
+            "statement": "Terms of service restrict testing and publication of results.",
+            "evidence": "they found clauses that could make independent quality and safety testing harder"
+          },
+          {
+            "statement": "Restrictions are more common among large software companies.",
+            "evidence": "the restrictions were especially common among software companies with more than $1 billion in annual revenue"
+          }
+        ],
+        "why_it_matters": "The increasing use of terms of service to restrict AI testing raises concerns about transparency and the ability of researchers to evaluate AI systems safely. This could hinder progress in understanding and improving AI safety.",
+        "elephant_take": "🐘 鼋 The tech world is tightening its grip on AI research, using legal language to limit what can be tested and published. It's a subtle but significant barrier to real-world evaluation.",
+        "caveat": "The findings highlight a growing trend in the tech industry that may have broader implications for AI development and regulation.",
+        "who_should_care": [
+          "AI researchers",
+          "Regulators",
+          "Tech companies"
+        ],
+        "what_to_do": [
+          "Monitor changes in terms of service",
+          "Advocate for transparency in AI testing",
+          "Collaborate with industry to establish standards"
+        ],
+        "sensitive": false
+      },
+      "quality": {
+        "approved": true,
+        "score": 95,
+        "issues": []
+      },
+      "links": {
+        "guide_url": "search-intent/rank-prompt-ai-visibility-pricing.html",
+        "guide_title": "Open the practical buyer guide",
+        "comparison_url": "search-intent/rank-prompt-ai-visibility-alternatives.html",
+        "comparison_title": "Compare the strongest alternatives",
+        "review_url": "partner-offers/rank-prompt-ai-visibility.html",
+        "review_title": "Evaluate Rank Prompt for this workflow",
+        "elephant_url": "index.html?task=Explain%20what%20Tech%20companies%20are%20using%20terms%20of%20service%20to%20block%20independent%20AI%20tests%20changes%20for%20my%20workflow%20and%20help%20me%20choose%20the%20right%20tools#build",
+        "offer_id": "rank-prompt"
+      }
+    },
     {
       "path": "news/2026/12/20/dune-director-says-there-s-no-ai-in-the-film.html",
       "created_at": "2026-12-20T21:55:50.690998+00:00",
@@ -26968,6 +27033,36 @@
   ],
   "last_failures": [
     {
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1060034/openai-eim1-ai-safety-incident-goal-drift",
+      "reason": "quality gate rejected draft: a fact has no exact source evidence",
+      "at": "2026-12-21T06:16:25.312056+00:00",
+      "pipeline_version": "2"
+    },
+    {
+      "url": "https://techcrunch.com/2026/12/20/in-india-astrology-apps-have-overtaken-dating-apps-with-a-boost-from-ai/",
+      "reason": "quality gate rejected draft: a fact has no exact source evidence",
+      "at": "2026-12-21T06:16:25.312056+00:00",
+      "pipeline_version": "2"
+    },
+    {
+      "url": "https://the-decoder.com/microsoft-ceo-satya-nadella-warns-ai-favors-cyberattackers-and-urges-labs-to-prioritize-defense/",
+      "reason": "quality gate rejected draft: a fact has no exact source evidence; a fact has no exact source evidence",
+      "at": "2026-12-21T06:16:25.312056+00:00",
+      "pipeline_version": "2"
+    },
+    {
+      "url": "https://the-decoder.com/nervous-lenders-are-reportedly-closing-the-door-on-five-year-loans-for-openai/",
+      "reason": "quality gate rejected draft: a fact has no exact source evidence; a fact has no exact source evidence",
+      "at": "2026-12-21T06:16:25.312056+00:00",
+      "pipeline_version": "2"
+    },
+    {
+      "url": "https://the-decoder.com/openai-shows-the-ai-self-optimization-potential-anthropic-warned-about/",
+      "reason": "quality gate rejected draft: a fact has no exact source evidence",
+      "at": "2026-12-21T06:16:25.312056+00:00",
+      "pipeline_version": "2"
+    },
+    {
       "url": "https://techcrunch.com/2026/12/20/timothee-chalamet-closes-snl-with-a-plea-for-ai-guardrails/",
       "reason": "quality gate rejected draft: a fact has no exact source evidence",
       "at": "2026-12-20T21:55:50.690998+00:00",
@@ -27175,36 +27270,6 @@
       "url": "https://techcrunch.com/2026/11/23/amazon-snaps-up-decarts-ai-optimization-tech-for-7-5b-as-it-prepares-to-sell-trainium-chips/",
       "reason": "quality gate rejected draft: a fact has no exact source evidence",
       "at": "2026-11-24T10:23:46.393793+00:00",
-      "pipeline_version": "2"
-    },
-    {
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1040134/anthropic-claude-ship-ai-pull-requests",
-      "reason": "quality gate rejected draft: Elephant commentary is not specific to this story",
-      "at": "2026-11-24T10:23:46.393793+00:00",
-      "pipeline_version": "2"
-    },
-    {
-      "url": "https://techcrunch.com/2026/11/23/anthropic-launches-claude-ship-letting-ai-agents-review-fix-and-approve-code-changes/",
-      "reason": "quality gate rejected draft: a fact has no exact source evidence; a fact has no exact source evidence; a fact has no exact source evidence",
-      "at": "2026-11-24T00:19:37.138072+00:00",
-      "pipeline_version": "2"
-    },
-    {
-      "url": "https://openai.com/index/introducing-shirudo",
-      "reason": "quality gate rejected draft: a fact has no exact source evidence",
-      "at": "2026-11-24T00:19:37.138072+00:00",
-      "pipeline_version": "2"
-    },
-    {
-      "url": "https://techcrunch.com/2026/11/23/google-searchs-ai-mode-can-now-tap-into-drive-and-wallet-for-more-personalized-responses/",
-      "reason": "quality gate rejected draft: a fact has no exact source evidence; a fact has no exact source evidence",
-      "at": "2026-11-24T00:19:37.138072+00:00",
-      "pipeline_version": "2"
-    },
-    {
-      "url": "https://techcrunch.com/2026/11/22/how-notable-capital-gic-and-baillie-gifford-bet-big-on-anthropic-before-its-ipo/",
-      "reason": "quality gate rejected draft: a fact has no exact source evidence; a fact has no exact source evidence",
-      "at": "2026-11-23T08:10:49.285779+00:00",
       "pipeline_version": "2"
     }
   ]
