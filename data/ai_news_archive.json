@@ -1,7 +1,138 @@
 {
   "version": 1,
-  "updated_at": "2026-12-22T14:35:54.440443+00:00",
+  "updated_at": "2026-12-22T23:31:43.923938+00:00",
   "articles": [
+    {
+      "path": "news/2026/12/22/mathematicians-challenge-openai-to-show-its-receipts.html",
+      "created_at": "2026-12-22T23:31:43.923938+00:00",
+      "source": {
+        "title": "Mathematicians challenge OpenAI to show its receipts",
+        "url": "https://www.theverge.com/ai-artificial-intelligence/1061344/mathematicians-challenge-openai-to-show-receipts-millennium-prize",
+        "source": "The Verge AI",
+        "published_at": "2026-12-22T19:54:24+00:00",
+        "display_date": "Dec 22, 2026",
+        "category": "AI Tools & Products",
+        "description": "OpenAI and Anthropic claim to have solved some of the biggest mathematics problems in the world. But they seem reluctant to follow the field's cardinal rule - \"show your work,\" a basic step that any serious practitioner should know - and seem to have even given up on even properly announcing their discoveries (the latest […]",
+        "related": {
+          "title": "Find the right AI tool for the job",
+          "url": "ai-tool-finder.html",
+          "offer_id": ""
+        }
+      },
+      "article": {
+        "headline": "Mathematicians demand OpenAI show its work on major math problems",
+        "summary": "Mathematicians are pressuring OpenAI to disclose their research on significant mathematical problems, citing a lack of transparency and proper documentation.",
+        "facts": [
+          {
+            "statement": "OpenAI claims to have solved major mathematics problems but is reluctant to share details.",
+            "evidence": "they seem reluctant to follow the field's cardinal rule - \"show your"
+          },
+          {
+            "statement": "Mathematicians are demanding OpenAI provide clear explanations of their findings.",
+            "evidence": "exasperated mathematicians are asking the AI labs to show their receipts"
+          },
+          {
+            "statement": "OpenAI has claimed to solve the Navier-Stokes problem, a Millennium Prize problem.",
+            "evidence": "in addition to BSD, in September, OpenAI claimed to have solved the Navier-Stokes problem"
+          }
+        ],
+        "why_it_matters": "The lack of transparency from AI companies on their mathematical breakthroughs raises concerns about the credibility and accountability of their research. Mathematicians are calling for more rigorous scrutiny and documentation to ensure that these claims are valid and can be verified by the academic community.",
+        "elephant_take": "🐘 鼋 OpenAI's claims of solving major math problems are as opaque as a black box. While the field's cardinal rule is 'show your work,' AI companies seem to have abandoned even basic academic courtesy, leaving mathematicians to piece together their findings themselves.",
+        "caveat": "The claims may be valid but lack proper documentation, raising questions about the reliability of AI-driven mathematical research.",
+        "who_should_care": [
+          "Mathematicians",
+          "AI researchers",
+          "Academic institutions"
+        ],
+        "what_to_do": [
+          "Demand transparency from AI companies",
+          "Verify claims through peer review",
+          "Engage in discussions with AI researchers",
+          "Monitor developments in mathematical AI research"
+        ],
+        "sensitive": false
+      },
+      "quality": {
+        "approved": true,
+        "score": 95,
+        "issues": []
+      },
+      "links": {
+        "guide_url": "buyers-guides.html",
+        "guide_title": "Open the practical buyer guide",
+        "comparison_url": "comparison-lab.html",
+        "comparison_title": "Compare the strongest alternatives",
+        "review_url": "ai-tool-finder.html",
+        "review_title": "Find the right AI tool for the job",
+        "elephant_url": "index.html?task=Explain%20what%20Mathematicians%20challenge%20OpenAI%20to%20show%20its%20receipts%20changes%20for%20my%20workflow%20and%20help%20me%20choose%20the%20right%20tools#build",
+        "offer_id": ""
+      }
+    },
+    {
+      "path": "news/2026/12/22/anthropic-says-ai-agents-now-handle-roughly-half-of-its-ai-research-work.html",
+      "created_at": "2026-12-22T23:31:43.923938+00:00",
+      "source": {
+        "title": "Anthropic says AI agents now handle roughly half of its AI research work",
+        "url": "https://the-decoder.com/anthropic-says-ai-agents-now-handle-roughly-half-of-its-ai-research-work/",
+        "source": "The Decoder",
+        "published_at": "2026-12-22T19:28:55+00:00",
+        "display_date": "Dec 22, 2026",
+        "category": "Research",
+        "description": "New internal data from Anthropic shows that AI agents now handle roughly half of its research work. Code output per person has jumped 150-fold. According to the Financial Times, the lab expects recursive self-improvement as early as next summer and is slowing down its next major training run as a result. The article Anthropic says AI agents now handle roughly half of its AI research work appeared first on The Decoder .",
+        "related": {
+          "title": "Evaluate Rank Prompt for this workflow",
+          "url": "partner-offers/rank-prompt-ai-visibility.html",
+          "offer_id": "rank-prompt"
+        }
+      },
+      "article": {
+        "headline": "AI Agents Take Over Half of Anthropic's Research Work",
+        "summary": "Anthropic reports that AI agents now handle roughly half of its AI research, with code output per person increasing 150-fold. The lab is slowing down major training runs and expects recursive self-improvement as early as next summer.",
+        "facts": [
+          {
+            "statement": "AI agents now handle roughly half of Anthropic's AI research work",
+            "evidence": "Anthropic says AI agents now handle roughly half of its AI research work"
+          },
+          {
+            "statement": "Code output per person has jumped 150-fold",
+            "evidence": "Code output per person has jumped 150-fold"
+          },
+          {
+            "statement": "The lab is slowing down its next major training run",
+            "evidence": "is slowing down its next major training run as a result"
+          }
+        ],
+        "why_it_matters": "Anthropic's internal data shows AI agents are taking over significant research tasks, raising concerns about the trajectory of AI development. The lab is adjusting its plans due to the rapid progress in self-improvement capabilities, highlighting the potential risks and challenges of advancing AI technology.",
+        "elephant_take": "🐘 鼋 Anthropic's AI agents are already handling half their research, a sign that AI might be accelerating beyond human control. The lab is slowing down major training runs, but it's unclear if this is a precaution or a sign of overconfidence in the technology.",
+        "caveat": "The data is internal and may not reflect broader industry trends. The lab's decisions could be influenced by its unique research focus and priorities.",
+        "who_should_care": [
+          "AI researchers",
+          "Tech companies",
+          "Policy makers"
+        ],
+        "what_to_do": [
+          "Monitor AI development trends",
+          "Assess risks of recursive self-improvement",
+          "Stay informed about major training runs"
+        ],
+        "sensitive": false
+      },
+      "quality": {
+        "approved": true,
+        "score": 95,
+        "issues": []
+      },
+      "links": {
+        "guide_url": "search-intent/rank-prompt-ai-visibility-pricing.html",
+        "guide_title": "Open the practical buyer guide",
+        "comparison_url": "search-intent/rank-prompt-ai-visibility-alternatives.html",
+        "comparison_title": "Compare the strongest alternatives",
+        "review_url": "partner-offers/rank-prompt-ai-visibility.html",
+        "review_title": "Evaluate Rank Prompt for this workflow",
+        "elephant_url": "index.html?task=Explain%20what%20Anthropic%20says%20AI%20agents%20now%20handle%20roughly%20half%20of%20its%20AI%20research%20work%20changes%20for%20my%20workflow%20and%20help%20me%20choose%20the%20right%20tools#build",
+        "offer_id": "rank-prompt"
+      }
+    },
     {
       "path": "news/2026/12/22/indian-nonprofit-asks-competition-regulator-to-block-muse-on-whatsapp-unless-rival.html",
       "created_at": "2026-12-22T14:35:54.440443+00:00",
@@ -27425,6 +27556,30 @@
   ],
   "last_failures": [
     {
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1061790/grammarly-expert-review-ai-lawsuit-settlement",
+      "reason": "quality gate rejected draft: a fact has no exact source evidence; a fact has no exact source evidence",
+      "at": "2026-12-22T23:31:43.923938+00:00",
+      "pipeline_version": "2"
+    },
+    {
+      "url": "https://techcrunch.com/2026/12/22/friends-ai-pendant-now-does-errands-for-a-whopping-999-a-month/",
+      "reason": "quality gate rejected draft: a fact has no exact source evidence",
+      "at": "2026-12-22T23:31:43.923938+00:00",
+      "pipeline_version": "2"
+    },
+    {
+      "url": "https://techcrunch.com/2026/12/22/ai-agents-are-asking-questions-about-their-consciousness/",
+      "reason": "quality gate rejected draft: a fact has no exact source evidence",
+      "at": "2026-12-22T23:31:43.923938+00:00",
+      "pipeline_version": "2"
+    },
+    {
+      "url": "https://openai.com/index/chatgpt-financial-services-updates",
+      "reason": "quality gate rejected draft: a fact has no exact source evidence",
+      "at": "2026-12-22T23:31:43.923938+00:00",
+      "pipeline_version": "2"
+    },
+    {
       "url": "https://the-decoder.com/amazon-opens-its-product-catalog-to-ai-assistant-instinct/",
       "reason": "quality gate rejected draft: a fact has no exact source evidence; a fact has no exact source evidence",
       "at": "2026-12-22T14:35:54.440443+00:00",
@@ -27638,30 +27793,6 @@
       "url": "https://the-decoder.com/sap-plans-to-cut-at-least-10000-jobs-as-it-pivots-to-ai/",
       "reason": "quality gate rejected draft: Elephant commentary is not specific to this story",
       "at": "2026-11-27T21:36:58.235686+00:00",
-      "pipeline_version": "2"
-    },
-    {
-      "url": "https://the-decoder.com/former-openai-researcher-says-the-riemann-proof-matters-less-than-the-fact-that-an-ai-system-can-produce-it/",
-      "reason": "quality gate rejected draft: a fact has no exact source evidence; hype language is present",
-      "at": "2026-11-27T21:36:58.235686+00:00",
-      "pipeline_version": "2"
-    },
-    {
-      "url": "https://the-decoder.com/fcc-clears-spacex-to-deploy-up-to-1-million-starmind-satellites-for-orbital-ai-data-centers-by-2040/",
-      "reason": "quality gate rejected draft: a fact has no exact source evidence",
-      "at": "2026-11-26T21:54:02.965040+00:00",
-      "pipeline_version": "2"
-    },
-    {
-      "url": "https://www.theverge.com/tech/1041222/jensen-huang-nvidia-scandal-deepfakes",
-      "reason": "quality gate rejected draft: a fact has no exact source evidence; a fact has no exact source evidence",
-      "at": "2026-11-26T21:54:02.965040+00:00",
-      "pipeline_version": "2"
-    },
-    {
-      "url": "https://the-decoder.com/microsoft-details-how-state-backed-hackers-use-the-artex-ai-framework-to-automate-cyberattacks/",
-      "reason": "quality gate rejected draft: a fact has no exact source evidence; hype language is present",
-      "at": "2026-11-26T21:54:02.965040+00:00",
       "pipeline_version": "2"
     }
   ]
