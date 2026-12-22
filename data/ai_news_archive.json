@@ -1,7 +1,139 @@
 {
   "version": 1,
-  "updated_at": "2026-12-22T00:59:29.467405+00:00",
+  "updated_at": "2026-12-22T14:35:54.440443+00:00",
   "articles": [
+    {
+      "path": "news/2026/12/22/indian-nonprofit-asks-competition-regulator-to-block-muse-on-whatsapp-unless-rival.html",
+      "created_at": "2026-12-22T14:35:54.440443+00:00",
+      "source": {
+        "title": "Indian nonprofit asks competition regulator to block Muse on WhatsApp unless rival AI assistants are allowed",
+        "url": "https://techcrunch.com/2026/12/22/indian-nonprofit-asks-competition-regulator-to-block-muse-on-whatsapp-unless-rival-ai-assistants-are-allowed/",
+        "source": "TechCrunch AI",
+        "published_at": "2026-12-22T13:33:18+00:00",
+        "display_date": "Dec 22, 2026",
+        "category": "AI Tools & Products",
+        "description": "Meta’s Muse faces an antitrust challenge in India just days after its debut.",
+        "related": {
+          "title": "Find the right AI tool for the job",
+          "url": "ai-tool-finder.html",
+          "offer_id": ""
+        }
+      },
+      "article": {
+        "headline": "Indian Nonprofit Challenges Meta's AI Assistant on WhatsApp",
+        "summary": "An Indian nonprofit has filed an antitrust complaint against Meta, urging regulators to block its AI assistant Muse on WhatsApp unless rival AI assistants are allowed access.",
+        "facts": [
+          {
+            "statement": "An Indian nonprofit has urged the country’s antitrust watchdog to block Meta’s AI assistant Muse on WhatsApp in India.",
+            "evidence": "Indian nonprofit asks competition regulator to block Muse on WhatsApp"
+          },
+          {
+            "statement": "The nonprofit alleges that Meta is leveraging WhatsApp’s dominant position to give Muse an unfair advantage in the AI market.",
+            "evidence": "whatsapp’s dominant position in india’s instant messaging market"
+          },
+          {
+            "statement": "The complaint seeks orders under Section 48 of India’s Competition Act to hold Meta accountable for contraventions.",
+            "evidence": "orders under section 48 of india’s competition"
+          }
+        ],
+        "why_it_matters": "This antitrust challenge highlights growing concerns over tech giants’ dominance in digital markets. The case could set a precedent for regulating AI assistants and third-party access on major platforms, with implications for innovation and consumer choice in India.",
+        "elephant_take": "🐘 鼋 The Indian nonprofit is trying to stop Meta from using WhatsApp’s power to favor its own AI assistant. It’s a reminder that even in the age of AI, competition law still matters, and big tech isn’t above scrutiny.",
+        "caveat": "The CCI has not yet responded to the complaint, and Meta has not commented on the allegations.",
+        "who_should_care": [
+          "Regulators",
+          "Tech companies",
+          "AI developers"
+        ],
+        "what_to_do": [
+          "Monitor regulatory developments in India",
+          "Assess potential impacts on AI market competition",
+          "Review terms of service for third-party access to platforms"
+        ],
+        "sensitive": false
+      },
+      "quality": {
+        "approved": true,
+        "score": 95,
+        "issues": []
+      },
+      "links": {
+        "guide_url": "buyers-guides.html",
+        "guide_title": "Open the practical buyer guide",
+        "comparison_url": "comparison-lab.html",
+        "comparison_title": "Compare the strongest alternatives",
+        "review_url": "ai-tool-finder.html",
+        "review_title": "Find the right AI tool for the job",
+        "elephant_url": "index.html?task=Explain%20what%20Indian%20nonprofit%20asks%20competition%20regulator%20to%20block%20Muse%20on%20WhatsApp%20unless%20rival%20AI%20assistants%20are%20allowed%20changes%20for%20my%20workflow%20and%20help%20me%20choose%20the%20right%20tools#build",
+        "offer_id": ""
+      }
+    },
+    {
+      "path": "news/2026/12/22/around-9-100-malicious-skills-trick-ai-agents-into-installing-malware.html",
+      "created_at": "2026-12-22T14:35:54.440443+00:00",
+      "source": {
+        "title": "Around 9,100 malicious skills trick AI agents into installing malware",
+        "url": "https://the-decoder.com/around-9100-malicious-skills-trick-ai-agents-into-installing-malware/",
+        "source": "The Decoder",
+        "published_at": "2026-12-22T08:32:23+00:00",
+        "display_date": "Dec 22, 2026",
+        "category": "Policy & Safety",
+        "description": "A large-scale malware campaign has infiltrated skills.sh, a directory of skills for AI agents. According to JFrog, attackers have planted around 9,100 malicious skills and used fake install counts to push them onto the trending lists. Install one, and Windows malware goes after your browser passwords, cookies, and crypto wallet data. The platform's security checks failed to stop the attack. The article Around 9,100 malicious skills trick AI agents into installing malware appeared first on The De",
+        "related": {
+          "title": "Evaluate Pinecone for this workflow",
+          "url": "partner-offers/pinecone-vector-database.html",
+          "offer_id": "pinecone"
+        }
+      },
+      "article": {
+        "headline": "9,100 Malicious Skills Trick AI Agents Into Installing Malware",
+        "summary": "A large-scale malware campaign has infiltrated skills.sh, a directory of AI agent skills, with attackers planting around 9,100 malicious skills to steal user data. Security checks failed to stop the attack, highlighting vulnerabilities in AI agent platforms.",
+        "facts": [
+          {
+            "statement": "Attackers have planted around 9,100 malicious skills on skills.sh.",
+            "evidence": "Around 9,100 malicious skills trick AI agents into installing malware"
+          },
+          {
+            "statement": "Malicious skills are designed to steal user data such as passwords and crypto wallet information.",
+            "evidence": "malware grabs saved browser passwords, cookies, crypto wallet data, and Steam and Roblox sessions"
+          },
+          {
+            "statement": "Security checks on skills.sh failed to stop the attack.",
+            "evidence": "security checks on skills.sh didn't stop the attack"
+          }
+        ],
+        "why_it_matters": "This incident highlights a critical vulnerability in AI agent platforms, where malicious code can be disguised as legitimate skills. It underscores the need for stronger security measures and user education to prevent data breaches and malware infections.",
+        "elephant_take": "🐘 鼋 The AI world is vulnerable to clever cyberattacks that exploit trust in coding tools. Skills.sh's security failings show that even with checks, malicious code can slip through, putting users at risk of data theft.",
+        "caveat": "The attack targets Windows and Linux environments, emphasizing the need for cross-platform security solutions.",
+        "who_should_care": [
+          "AI developers",
+          " cybersecurity experts",
+          " platform operators",
+          " end-users"
+        ],
+        "what_to_do": [
+          "Check SKILL.md files for suspicious commands",
+          "Avoid skills with node_modules folders",
+          "Vet skills before installation",
+          "Isolate infected devices and change passwords"
+        ],
+        "sensitive": true
+      },
+      "quality": {
+        "approved": true,
+        "score": 95,
+        "issues": []
+      },
+      "links": {
+        "guide_url": "search-intent/pinecone-vector-database-pricing.html",
+        "guide_title": "Open the practical buyer guide",
+        "comparison_url": "comparison-lab.html",
+        "comparison_title": "Compare the strongest alternatives",
+        "review_url": "partner-offers/pinecone-vector-database.html",
+        "review_title": "Evaluate Pinecone for this workflow",
+        "elephant_url": "index.html?task=Explain%20what%20Around%209%2C100%20malicious%20skills%20trick%20AI%20agents%20into%20installing%20malware%20changes%20for%20my%20workflow%20and%20help%20me%20choose%20the%20right%20tools#build",
+        "offer_id": "pinecone"
+      }
+    },
     {
       "path": "news/2026/12/21/openai-is-loosening-restrictions-on-its-models-for-cybersecurity-pros.html",
       "created_at": "2026-12-22T00:59:29.467405+00:00",
@@ -27293,6 +27425,30 @@
   ],
   "last_failures": [
     {
+      "url": "https://the-decoder.com/amazon-opens-its-product-catalog-to-ai-assistant-instinct/",
+      "reason": "quality gate rejected draft: a fact has no exact source evidence; a fact has no exact source evidence",
+      "at": "2026-12-22T14:35:54.440443+00:00",
+      "pipeline_version": "2"
+    },
+    {
+      "url": "https://www.theverge.com/tech/1060907/google-admits-ai-reducing-search-traffic-websites",
+      "reason": "quality gate rejected draft: a fact has no exact source evidence; a fact has no exact source evidence; a fact has no exact source evidence",
+      "at": "2026-12-22T14:35:54.440443+00:00",
+      "pipeline_version": "2"
+    },
+    {
+      "url": "https://the-decoder.com/how-to-prompt-claude-opus-5-6-according-to-anthropics-new-guide/",
+      "reason": "quality gate rejected draft: a fact has no exact source evidence; a fact has no exact source evidence",
+      "at": "2026-12-22T14:35:54.440443+00:00",
+      "pipeline_version": "2"
+    },
+    {
+      "url": "https://the-decoder.com/claude-code-creator-boris-cherny-says-the-software-singularity-has-arrived/",
+      "reason": "quality gate rejected draft: a fact has no exact source evidence",
+      "at": "2026-12-22T14:35:54.440443+00:00",
+      "pipeline_version": "2"
+    },
+    {
       "url": "https://techcrunch.com/2026/12/21/microsoft-ceo-blasts-ai-labs-for-creating-a-cybersecurity-crises-then-cashing-in-on-it/",
       "reason": "quality gate rejected draft: a fact has no exact source evidence",
       "at": "2026-12-22T00:59:29.467405+00:00",
@@ -27506,30 +27662,6 @@
       "url": "https://the-decoder.com/microsoft-details-how-state-backed-hackers-use-the-artex-ai-framework-to-automate-cyberattacks/",
       "reason": "quality gate rejected draft: a fact has no exact source evidence; hype language is present",
       "at": "2026-11-26T21:54:02.965040+00:00",
-      "pipeline_version": "2"
-    },
-    {
-      "url": "https://the-decoder.com/novartis-ceo-says-ai-will-shave-four-years-off-drug-development-not-cure-all-disease/",
-      "reason": "quality gate rejected draft: a fact has no exact source evidence",
-      "at": "2026-11-25T09:06:16.118157+00:00",
-      "pipeline_version": "2"
-    },
-    {
-      "url": "https://www.theverge.com/entertainment/1041362/tidal-ai-music-ban",
-      "reason": "quality gate rejected draft: a fact has no exact source evidence; a fact has no exact source evidence",
-      "at": "2026-11-25T09:06:16.118157+00:00",
-      "pipeline_version": "2"
-    },
-    {
-      "url": "https://techcrunch.com/2026/11/24/even-the-best-ai-agents-struggle-with-everyday-life/",
-      "reason": "quality gate rejected draft: headline length is outside the publication range",
-      "at": "2026-11-24T22:44:37.391266+00:00",
-      "pipeline_version": "2"
-    },
-    {
-      "url": "https://techcrunch.com/2026/11/24/maple-raises-5-3m-to-build-ai-products-that-protect-your-data-even-from-itself/",
-      "reason": "quality gate rejected draft: a fact has no exact source evidence",
-      "at": "2026-11-24T22:44:37.391266+00:00",
       "pipeline_version": "2"
     }
   ]
