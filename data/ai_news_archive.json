@@ -1,7 +1,138 @@
 {
   "version": 1,
-  "updated_at": "2026-12-23T14:18:35.252515+00:00",
+  "updated_at": "2026-12-23T23:29:39.216749+00:00",
   "articles": [
+    {
+      "path": "news/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of.html",
+      "created_at": "2026-12-23T23:29:39.216749+00:00",
+      "source": {
+        "title": "Sam Altman proposes a new federal agency, says AI safety ‘requires the attention of the federal government’",
+        "url": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/",
+        "source": "TechCrunch AI",
+        "published_at": "2026-12-23T22:19:38+00:00",
+        "display_date": "Dec 23, 2026",
+        "category": "Models & LLMs",
+        "description": "\"Models are now smarter than people in some important ways,\" Altman wrote in a post on X.",
+        "related": {
+          "title": "Evaluate Pinecone for this workflow",
+          "url": "partner-offers/pinecone-vector-database.html",
+          "offer_id": "pinecone"
+        }
+      },
+      "article": {
+        "headline": "Sam Altman Proposes Federal Agency for AI Safety",
+        "summary": "Sam Altman calls for a federal agency to address AI safety, emphasizing the need for government oversight as AI becomes more powerful.",
+        "facts": [
+          {
+            "statement": "Altman believes AI safety requires federal government attention.",
+            "evidence": "This is an urgent moment for AI"
+          },
+          {
+            "statement": "Altman proposes a new federal agency focused on AI safety.",
+            "evidence": "Sam Altman proposes a new federal agency"
+          },
+          {
+            "statement": "The proposed agency would focus on the most capable AI labs.",
+            "evidence": "these systems would have to abide by “common capability"
+          }
+        ],
+        "why_it_matters": "The proposal highlights growing concerns about AI's potential risks and the need for coordinated global efforts. It signals a shift towards increased government involvement in regulating emerging technologies, which could have significant implications for innovation and safety.",
+        "elephant_take": "🐘 鼋 Altman’s call for a federal agency is a bold move, but it raises questions about how much government oversight is too much. The focus on 'catastrophic harm' is a key concern, but the details of the proposed agency remain vague.",
+        "caveat": "The proposal is still in its early stages and lacks detailed plans or consensus from other AI leaders.",
+        "who_should_care": [
+          "AI developers",
+          "Government regulators",
+          "Tech investors"
+        ],
+        "what_to_do": [
+          "Monitor developments in AI regulation",
+          "Engage with policymakers on AI safety",
+          "Stay informed about new proposals and debates"
+        ],
+        "sensitive": false
+      },
+      "quality": {
+        "approved": true,
+        "score": 95,
+        "issues": []
+      },
+      "links": {
+        "guide_url": "search-intent/pinecone-vector-database-pricing.html",
+        "guide_title": "Open the practical buyer guide",
+        "comparison_url": "comparison-lab.html",
+        "comparison_title": "Compare the strongest alternatives",
+        "review_url": "partner-offers/pinecone-vector-database.html",
+        "review_title": "Evaluate Pinecone for this workflow",
+        "elephant_url": "index.html?task=Explain%20what%20Sam%20Altman%20proposes%20a%20new%20federal%20agency%2C%20says%20AI%20safety%20%E2%80%98requires%20the%20attention%20of%20the%20federal%20government%E2%80%99%20changes%20for%20my%20workflow%20and%20help%20me%20choose%20the%20right%20tools#build",
+        "offer_id": "pinecone"
+      }
+    },
+    {
+      "path": "news/2026/12/23/cloudflare-reports-3-000-jump-in-cyberattack-response-calls-in-december-as-ai-hack.html",
+      "created_at": "2026-12-23T23:29:39.216749+00:00",
+      "source": {
+        "title": "Cloudflare reports 3,000% jump in cyberattack response calls in December as AI hacking takes off",
+        "url": "https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/",
+        "source": "TechCrunch AI",
+        "published_at": "2026-12-23T16:43:29+00:00",
+        "display_date": "Dec 23, 2026",
+        "category": "Policy & Safety",
+        "description": "AI-powered hacking tools are allowing attackers, including nation-states, to accelerate their campaigns and exploit overlooked security weaknesses.",
+        "related": {
+          "title": "Browse independent AI software buying guides",
+          "url": "buyers-guides.html",
+          "offer_id": ""
+        }
+      },
+      "article": {
+        "headline": "AI hacking surge drives 3000% rise in cyberattack response calls",
+        "summary": "Cloudflare reports a dramatic increase in cyberattack response calls linked to AI-powered hacking tools, with nation-states and other threat actors exploiting weaker security in non-production environments.",
+        "facts": [
+          {
+            "statement": "AI-powered hacking tools are enabling faster and more sophisticated attacks.",
+            "evidence": "AI-powered hacking tools are allowing attackers, including nation-states, to accelerate their campaigns"
+          },
+          {
+            "statement": "Non-production systems are increasingly targeted due to weaker security",
+            "evidence": "AI-powered attacks tend to first go after the places where defenses are the weakest"
+          },
+          {
+            "statement": "Cloudflare's REACT team is handling a surge in incident response calls",
+            "evidence": "calls to its cyberattack response team have increased by 3,000% since December 1"
+          }
+        ],
+        "why_it_matters": "The rapid rise in AI-driven cyberattacks highlights a critical shift in threat landscapes, with nation-states and advanced actors exploiting weaker systems. This trend underscores the urgent need for stronger security measures and proactive defense strategies.",
+        "elephant_take": "🐘 鼋 The surge in AI-powered attacks is a wake-up call for organizations to rethink their security posture. Non-production environments are now prime targets, and Cloudflare’s REACT team is just one of many struggling to keep up with the pace of cyber threats.",
+        "caveat": "The data is based on Cloudflare's internal reports and may not reflect broader industry trends.",
+        "who_should_care": [
+          "Cybersecurity professionals",
+          "Government agencies",
+          "Enterprise IT leaders"
+        ],
+        "what_to_do": [
+          "Audit non-production environments for security gaps",
+          "Implement identity-gated edge protections",
+          "Invest in AI-driven threat detection tools",
+          "Enhance incident response team capabilities"
+        ],
+        "sensitive": false
+      },
+      "quality": {
+        "approved": true,
+        "score": 95,
+        "issues": []
+      },
+      "links": {
+        "guide_url": "buyers-guides.html",
+        "guide_title": "Open the practical buyer guide",
+        "comparison_url": "comparison-lab.html",
+        "comparison_title": "Compare the strongest alternatives",
+        "review_url": "buyers-guides.html",
+        "review_title": "Browse independent AI software buying guides",
+        "elephant_url": "index.html?task=Explain%20what%20Cloudflare%20reports%203%2C000%25%20jump%20in%20cyberattack%20response%20calls%20in%20December%20as%20AI%20hacking%20takes%20off%20changes%20for%20my%20workflow%20and%20help%20me%20choose%20the%20right%20tools#build",
+        "offer_id": ""
+      }
+    },
     {
       "path": "news/2026/12/23/shanghai-launches-automatic-monthly-ai-token-subsidies-of-up-to-5-000-yuan-for-mic.html",
       "created_at": "2026-12-23T14:18:35.252515+00:00",
@@ -27949,6 +28080,30 @@
   ],
   "last_failures": [
     {
+      "url": "https://the-decoder.com/anthropics-shadow-company-of-ai-agents-shows-just-how-weird-the-future-of-work-could-get/",
+      "reason": "quality gate rejected draft: a fact has no exact source evidence",
+      "at": "2026-12-23T23:29:39.216749+00:00",
+      "pipeline_version": "2"
+    },
+    {
+      "url": "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/",
+      "reason": "quality gate rejected draft: a fact has no exact source evidence",
+      "at": "2026-12-23T23:29:39.216749+00:00",
+      "pipeline_version": "2"
+    },
+    {
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1062107/anthropic-metr-evaluation-cheating-safeguards",
+      "reason": "quality gate rejected draft: a fact has no exact source evidence; a fact has no exact source evidence",
+      "at": "2026-12-23T23:29:39.216749+00:00",
+      "pipeline_version": "2"
+    },
+    {
+      "url": "https://the-decoder.com/google-creative-lab-open-sources-eight-skills-that-teach-ai-agents-music-theory-and-browser-audio/",
+      "reason": "quality gate rejected draft: a fact has no exact source evidence",
+      "at": "2026-12-23T23:29:39.216749+00:00",
+      "pipeline_version": "2"
+    },
+    {
       "url": "https://www.theverge.com/ai-artificial-intelligence/1061968/friend-ai-pendant-999",
       "reason": "quality gate rejected draft: a fact has no exact source evidence",
       "at": "2026-12-23T14:18:35.252515+00:00",
@@ -28162,30 +28317,6 @@
       "url": "https://www.theverge.com/entertainment/1042221/google-my-channel-ai-video-patent",
       "reason": "quality gate rejected draft: a fact has no exact source evidence; a fact has no exact source evidence; a fact has no exact source evidence",
       "at": "2026-11-29T07:56:22.731873+00:00",
-      "pipeline_version": "2"
-    },
-    {
-      "url": "https://the-decoder.com/uk-parliament-demands-unredacted-metr-safety-report-after-anthropic-redacts-most-of-the-evidence/",
-      "reason": "quality gate rejected draft: a fact has no exact source evidence",
-      "at": "2026-11-28T20:32:46.797688+00:00",
-      "pipeline_version": "2"
-    },
-    {
-      "url": "https://the-decoder.com/gpt-6-2-astra-users-now-hit-limits-40-faster-after-openai-patched-a-pricing-error/",
-      "reason": "quality gate rejected draft: a fact has no exact source evidence",
-      "at": "2026-11-28T08:24:27.135846+00:00",
-      "pipeline_version": "2"
-    },
-    {
-      "url": "https://the-decoder.com/after-openai-and-anthropic-shut-the-door-on-their-data-a-chinese-ai-developer-is-turning-to-google-and-meta-instead/",
-      "reason": "quality gate rejected draft: a fact has no exact source evidence",
-      "at": "2026-11-28T08:24:27.135846+00:00",
-      "pipeline_version": "2"
-    },
-    {
-      "url": "https://techcrunch.com/2026/11/25/want-to-buy-your-kid-an-ai-toy-this-christmas-not-in-new-york/",
-      "reason": "quality gate rejected draft: a fact has no exact source evidence; a fact has no exact source evidence",
-      "at": "2026-11-28T08:24:27.135846+00:00",
       "pipeline_version": "2"
     }
   ]
