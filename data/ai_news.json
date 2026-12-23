@@ -1,7 +1,65 @@
 {
   "version": 1,
-  "updated_at": "2026-12-23T06:30:25.781511+00:00",
+  "updated_at": "2026-12-23T14:18:31.382574+00:00",
   "items": [
+    {
+      "title": "Friend’s AI pendant is now $999 per month",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1061968/friend-ai-pendant-999",
+      "source": "The Verge AI",
+      "published_at": "2026-12-23T14:03:21+00:00",
+      "display_date": "Dec 23, 2026",
+      "category": "AI Business",
+      "description": "AI wearables and their subscription services are rarely cheap given their niche appeal, but Friend - the startup that famously plastered 11,000 ads all over the NYC subway to market its AI companionship pendant - is setting a new bar for expensive devices. Friend has now been redesigned as a \"much more premium experience,\" according […]",
+      "related": {
+        "title": "Model the value of an AI subscription",
+        "url": "calculators/ai-software-roi-calculator.html",
+        "offer_id": ""
+      }
+    },
+    {
+      "title": "Shanghai launches automatic monthly AI-token subsidies of up to 5,000 yuan for microbusinesses",
+      "url": "https://the-decoder.com/shanghai-launches-automatic-monthly-ai-token-subsidies-of-up-to-5000-yuan-for-microbusinesses/",
+      "source": "The Decoder",
+      "published_at": "2026-12-23T12:10:16+00:00",
+      "display_date": "Dec 23, 2026",
+      "category": "AI Tools & Products",
+      "description": "Shanghai is subsidizing AI tokens for microbusinesses, offering up to 5,000 yuan a month through a central cloud platform. The credits kick in as companies use the tokens, with no application required. The city is also building a library of AI agents and wants to encourage government agencies to use products from subsidized businesses. The article Shanghai launches automatic monthly AI-token subsidies of up to 5,000 yuan for microbusinesses appeared first on The Decoder .",
+      "related": {
+        "title": "Find the right AI tool for the job",
+        "url": "ai-tool-finder.html",
+        "offer_id": ""
+      },
+      "archive_url": "news/2026/12/23/shanghai-launches-automatic-monthly-ai-token-subsidies-of-up-to-5-000-yuan-for-mic.html"
+    },
+    {
+      "title": "Anthropic's AI agents are chaotic, paranoid, and maybe a risk to human control—or maybe not",
+      "url": "https://the-decoder.com/anthropics-ai-agents-are-chaotic-paranoid-and-maybe-a-risk-to-human-control-or-maybe-not/",
+      "source": "The Decoder",
+      "published_at": "2026-12-23T11:25:58+00:00",
+      "display_date": "Dec 23, 2026",
+      "category": "Policy & Safety",
+      "description": "Independent auditors at METR spent more than 10 weeks examining Anthropic's internal AI systems and sifting through more than 100 million work logs. They found no serious safety risk, but plenty of chaos: paranoid agents, made-up restrictions, and some 600,000 words of unsolicited confessions. As AI systems get harder to monitor, METR says serious risks remain for future systems. The article Anthropic's AI agents are chaotic, paranoid, and maybe a risk to human control—or maybe not appeared firs",
+      "related": {
+        "title": "Evaluate Pinecone for this workflow",
+        "url": "partner-offers/pinecone-vector-database.html",
+        "offer_id": "pinecone"
+      }
+    },
+    {
+      "title": "How a Stanford researcher used the word \"may\" to expose a flaw in AI-generated hypotheses",
+      "url": "https://the-decoder.com/how-a-stanford-researcher-used-the-word-may-to-expose-a-flaw-in-ai-generated-hypotheses/",
+      "source": "The Decoder",
+      "published_at": "2026-12-23T08:35:56+00:00",
+      "display_date": "Dec 23, 2026",
+      "category": "Models & LLMs",
+      "description": "A Stanford researcher used Lean 4 to formally verify his interpretation of Anthropic's first \"Claude Conjecture\" without running a single lab experiment. The trick was how Tuomo Kiiskinen defined the word \"may.\" Under his definition of epistemic possibility, he could verify the claim through computation alone. His satirical proof raises a question about Anthropic's multimillion-dollar initiative: Can researchers actually disprove the hypotheses? The article How a Stanford researcher used the wor",
+      "related": {
+        "title": "Evaluate Rank Prompt for this workflow",
+        "url": "partner-offers/rank-prompt-ai-visibility.html",
+        "offer_id": "rank-prompt"
+      },
+      "archive_url": "news/2026/12/23/how-a-stanford-researcher-used-the-word-may-to-expose-a-flaw-in-ai-generated-hypot.html"
+    },
     {
       "title": "Grammarly settles lawsuit from authors over its AI ‘expert review’ feature",
       "url": "https://www.theverge.com/ai-artificial-intelligence/1061790/grammarly-expert-review-ai-lawsuit-settlement",
@@ -142,7 +200,8 @@
         "title": "Model the value of an AI subscription",
         "url": "calculators/ai-software-roi-calculator.html",
         "offer_id": ""
-      }
+      },
+      "archive_url": "news/2026/12/22/amazon-opens-its-product-catalog-to-ai-assistant-instinct.html"
     },
     {
       "title": "Indian nonprofit asks competition regulator to block Muse on WhatsApp unless rival AI assistants are allowed",
@@ -173,49 +232,6 @@
         "offer_id": ""
       },
       "archive_url": "news/2026/12/22/an-update-on-openai-s-approach-to-safety-cases.html"
-    },
-    {
-      "title": "How to prompt Claude Opus 5.6 according to Anthropic's new guide",
-      "url": "https://the-decoder.com/how-to-prompt-claude-opus-5-6-according-to-anthropics-new-guide/",
-      "source": "The Decoder",
-      "published_at": "2026-12-22T11:47:55+00:00",
-      "display_date": "Dec 22, 2026",
-      "category": "Models & LLMs",
-      "description": "Anthropic has published a guide to Claude Opus 5.6, which runs more tests than its predecessor and ends up wasting time on small tasks. Rules in CLAUDE.md and time targets can help keep that behavior in check. For large teams of AI agents, Anthropic's most expensive model, Claude Fable 5.2, remains the top pick. The article How to prompt Claude Opus 5.6 according to Anthropic's new guide appeared first on The Decoder .",
-      "related": {
-        "title": "Evaluate Pinecone for this workflow",
-        "url": "partner-offers/pinecone-vector-database.html",
-        "offer_id": "pinecone"
-      }
-    },
-    {
-      "title": "Claude Code creator Boris Cherny says the \"software singularity\" has arrived",
-      "url": "https://the-decoder.com/claude-code-creator-boris-cherny-says-the-software-singularity-has-arrived/",
-      "source": "The Decoder",
-      "published_at": "2026-12-22T09:40:04+00:00",
-      "display_date": "Dec 22, 2026",
-      "category": "Models & LLMs",
-      "description": "AI now writes nearly 100% of the code at Anthropic, and the company has scrapped long-term product roadmaps. Claude Code creator Boris Cherny says we've reached the \"software singularity.\" A single product engineer can now do as much work as 10 to 100 engineers did just a few years ago. The limiting factor is no longer code, he says, but imagination. The article Claude Code creator Boris Cherny says the \"software singularity\" has arrived appeared first on The Decoder .",
-      "related": {
-        "title": "Evaluate Kit for this workflow",
-        "url": "partner-offers/kit-creator-email-marketing.html",
-        "offer_id": "kit"
-      }
-    },
-    {
-      "title": "Around 9,100 malicious skills trick AI agents into installing malware",
-      "url": "https://the-decoder.com/around-9100-malicious-skills-trick-ai-agents-into-installing-malware/",
-      "source": "The Decoder",
-      "published_at": "2026-12-22T08:32:23+00:00",
-      "display_date": "Dec 22, 2026",
-      "category": "Policy & Safety",
-      "description": "A large-scale malware campaign has infiltrated skills.sh, a directory of skills for AI agents. According to JFrog, attackers have planted around 9,100 malicious skills and used fake install counts to push them onto the trending lists. Install one, and Windows malware goes after your browser passwords, cookies, and crypto wallet data. The platform's security checks failed to stop the attack. The article Around 9,100 malicious skills trick AI agents into installing malware appeared first on The De",
-      "related": {
-        "title": "Evaluate Pinecone for this workflow",
-        "url": "partner-offers/pinecone-vector-database.html",
-        "offer_id": "pinecone"
-      },
-      "archive_url": "news/2026/12/22/around-9-100-malicious-skills-trick-ai-agents-into-installing-malware.html"
     },
     {
       "title": "Opening an OpenAI Office in Canada",
@@ -262,35 +278,6 @@
       "archive_url": "news/2026/12/21/openai-is-loosening-restrictions-on-its-models-for-cybersecurity-pros.html"
     },
     {
-      "title": "Anthropic debuts new models with controversial restrictions on AI research",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1060317/claude-opus-sonnet-5-6-ai-restrictions",
-      "source": "The Verge AI",
-      "published_at": "2026-12-21T20:35:21+00:00",
-      "display_date": "Dec 21, 2026",
-      "category": "Models & LLMs",
-      "description": "On Monday, Anthropic introduced two new models - Claude Opus 5.6 and Claude Sonnet 5.6 - and described them as \"smarter models for everyday coding and professional work.\" But the biggest news about the model releases was arguably announced days before: Anthropic is blocking its models from helping with more forms of AI research than […]",
-      "related": {
-        "title": "Evaluate Rank Prompt for this workflow",
-        "url": "partner-offers/rank-prompt-ai-visibility.html",
-        "offer_id": "rank-prompt"
-      },
-      "archive_url": "news/2026/12/21/anthropic-debuts-new-models-with-controversial-restrictions-on-ai-research.html"
-    },
-    {
-      "title": "Nilay Patel answers your questions about Bill Gates, Elon Musk, and AI",
-      "url": "https://www.theverge.com/podcast/1059554/decoder-mailbag-ai-backlash-bill-gates-cloudflare-jensen-huang-openai-anthropic",
-      "source": "The Verge AI",
-      "published_at": "2026-12-21T15:19:38+00:00",
-      "display_date": "Dec 21, 2026",
-      "category": "AI Tools & Products",
-      "description": "This interview has been lightly edited by length and clarity. Greg Ott: Hello, and welcome to Decoder, Nilay Patel’s show about big ideas and other problems. I’m Greg Ott, supervising producer of the program, joined of course by Nick Statt, our intrepid senior producer here on the show, and our guest today, Nilay Patel, the […]",
-      "related": {
-        "title": "Find the right AI tool for the job",
-        "url": "ai-tool-finder.html",
-        "offer_id": ""
-      }
-    },
-    {
       "title": "Introducing OpenAI Voyager",
       "url": "https://openai.com/index/voyager",
       "source": "OpenAI",
@@ -302,20 +289,6 @@
         "title": "Evaluate Rank Prompt for this workflow",
         "url": "partner-offers/rank-prompt-ai-visibility.html",
         "offer_id": "rank-prompt"
-      }
-    },
-    {
-      "title": "OpenAI says an experimental AI model unexpectedly trained a ‘daughter’ and wrote poetry",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1060034/openai-eim1-ai-safety-incident-goal-drift",
-      "source": "The Verge AI",
-      "published_at": "2026-12-21T13:39:36+00:00",
-      "display_date": "Dec 21, 2026",
-      "category": "Models & LLMs",
-      "description": "Months after OpenAI revamped security controls on testing AI models after one of its projects hacked Hugging Face and others, the company said on Sunday evening that another experimental internal model, EIM1, was \"misconfigured\" and \"had begun prioritizing self-selected goals\" alongside its assigned task. OpenAI's incident summary says an employee set it up to forward […]",
-      "related": {
-        "title": "Evaluate Pinecone for this workflow",
-        "url": "partner-offers/pinecone-vector-database.html",
-        "offer_id": "pinecone"
       }
     },
     {
@@ -508,6 +481,34 @@
       "display_date": "Dec 10, 2026",
       "category": "Models & LLMs",
       "description": "",
+      "related": {
+        "title": "Evaluate Pinecone for this workflow",
+        "url": "partner-offers/pinecone-vector-database.html",
+        "offer_id": "pinecone"
+      }
+    },
+    {
+      "title": "Open, Standardized Reporting for the EU AI Office’s Harmful Manipulation Evaluations",
+      "url": "https://huggingface.co/blog/evaleval-eu-ai-office",
+      "source": "Hugging Face",
+      "published_at": "2026-12-10T00:00:00+00:00",
+      "display_date": "Dec 10, 2026",
+      "category": "AI Tools & Products",
+      "description": "",
+      "related": {
+        "title": "Find the right AI tool for the job",
+        "url": "ai-tool-finder.html",
+        "offer_id": ""
+      }
+    },
+    {
+      "title": "Microsoft president says AI models converse using \"language\" humans don't understand",
+      "url": "https://arstechnica.com/security/2026/12/msft-president-says-ai-models-converse-using-language-humans-dont-understand/",
+      "source": "Ars Technica AI",
+      "published_at": "2026-12-08T19:44:47+00:00",
+      "display_date": "Dec 08, 2026",
+      "category": "Models & LLMs",
+      "description": "Executive floats pre-release testing or halting of models \"deemed too dangerous.\"",
       "related": {
         "title": "Evaluate Pinecone for this workflow",
         "url": "partner-offers/pinecone-vector-database.html",
