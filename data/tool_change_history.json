@@ -1,10 +1,28 @@
 {
   "coverage": {
     "scheduled_checks": 75,
-    "successful_checks": 66,
+    "successful_checks": 54,
     "tracked_sources": 240
   },
   "events": [
+    {
+      "detected_on": "2026-12-24",
+      "id": "7fbc584961642b27",
+      "kind": "pricing or plan",
+      "message": "A repeated vendor-source observation indicates a pricing or plan change. Recheck the current details before deciding or purchasing.",
+      "source_url": "https://krisp.ai",
+      "tool_id": "krisp",
+      "tool_name": "Krisp"
+    },
+    {
+      "detected_on": "2026-12-24",
+      "id": "fbc0714af3a11118",
+      "kind": "pricing or plan",
+      "message": "A repeated vendor-source observation indicates a pricing or plan change. Recheck the current details before deciding or purchasing.",
+      "source_url": "https://postly.ai",
+      "tool_id": "postly",
+      "tool_name": "Postly"
+    },
     {
       "detected_on": "2026-12-23",
       "id": "4356f296491fed27",
@@ -1786,27 +1804,9 @@
       "source_url": "https://runwayml.com",
       "tool_id": "runway",
       "tool_name": "Runway"
-    },
-    {
-      "detected_on": "2026-11-16",
-      "id": "4d6d7bde606d9b0b",
-      "kind": "pricing or plan",
-      "message": "A repeated vendor-source observation indicates a pricing or plan change. Recheck the current details before deciding or purchasing.",
-      "source_url": "https://simplified.com",
-      "tool_id": "simplified",
-      "tool_name": "Simplified"
-    },
-    {
-      "detected_on": "2026-11-16",
-      "id": "e03665afa9473b81",
-      "kind": "pricing or plan",
-      "message": "A repeated vendor-source observation indicates a pricing or plan change. Recheck the current details before deciding or purchasing.",
-      "source_url": "https://speechify.com",
-      "tool_id": "speechify",
-      "tool_name": "Speechify"
     }
   ],
   "method": "two-consecutive-observation vendor-source monitor",
-  "updated_at": "2026-12-23",
+  "updated_at": "2026-12-24",
   "version": 1
 }
