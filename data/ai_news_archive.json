@@ -1,7 +1,139 @@
 {
   "version": 1,
-  "updated_at": "2026-12-24T06:41:15.669664+00:00",
+  "updated_at": "2026-12-24T14:24:17.673838+00:00",
   "articles": [
+    {
+      "path": "news/2026/12/23/friend-s-ai-pendant-is-now-999-per-month.html",
+      "created_at": "2026-12-24T14:24:17.673838+00:00",
+      "source": {
+        "title": "Friend’s AI pendant is now $999 per month",
+        "url": "https://www.theverge.com/ai-artificial-intelligence/1061968/friend-ai-pendant-999",
+        "source": "The Verge AI",
+        "published_at": "2026-12-23T15:45:35+00:00",
+        "display_date": "Dec 23, 2026",
+        "category": "AI Business",
+        "description": "AI wearables and their subscription services are rarely cheap given their niche appeal, but Friend - the startup that famously plastered 11,000 ads all over the NYC subway to market its AI companionship pendant - is setting a new bar for expensive devices. Friend has now been redesigned as a \"much more premium experience,\" according […]",
+        "related": {
+          "title": "Model the value of an AI subscription",
+          "url": "calculators/ai-software-roi-calculator.html",
+          "offer_id": ""
+        }
+      },
+      "article": {
+        "headline": "Friend’s AI Pendant Pricing Hikes to $999 Monthly",
+        "summary": "Friend's AI pendant, a wearable device for companionship, has raised its monthly subscription fee to $999. The price increase reflects the company's shift towards a premium experience, with additional features and improvements. The device is now more expensive than ever, raising questions about its value and affordability.",
+        "facts": [
+          {
+            "statement": "Friend’s AI pendant is now $999 per month",
+            "evidence": "Friend’s AI pendant is now $999 per month"
+          },
+          {
+            "statement": "The price increase reflects a shift towards a premium experience",
+            "evidence": "friend has now been redesigned as a \"much more premium"
+          },
+          {
+            "statement": "The device now offers improved features and battery life",
+            "evidence": "the pendant hardware also has some improvements, including 40 hours of battery life"
+          }
+        ],
+        "why_it_matters": "The pricing strategy of Friend’s AI pendant highlights the challenges of monetizing niche products in the AI market. The significant price hike raises questions about accessibility and affordability for consumers. As the company emphasizes a 'premium experience,' it sets a benchmark for other AI wearables, potentially influencing the industry's pricing trends.",
+        "elephant_take": "🐘 prehistoric 🐘 Friend’s AI pendant is a pricey, niche product that’s pushing the boundaries of what an AI wearable can offer. The $999 monthly fee is a bold move, but it’s unclear if the added features justify the cost for most users. The company’s marketing tactics, like plastering ads on the subway, suggest a willingness to go all out for attention, but this might not translate to long-term customer loyalty.",
+        "caveat": "The high price and premium focus may limit the product's appeal to a narrow audience. The sustainability of the pricing model and the company’s ability to maintain user interest remains uncertain.",
+        "who_should_care": [
+          "AI enthusiasts",
+          "Wearable tech investors",
+          "Consumer electronics analysts"
+        ],
+        "what_to_do": [
+          "Research the features and value proposition of Friend’s AI pendant",
+          "Compare it with other AI wearables in terms of price and functionality",
+          "Monitor the company's marketing strategies and customer feedback",
+          "Consider the long-term implications of high pricing on market adoption"
+        ],
+        "sensitive": false
+      },
+      "quality": {
+        "approved": true,
+        "score": 95,
+        "issues": []
+      },
+      "links": {
+        "guide_url": "buyers-guides.html",
+        "guide_title": "Open the practical buyer guide",
+        "comparison_url": "comparison-lab.html",
+        "comparison_title": "Compare the strongest alternatives",
+        "review_url": "calculators/ai-software-roi-calculator.html",
+        "review_title": "Model the value of an AI subscription",
+        "elephant_url": "index.html?task=Explain%20what%20Friend%E2%80%99s%20AI%20pendant%20is%20now%20%24999%20per%20month%20changes%20for%20my%20workflow%20and%20help%20me%20choose%20the%20right%20tools#build",
+        "offer_id": ""
+      }
+    },
+    {
+      "path": "news/2026/12/22/cognition-brings-its-ai-coding-agent-devin-to-iphone-and-ipad.html",
+      "created_at": "2026-12-24T14:24:17.673838+00:00",
+      "source": {
+        "title": "Cognition brings its AI coding agent Devin to iPhone and iPad",
+        "url": "https://techcrunch.com/2026/12/22/cognition-brings-its-ai-coding-agent-devin-to-iphone-and-ipad/",
+        "source": "TechCrunch AI",
+        "published_at": "2026-12-22T16:41:50+00:00",
+        "display_date": "Dec 22, 2026",
+        "category": "AI Tools & Products",
+        "description": "Developers can now delegate coding tasks, review pull requests, and merge code without having to sit down at their computers.",
+        "related": {
+          "title": "Evaluate Pinecone for this workflow",
+          "url": "partner-offers/pinecone-vector-database.html",
+          "offer_id": "pinecone"
+        }
+      },
+      "article": {
+        "headline": "AI Coding Agent Devin Available on iPhone and iPad",
+        "summary": "Cognition's AI coding assistant Devin is now available on iOS devices, allowing developers to manage code tasks remotely. The tool automates much of the coding process with human oversight.",
+        "facts": [
+          {
+            "statement": "Devin can delegate coding tasks and review pull requests from a phone.",
+            "evidence": "developers can start a coding session from their phone"
+          },
+          {
+            "statement": "Devin automatically merges code after review without needing a computer.",
+            "evidence": "review and merge the pull request (PR) without having to ever get on their computer"
+          },
+          {
+            "statement": "Devin runs in the cloud and continues working when the app is closed.",
+            "evidence": "Devin, meanwhile, runs in the cloud and continues working even when developers close the app"
+          }
+        ],
+        "why_it_matters": "The availability of Devin on iOS marks a shift in how developers interact with AI tools. By enabling remote coding management, it changes the workflow for software development, potentially increasing efficiency while maintaining human oversight.",
+        "elephant_take": "🐘 鼋AI is making coding more accessible, but it's still a tool that requires human input. The move to iOS shows Cognition is trying to dominate the developer ecosystem, but it's not replacing human expertise.",
+        "caveat": "The app relies on cloud processing, which could be a concern for developers with limited internet access.",
+        "who_should_care": [
+          "Developers",
+          "Tech companies",
+          "AI researchers"
+        ],
+        "what_to_do": [
+          "Download the Devin app from the App Store",
+          "Check for updates to the Android app in Google Play",
+          "Review the pricing model before subscribing",
+          "Test the app's cloud-based functionality"
+        ],
+        "sensitive": false
+      },
+      "quality": {
+        "approved": true,
+        "score": 95,
+        "issues": []
+      },
+      "links": {
+        "guide_url": "search-intent/pinecone-vector-database-pricing.html",
+        "guide_title": "Open the practical buyer guide",
+        "comparison_url": "comparison-lab.html",
+        "comparison_title": "Compare the strongest alternatives",
+        "review_url": "partner-offers/pinecone-vector-database.html",
+        "review_title": "Evaluate Pinecone for this workflow",
+        "elephant_url": "index.html?task=Explain%20what%20Cognition%20brings%20its%20AI%20coding%20agent%20Devin%20to%20iPhone%20and%20iPad%20changes%20for%20my%20workflow%20and%20help%20me%20choose%20the%20right%20tools#build",
+        "offer_id": "pinecone"
+      }
+    },
     {
       "path": "news/2026/12/23/palo-alto-networks-to-acquire-terra-security-to-tackle-ai-security-threats.html",
       "created_at": "2026-12-24T06:41:15.669664+00:00",
@@ -28275,6 +28407,30 @@
   ],
   "last_failures": [
     {
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1062683/meta-entrepreneur-lawsuit-unredacted-quotes",
+      "reason": "quality gate rejected draft: a fact has no exact source evidence",
+      "at": "2026-12-24T14:24:17.673838+00:00",
+      "pipeline_version": "2"
+    },
+    {
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1062640/openai-eim-1-model-testing-security-incident",
+      "reason": "quality gate rejected draft: a fact has no exact source evidence",
+      "at": "2026-12-24T14:24:17.673838+00:00",
+      "pipeline_version": "2"
+    },
+    {
+      "url": "https://the-decoder.com/anthropics-ai-agents-are-chaotic-paranoid-and-maybe-a-risk-to-human-control-or-maybe-not/",
+      "reason": "",
+      "at": "2026-12-24T14:24:17.673838+00:00",
+      "pipeline_version": "2"
+    },
+    {
+      "url": "https://openai.com/index/chatgpt-financial-services-updates",
+      "reason": "quality gate rejected draft: a fact has no exact source evidence",
+      "at": "2026-12-24T14:24:17.673838+00:00",
+      "pipeline_version": "2"
+    },
+    {
       "url": "https://www.theverge.com/ai-artificial-intelligence/1061986/claude-is-refusing-to-do-a-ton-of-math-now",
       "reason": "quality gate rejected draft: Elephant commentary is not specific to this story",
       "at": "2026-12-24T06:41:15.669664+00:00",
@@ -28317,27 +28473,9 @@
       "pipeline_version": "2"
     },
     {
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1061968/friend-ai-pendant-999",
-      "reason": "quality gate rejected draft: a fact has no exact source evidence",
-      "at": "2026-12-23T14:18:35.252515+00:00",
-      "pipeline_version": "2"
-    },
-    {
-      "url": "https://the-decoder.com/anthropics-ai-agents-are-chaotic-paranoid-and-maybe-a-risk-to-human-control-or-maybe-not/",
-      "reason": "quality gate rejected draft: a fact has no exact source evidence; a fact has no exact source evidence",
-      "at": "2026-12-23T14:18:35.252515+00:00",
-      "pipeline_version": "2"
-    },
-    {
       "url": "https://www.theverge.com/tech/1060907/google-admits-ai-reducing-search-traffic-websites",
       "reason": "quality gate rejected draft: a fact has no exact source evidence; a fact has no exact source evidence; a fact has no exact source evidence",
       "at": "2026-12-23T14:18:35.252515+00:00",
-      "pipeline_version": "2"
-    },
-    {
-      "url": "https://techcrunch.com/2026/12/22/cognition-brings-its-ai-coding-agent-devin-to-iphone-and-ipad/",
-      "reason": "quality gate rejected draft: hype language is present",
-      "at": "2026-12-23T06:30:58.158248+00:00",
       "pipeline_version": "2"
     },
     {
@@ -28350,12 +28488,6 @@
       "url": "https://openai.com/index/opening-an-openai-office-in-canada",
       "reason": "quality gate rejected draft: a fact has no exact source evidence; a fact has no exact source evidence",
       "at": "2026-12-23T06:30:58.158248+00:00",
-      "pipeline_version": "2"
-    },
-    {
-      "url": "https://openai.com/index/chatgpt-financial-services-updates",
-      "reason": "quality gate rejected draft: a fact has no exact source evidence",
-      "at": "2026-12-22T23:31:43.923938+00:00",
       "pipeline_version": "2"
     },
     {
