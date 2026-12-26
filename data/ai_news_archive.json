@@ -1,7 +1,205 @@
 {
   "version": 1,
-  "updated_at": "2026-12-25T18:59:00.463692+00:00",
+  "updated_at": "2026-12-26T06:37:21.952746+00:00",
   "articles": [
+    {
+      "path": "news/2026/12/25/flashcua-is-a-fast-open-source-alternative-to-openai-s-skydive-for-computer-use.html",
+      "created_at": "2026-12-26T06:37:21.952746+00:00",
+      "source": {
+        "title": "FlashCUA is a fast, open-source alternative to OpenAI's Skydive for computer use",
+        "url": "https://the-decoder.com/flashcua-is-a-fast-open-source-alternative-to-openais-skydive-for-computer-use/",
+        "source": "The Decoder",
+        "published_at": "2026-12-25T19:35:47+00:00",
+        "display_date": "Dec 25, 2026",
+        "category": "Models & LLMs",
+        "description": "Researchers at Carnegie Mellon University have unveiled FlashCUA, an open-source toolkit that turns open models into AI agents that can operate a computer in real time without specialized training. With FlashCUA, Qwen4-35B-A3B responds in about 100 milliseconds per step on a single B300 GPU, roughly twice as fast as OpenAI's Skydive. The article FlashCUA is a fast, open-source alternative to OpenAI's Skydive for computer use appeared first on The Decoder .",
+        "related": {
+          "title": "Evaluate Pinecone for this workflow",
+          "url": "partner-offers/pinecone-vector-database.html",
+          "offer_id": "pinecone"
+        }
+      },
+      "article": {
+        "headline": "FlashCUA offers faster computer use with open-source AI agents",
+        "summary": "Researchers at Carnegie Mellon University developed FlashCUA, an open-source toolkit that allows AI models to control computers in real time. The system outperforms OpenAI's Skydive in speed but requires further training for production use.",
+        "facts": [
+          {
+            "statement": "FlashCUA is a fast, open-source alternative to OpenAI's Skydive for computer use",
+            "evidence": "FlashCUA is a fast, open-source alternative to OpenAI's Skydive for computer use"
+          },
+          {
+            "statement": "Qwen4-35B-A3B responds in about 100 milliseconds per step on a single B300 GPU",
+            "evidence": "Qwen4-35B-A3B responds in about 100 milliseconds per step on a single B300 GPU"
+          },
+          {
+            "statement": "FlashCUA replaces lengthy XML or JSON commands with a compact format",
+            "evidence": "FlashCUA replaces lengthy XML or JSON commands with a compact format"
+          }
+        ],
+        "why_it_matters": "FlashCUA represents a significant advancement in AI agent capabilities, offering faster real-time computer operations. However, its current performance is limited by the need for further specialized training and potential edge case errors.",
+        "elephant_take": "🐘 鼋 FlashCUA's speed is impressive, but it's still a beta. The system is fast, but models can misinterpret delays as errors, leading to repeated commands. It's a step forward, but not ready for production.",
+        "caveat": "Production use is not recommended without further training due to potential errors and system costs.",
+        "who_should_care": [
+          "AI researchers",
+          "Computer scientists",
+          "Open-source developers"
+        ],
+        "what_to_do": [
+          "Evaluate the toolkit's performance in controlled environments",
+          "Test for edge case handling before deployment",
+          "Monitor system costs and resource usage",
+          "Contribute to further training and refinement"
+        ],
+        "sensitive": false
+      },
+      "quality": {
+        "approved": true,
+        "score": 95,
+        "issues": []
+      },
+      "links": {
+        "guide_url": "search-intent/pinecone-vector-database-pricing.html",
+        "guide_title": "Open the practical buyer guide",
+        "comparison_url": "comparison-lab.html",
+        "comparison_title": "Compare the strongest alternatives",
+        "review_url": "partner-offers/pinecone-vector-database.html",
+        "review_title": "Evaluate Pinecone for this workflow",
+        "elephant_url": "index.html?task=Explain%20what%20FlashCUA%20is%20a%20fast%2C%20open-source%20alternative%20to%20OpenAI%27s%20Skydive%20for%20computer%20use%20changes%20for%20my%20workflow%20and%20help%20me%20choose%20the%20right%20tools#build",
+        "offer_id": "pinecone"
+      }
+    },
+    {
+      "path": "news/2026/12/24/how-claude-code-s-creator-boris-cherny-changed-the-way-he-works-with-his-own-tool.html",
+      "created_at": "2026-12-26T06:37:21.952746+00:00",
+      "source": {
+        "title": "How Claude Code's creator Boris Cherny changed the way he works with his own tool",
+        "url": "https://the-decoder.com/how-claude-codes-creator-boris-cherny-changed-the-way-he-works-with-his-own-tool/",
+        "source": "The Decoder",
+        "published_at": "2026-12-24T15:01:33+00:00",
+        "display_date": "Dec 24, 2026",
+        "category": "Models & LLMs",
+        "description": "Claude Code creator Boris Cherny does 95% of his work in the cloud. Instead of spelling out every step, he hands off entire chunks of work to independent sessions running in auto mode. At Anthropic, Claude now handles most code reviews and even approves pull requests. The article How Claude Code's creator Boris Cherny changed the way he works with his own tool appeared first on The Decoder .",
+        "related": {
+          "title": "Evaluate Kit for this workflow",
+          "url": "partner-offers/kit-creator-email-marketing.html",
+          "offer_id": "kit"
+        }
+      },
+      "article": {
+        "headline": "Boris Cherny's Shift to Cloud-Based Workflow for Claude Code",
+        "summary": "Boris Cherny has transitioned his workflow for Claude Code to a cloud-based system, reducing reliance on local setups and improving efficiency through automation.",
+        "facts": [
+          {
+            "statement": "Cherny now does 95% of his work in the cloud with Claude Code.",
+            "evidence": "He does 95 percent of his work in Claude Code's Projects feature"
+          },
+          {
+            "statement": "Claude Code can run unattended for extended periods in auto mode.",
+            "evidence": "after a quick setup in the cloud, cherny says, claude can now run unattended for"
+          },
+          {
+            "statement": "Cherny recommends giving models larger tasks than initially thought.",
+            "evidence": "recommends deliberately giving the model bigger jobs than you think it can"
+          }
+        ],
+        "why_it_matters": "Boris Cherny's shift to cloud-based workflows for Claude Code highlights a trend in AI development where automation and remote execution are becoming standard. This change not only improves efficiency but also reduces the complexity of local setups, which can be a significant advantage for developers working with large-scale projects.",
+        "elephant_take": "🐘 鼋 Boris Cherny is embracing the cloud to streamline his workflow, proving that even creators of AI tools can benefit from automation. It's a reminder that the future of development is less about manual tasks and more about delegating complex work to intelligent systems.",
+        "caveat": "The shift to cloud-based workflows may not be suitable for all developers, particularly those who rely on local setups for specific tasks.",
+        "who_should_care": [
+          "AI developers",
+          "Software engineers",
+          "Cloud computing enthusiasts"
+        ],
+        "what_to_do": [
+          "Evaluate if cloud-based workflows suit your development needs",
+          "Consider automating repetitive tasks with AI tools",
+          "Assess the trade-offs between local and cloud setups"
+        ],
+        "sensitive": false
+      },
+      "quality": {
+        "approved": true,
+        "score": 95,
+        "issues": []
+      },
+      "links": {
+        "guide_url": "search-intent/kit-creator-email-marketing-pricing.html",
+        "guide_title": "Open the practical buyer guide",
+        "comparison_url": "search-intent/kit-creator-email-marketing-alternatives.html",
+        "comparison_title": "Compare the strongest alternatives",
+        "review_url": "partner-offers/kit-creator-email-marketing.html",
+        "review_title": "Evaluate Kit for this workflow",
+        "elephant_url": "index.html?task=Explain%20what%20How%20Claude%20Code%27s%20creator%20Boris%20Cherny%20changed%20the%20way%20he%20works%20with%20his%20own%20tool%20changes%20for%20my%20workflow%20and%20help%20me%20choose%20the%20right%20tools#build",
+        "offer_id": "kit"
+      }
+    },
+    {
+      "path": "news/2026/12/24/meta-employees-knew-ai-answers-might-drive-traffic-away-from-publishers.html",
+      "created_at": "2026-12-26T06:37:21.952746+00:00",
+      "source": {
+        "title": "Meta employees knew AI answers might ‘drive traffic away from publishers’",
+        "url": "https://www.theverge.com/ai-artificial-intelligence/1062683/meta-entrepreneur-lawsuit-unredacted-quotes",
+        "source": "The Verge AI",
+        "published_at": "2026-12-24T13:08:03+00:00",
+        "display_date": "Dec 24, 2026",
+        "category": "Models & LLMs",
+        "description": "An unredacted filing in the copyright lawsuit between Entrepreneur magazine and Meta directly quotes Meta employees discussing the risk their AI models posed to the websites they were being trained on. One admitted that \"we're benefitting from their content without sharing the benefits($$).\" A variety of Meta employees are quoted across the filing, which was […]",
+        "related": {
+          "title": "Evaluate Pinecone for this workflow",
+          "url": "partner-offers/pinecone-vector-database.html",
+          "offer_id": "pinecone"
+        }
+      },
+      "article": {
+        "headline": "Meta Employees Acknowledge AI Threats To Publishers",
+        "summary": "A lawsuit reveals that Meta employees were aware of the risks their AI models posed to publishers, including driving traffic away from websites and benefiting from content without sharing the benefits.",
+        "facts": [
+          {
+            "statement": "Meta employees acknowledged the risk their AI models posed to publishers.",
+            "evidence": "one admitted that \"we're benefitting from their content without sharing the"
+          },
+          {
+            "statement": "Meta employees discussed the risk of disintermediating websites.",
+            "evidence": "one acknowledged that “we are disintermediating"
+          },
+          {
+            "statement": "Meta employees flagged the risk of driving traffic away from publishers’ links.",
+            "evidence": "another flagged the risk that “[w]e drive traffic away from publishers’"
+          }
+        ],
+        "why_it_matters": "The lawsuit highlights a conflict between tech companies and content creators, as AI models may harm publishers' revenue by redirecting user traffic. This raises concerns about fair compensation for content creators in the age of large language models.",
+        "elephant_take": "🐘 鼋 Meta's AI is a double-edged sword: it benefits users but hurts publishers. The irony is that the very content creators who fuel these models are left out in the cold.",
+        "caveat": "The evidence is limited to a lawsuit filing, which may not represent the full scope of Meta's internal discussions.",
+        "who_should_care": [
+          "Publishers",
+          "Tech companies",
+          "Content creators",
+          "Legal professionals"
+        ],
+        "what_to_do": [
+          "Monitor AI impact on content revenue",
+          "Review data usage policies",
+          "Engage in legal advocacy",
+          "Stay informed about AI ethics"
+        ],
+        "sensitive": true
+      },
+      "quality": {
+        "approved": true,
+        "score": 95,
+        "issues": []
+      },
+      "links": {
+        "guide_url": "search-intent/pinecone-vector-database-pricing.html",
+        "guide_title": "Open the practical buyer guide",
+        "comparison_url": "comparison-lab.html",
+        "comparison_title": "Compare the strongest alternatives",
+        "review_url": "partner-offers/pinecone-vector-database.html",
+        "review_title": "Evaluate Pinecone for this workflow",
+        "elephant_url": "index.html?task=Explain%20what%20Meta%20employees%20knew%20AI%20answers%20might%20%E2%80%98drive%20traffic%20away%20from%20publishers%E2%80%99%20changes%20for%20my%20workflow%20and%20help%20me%20choose%20the%20right%20tools#build",
+        "offer_id": "pinecone"
+      }
+    },
     {
       "path": "news/2026/12/25/openai-explains-how-your-personal-data-shapes-what-chatgpt-finds-on-the-web.html",
       "created_at": "2026-12-25T18:59:00.463692+00:00",
@@ -28931,6 +29129,24 @@
   ],
   "last_failures": [
     {
+      "url": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/",
+      "reason": "quality gate rejected draft: a fact has no exact source evidence",
+      "at": "2026-12-26T06:37:21.952746+00:00",
+      "pipeline_version": "2"
+    },
+    {
+      "url": "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/",
+      "reason": "quality gate rejected draft: a fact has no exact source evidence; a fact has no exact source evidence",
+      "at": "2026-12-26T06:37:21.952746+00:00",
+      "pipeline_version": "2"
+    },
+    {
+      "url": "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/",
+      "reason": "quality gate rejected draft: a fact has no exact source evidence",
+      "at": "2026-12-26T06:37:21.952746+00:00",
+      "pipeline_version": "2"
+    },
+    {
       "url": "https://the-decoder.com/nvidias-open-source-nano-code2video-agent-turns-code-into-editable-3d-scenes/",
       "reason": "quality gate rejected draft: hype language is present",
       "at": "2026-12-25T18:59:00.463692+00:00",
@@ -28967,33 +29183,9 @@
       "pipeline_version": "2"
     },
     {
-      "url": "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/",
-      "reason": "quality gate rejected draft: a fact has no exact source evidence; a fact has no exact source evidence",
-      "at": "2026-12-24T23:14:36.666625+00:00",
-      "pipeline_version": "2"
-    },
-    {
-      "url": "https://the-decoder.com/how-claude-codes-creator-boris-cherny-changed-the-way-he-works-with-his-own-tool/",
-      "reason": "quality gate rejected draft: a fact has no exact source evidence",
-      "at": "2026-12-24T23:14:36.666625+00:00",
-      "pipeline_version": "2"
-    },
-    {
-      "url": "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/",
-      "reason": "quality gate rejected draft: hype language is present",
-      "at": "2026-12-24T23:14:36.666625+00:00",
-      "pipeline_version": "2"
-    },
-    {
       "url": "https://the-decoder.com/gemini-helium-for-cyber-is-googles-latest-ai-model-for-cyber-defense/",
       "reason": "quality gate rejected draft: a fact has no exact source evidence; a fact has no exact source evidence; a fact has no exact source evidence",
       "at": "2026-12-24T23:14:36.666625+00:00",
-      "pipeline_version": "2"
-    },
-    {
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1062683/meta-entrepreneur-lawsuit-unredacted-quotes",
-      "reason": "quality gate rejected draft: a fact has no exact source evidence",
-      "at": "2026-12-24T14:24:17.673838+00:00",
       "pipeline_version": "2"
     },
     {
