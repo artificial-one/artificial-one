@@ -1,10 +1,37 @@
 {
   "coverage": {
     "scheduled_checks": 75,
-    "successful_checks": 70,
+    "successful_checks": 64,
     "tracked_sources": 240
   },
   "events": [
+    {
+      "detected_on": "2026-12-26",
+      "id": "871eafe4b1b67b4f",
+      "kind": "pricing or plan",
+      "message": "A repeated vendor-source observation indicates a pricing or plan change. Recheck the current details before deciding or purchasing.",
+      "source_url": "https://articleforge.com",
+      "tool_id": "article-forge",
+      "tool_name": "Article Forge"
+    },
+    {
+      "detected_on": "2026-12-26",
+      "id": "84156269c49e7766",
+      "kind": "pricing or plan",
+      "message": "A repeated vendor-source observation indicates a pricing or plan change. Recheck the current details before deciding or purchasing.",
+      "source_url": "https://codeium.com",
+      "tool_id": "codeium",
+      "tool_name": "Codeium"
+    },
+    {
+      "detected_on": "2026-12-26",
+      "id": "ec7548135dc1e45b",
+      "kind": "pricing or plan",
+      "message": "A repeated vendor-source observation indicates a pricing or plan change. Recheck the current details before deciding or purchasing.",
+      "source_url": "https://databricks.com",
+      "tool_id": "databricks-ai",
+      "tool_name": "Databricks AI"
+    },
     {
       "detected_on": "2026-12-25",
       "id": "5c35bad6682db455",
@@ -1777,36 +1804,9 @@
       "source_url": "https://www.leadpages.com",
       "tool_id": "leadpages",
       "tool_name": "Leadpages"
-    },
-    {
-      "detected_on": "2026-11-17",
-      "id": "7142f59664efcd1c",
-      "kind": "pricing or plan",
-      "message": "A repeated vendor-source observation indicates a pricing or plan change. Recheck the current details before deciding or purchasing.",
-      "source_url": "https://www.plesk.com/",
-      "tool_id": "plesk",
-      "tool_name": "Plesk"
-    },
-    {
-      "detected_on": "2026-11-17",
-      "id": "9830beef24334304",
-      "kind": "pricing or plan",
-      "message": "A repeated vendor-source observation indicates a pricing or plan change. Recheck the current details before deciding or purchasing.",
-      "source_url": "https://www.foxit.com/",
-      "tool_id": "foxit",
-      "tool_name": "Foxit"
-    },
-    {
-      "detected_on": "2026-11-17",
-      "id": "4fd089bce59abefc",
-      "kind": "pricing or plan",
-      "message": "A repeated vendor-source observation indicates a pricing or plan change. Recheck the current details before deciding or purchasing.",
-      "source_url": "https://www.learnworlds.com/",
-      "tool_id": "learnworlds",
-      "tool_name": "LearnWorlds"
     }
   ],
   "method": "two-consecutive-observation vendor-source monitor",
-  "updated_at": "2026-12-25",
+  "updated_at": "2026-12-26",
   "version": 1
 }
