@@ -1,10 +1,55 @@
 {
   "coverage": {
     "scheduled_checks": 75,
-    "successful_checks": 64,
+    "successful_checks": 57,
     "tracked_sources": 240
   },
   "events": [
+    {
+      "detected_on": "2026-12-27",
+      "id": "f7bfa45144e49584",
+      "kind": "pricing or plan",
+      "message": "A repeated vendor-source observation indicates a pricing or plan change. Recheck the current details before deciding or purchasing.",
+      "source_url": "https://heygen.com",
+      "tool_id": "heygen",
+      "tool_name": "HeyGen"
+    },
+    {
+      "detected_on": "2026-12-27",
+      "id": "e0bf25672138519d",
+      "kind": "availability",
+      "message": "A repeated vendor-source observation indicates a availability change. Recheck the current details before deciding or purchasing.",
+      "source_url": "https://murf.ai",
+      "tool_id": "murf-ai",
+      "tool_name": "Murf AI"
+    },
+    {
+      "detected_on": "2026-12-27",
+      "id": "82ac00e258f31d1e",
+      "kind": "availability",
+      "message": "A repeated vendor-source observation indicates a availability change. Recheck the current details before deciding or purchasing.",
+      "source_url": "https://murf.ai",
+      "tool_id": "murf-studio",
+      "tool_name": "Murf Studio"
+    },
+    {
+      "detected_on": "2026-12-27",
+      "id": "b2df205962619ee6",
+      "kind": "feature or product",
+      "message": "A repeated vendor-source observation indicates a feature or product change. Recheck the current details before deciding or purchasing.",
+      "source_url": "https://predis.ai",
+      "tool_id": "predis-ai",
+      "tool_name": "Predis.ai"
+    },
+    {
+      "detected_on": "2026-12-27",
+      "id": "05276332d618058e",
+      "kind": "pricing or plan",
+      "message": "A repeated vendor-source observation indicates a pricing or plan change. Recheck the current details before deciding or purchasing.",
+      "source_url": "https://runwayml.com",
+      "tool_id": "runway",
+      "tool_name": "Runway"
+    },
     {
       "detected_on": "2026-12-26",
       "id": "871eafe4b1b67b4f",
@@ -1759,54 +1804,9 @@
       "source_url": "https://marketmuse.com",
       "tool_id": "marketmuse",
       "tool_name": "MarketMuse"
-    },
-    {
-      "detected_on": "2026-11-18",
-      "id": "d1a3502721e51099",
-      "kind": "pricing or plan",
-      "message": "A repeated vendor-source observation indicates a pricing or plan change. Recheck the current details before deciding or purchasing.",
-      "source_url": "https://copysmith.ai",
-      "tool_id": "copysmith",
-      "tool_name": "Copysmith"
-    },
-    {
-      "detected_on": "2026-11-18",
-      "id": "9bd22f3180bbead7",
-      "kind": "pricing or plan",
-      "message": "A repeated vendor-source observation indicates a pricing or plan change. Recheck the current details before deciding or purchasing.",
-      "source_url": "https://getimg.ai",
-      "tool_id": "getimg-ai",
-      "tool_name": "Getimg.ai"
-    },
-    {
-      "detected_on": "2026-11-17",
-      "id": "30d30562536244c9",
-      "kind": "pricing or plan",
-      "message": "A repeated vendor-source observation indicates a pricing or plan change. Recheck the current details before deciding or purchasing.",
-      "source_url": "https://www.amplemarket.com",
-      "tool_id": "amplemarket",
-      "tool_name": "Amplemarket"
-    },
-    {
-      "detected_on": "2026-11-17",
-      "id": "e07d364b32c25567",
-      "kind": "pricing or plan",
-      "message": "A repeated vendor-source observation indicates a pricing or plan change. Recheck the current details before deciding or purchasing.",
-      "source_url": "https://www.close.com/partners/partner-program-agreement",
-      "tool_id": "close",
-      "tool_name": "Close"
-    },
-    {
-      "detected_on": "2026-11-17",
-      "id": "cab774f045d8d1e6",
-      "kind": "pricing or plan",
-      "message": "A repeated vendor-source observation indicates a pricing or plan change. Recheck the current details before deciding or purchasing.",
-      "source_url": "https://www.leadpages.com",
-      "tool_id": "leadpages",
-      "tool_name": "Leadpages"
     }
   ],
   "method": "two-consecutive-observation vendor-source monitor",
-  "updated_at": "2026-12-26",
+  "updated_at": "2026-12-27",
   "version": 1
 }
