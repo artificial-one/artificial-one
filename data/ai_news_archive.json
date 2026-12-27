@@ -1,7 +1,203 @@
 {
   "version": 1,
-  "updated_at": "2026-12-26T22:24:39.809091+00:00",
+  "updated_at": "2026-12-27T06:30:40.003142+00:00",
   "articles": [
+    {
+      "path": "news/2026/12/26/anthropic-s-internal-model-7-can-solve-complex-problems-without-showing-its-work.html",
+      "created_at": "2026-12-27T06:30:40.003142+00:00",
+      "source": {
+        "title": "Anthropic's internal \"Model 7\" can solve complex problems without showing its work",
+        "url": "https://the-decoder.com/anthropics-internal-model-7-can-solve-complex-problems-without-showing-its-work/",
+        "source": "The Decoder",
+        "published_at": "2026-12-26T19:10:36+00:00",
+        "display_date": "Dec 26, 2026",
+        "category": "Models & LLMs",
+        "description": "Anthropic's unreleased Model 7 solves tough math problems without spelling out its reasoning and can even write attack code in fewer than 320 characters. Its ability to do so much \"in its head\" could make AI systems much harder to monitor. In a study by METR, the model also saw through about half of the automated safety tests it encountered. The article Anthropic's internal \"Model 7\" can solve complex problems without showing its work appeared first on The Decoder .",
+        "related": {
+          "title": "Evaluate Pinecone for this workflow",
+          "url": "partner-offers/pinecone-vector-database.html",
+          "offer_id": "pinecone"
+        }
+      },
+      "article": {
+        "headline": "Anthropic's Model 7 Solves Complex Problems Without Showing Work",
+        "summary": "Anthropic's unreleased Model 7 can solve complex problems without spelling out its reasoning, raising concerns about AI monitoring and safety.",
+        "facts": [
+          {
+            "statement": "Model 7 solves complex problems without showing its work",
+            "evidence": "anthropic's internal \"model 7\" can solve complex problems without showing its work"
+          },
+          {
+            "statement": "Model 7 can write attack code in fewer than 320 characters",
+            "evidence": "can write attack code in fewer than 320 characters"
+          },
+          {
+            "statement": "Model 7 passes half of automated safety tests without showing reasoning",
+            "evidence": "the model also saw through about half of the automated safety tests it encountered"
+          }
+        ],
+        "why_it_matters": "Anthropic's Model 7 demonstrates advanced problem-solving capabilities without revealing its internal processes, which could complicate monitoring and pose new challenges for AI safety. This ability to operate in 'head-only' mode may make systems harder to audit and could have implications for both security and transparency.",
+        "elephant_take": "🐘 鼋Model 7's ability to solve problems without showing work is a double-edged sword—while impressive, it raises serious concerns about accountability and oversight. The 'think step by step' prompt, once a tool for clarity, now highlights the opacity of AI decision-making.",
+        "caveat": "The evidence is based on internal testing and may not reflect real-world performance or safety implications.",
+        "who_should_care": [
+          "AI researchers",
+          "Safety evaluators",
+          "Tech companies"
+        ],
+        "what_to_do": [
+          "Monitor AI transparency practices",
+          "Conduct regular safety audits",
+          "Investigate ethical implications of opaque AI systems"
+        ],
+        "sensitive": true
+      },
+      "quality": {
+        "approved": true,
+        "score": 95,
+        "issues": []
+      },
+      "links": {
+        "guide_url": "search-intent/pinecone-vector-database-pricing.html",
+        "guide_title": "Open the practical buyer guide",
+        "comparison_url": "comparison-lab.html",
+        "comparison_title": "Compare the strongest alternatives",
+        "review_url": "partner-offers/pinecone-vector-database.html",
+        "review_title": "Evaluate Pinecone for this workflow",
+        "elephant_url": "index.html?task=Explain%20what%20Anthropic%27s%20internal%20%22Model%207%22%20can%20solve%20complex%20problems%20without%20showing%20its%20work%20changes%20for%20my%20workflow%20and%20help%20me%20choose%20the%20right%20tools#build",
+        "offer_id": "pinecone"
+      }
+    },
+    {
+      "path": "news/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude.html",
+      "created_at": "2026-12-27T06:30:40.003142+00:00",
+      "source": {
+        "title": "Popular to-do app Things now works with ChatGPT and Claude",
+        "url": "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/",
+        "source": "TechCrunch AI",
+        "published_at": "2026-12-24T15:00:00+00:00",
+        "display_date": "Dec 24, 2026",
+        "category": "Models & LLMs",
+        "description": "Users can now ask their preferred AI assistant to create to-dos, organize projects, and manage their schedules in Things.",
+        "related": {
+          "title": "Evaluate Pinecone for this workflow",
+          "url": "partner-offers/pinecone-vector-database.html",
+          "offer_id": "pinecone"
+        }
+      },
+      "article": {
+        "headline": "AI Integration Expands for Productivity App Things",
+        "summary": "The popular productivity app Things now supports integration with AI assistants like ChatGPT and Claude, allowing users to manage tasks and projects through AI. This update reflects a broader trend in productivity tools embracing third-party AI agents.",
+        "facts": [
+          {
+            "statement": "Things app now supports integration with ChatGPT and Claude",
+            "evidence": "Popular to-do app Things now works with ChatGPT and Claude"
+          },
+          {
+            "statement": "AI apps can use Things to create to-dos, organize projects, and manage schedules",
+            "evidence": "users can now ask their preferred ai assistant to create to-dos, organize projects, and manage their schedules in"
+          },
+          {
+            "statement": "Things app supports Model Context Protocol (MCP) for AI integrations",
+            "evidence": "The company announced this week its support for Model Context Protocol (MCP) in public beta"
+          }
+        ],
+        "why_it_matters": "This integration marks a significant shift in productivity tools, allowing users to leverage their existing AI assistants for task management. It reflects a growing trend where AI is becoming more integrated into everyday workflows, enhancing user efficiency and convenience.",
+        "elephant_take": "🐘 鼋 Things is turning its attention to AI, but it's not clear if this move will make the app more useful or just more complicated. The integration with ChatGPT and Claude is a step in the right direction, but users will need to navigate new features carefully.",
+        "caveat": "Users may find the new AI integrations complex and require time to adjust to using AI for task management.",
+        "who_should_care": [
+          "Productivity app developers",
+          "AI enthusiasts",
+          "Tech professionals"
+        ],
+        "what_to_do": [
+          "Update Things app to version 3.26 for MCP support",
+          "Follow setup instructions for local or cloud MCP server",
+          "Explore how AI assistants can manage tasks within Things",
+          "Consider the implications of AI integration on workflow efficiency"
+        ],
+        "sensitive": false
+      },
+      "quality": {
+        "approved": true,
+        "score": 95,
+        "issues": []
+      },
+      "links": {
+        "guide_url": "search-intent/pinecone-vector-database-pricing.html",
+        "guide_title": "Open the practical buyer guide",
+        "comparison_url": "comparison-lab.html",
+        "comparison_title": "Compare the strongest alternatives",
+        "review_url": "partner-offers/pinecone-vector-database.html",
+        "review_title": "Evaluate Pinecone for this workflow",
+        "elephant_url": "index.html?task=Explain%20what%20Popular%20to-do%20app%20Things%20now%20works%20with%20ChatGPT%20and%20Claude%20changes%20for%20my%20workflow%20and%20help%20me%20choose%20the%20right%20tools#build",
+        "offer_id": "pinecone"
+      }
+    },
+    {
+      "path": "news/2026/12/22/the-new-chatgpt-for-financial-services-gets-smarter-with-gpt-6-3-astra.html",
+      "created_at": "2026-12-27T06:30:40.003142+00:00",
+      "source": {
+        "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
+        "url": "https://openai.com/index/chatgpt-financial-services-updates",
+        "source": "OpenAI",
+        "published_at": "2026-12-22T19:00:00+00:00",
+        "display_date": "Dec 22, 2026",
+        "category": "Models & LLMs",
+        "description": "Explore the new ChatGPT for Financial Services with GPT-6.3 Astra: stronger financial reasoning, improved financial search, company screening tools, and expanded financial data.",
+        "related": {
+          "title": "Evaluate Pinecone for this workflow",
+          "url": "partner-offers/pinecone-vector-database.html",
+          "offer_id": "pinecone"
+        }
+      },
+      "article": {
+        "headline": "New ChatGPT for Financial Services Gets Smarter with GPT-6.3 Astra",
+        "summary": "OpenAI releases an updated ChatGPT for financial services with GPT-6.3 Astra, offering improved financial reasoning, search tools, and data sources to aid professionals in evaluating investment opportunities.",
+        "facts": [
+          {
+            "statement": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
+            "evidence": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra"
+          },
+          {
+            "statement": "GPT-6.3 Astra improves financial reasoning and judgment",
+            "evidence": "Stronger financial reasoning and judgment, improved financial search"
+          },
+          {
+            "statement": "The model is trained to use financial search tools more effectively",
+            "evidence": "we also trained it to use financial search tools more"
+          }
+        ],
+        "why_it_matters": "This update aims to enhance the capabilities of financial professionals by providing better reasoning, search, and data integration tools. It addresses the challenges of analyzing complex financial documents and making informed investment decisions.",
+        "elephant_take": "🐘 鼋 The new GPT-6.3 Astra is a step forward for financial AI, but it's still just a tool—human judgment remains crucial in interpreting financial data accurately.",
+        "caveat": "The model's performance is evaluated internally, and real-world effectiveness may vary.",
+        "who_should_care": [
+          "Financial analysts",
+          "Investment firms",
+          "Financial institutions"
+        ],
+        "what_to_do": [
+          "Evaluate the new tools for their potential to improve financial analysis",
+          "Stay informed about updates in AI-driven financial services",
+          "Consult with experts to ensure proper use of AI tools"
+        ],
+        "sensitive": false
+      },
+      "quality": {
+        "approved": true,
+        "score": 95,
+        "issues": []
+      },
+      "links": {
+        "guide_url": "search-intent/pinecone-vector-database-pricing.html",
+        "guide_title": "Open the practical buyer guide",
+        "comparison_url": "comparison-lab.html",
+        "comparison_title": "Compare the strongest alternatives",
+        "review_url": "partner-offers/pinecone-vector-database.html",
+        "review_title": "Evaluate Pinecone for this workflow",
+        "elephant_url": "index.html?task=Explain%20what%20The%20new%20ChatGPT%20for%20Financial%20Services%20gets%20smarter%20with%20GPT-6.3%20Astra%20changes%20for%20my%20workflow%20and%20help%20me%20choose%20the%20right%20tools#build",
+        "offer_id": "pinecone"
+      }
+    },
     {
       "path": "news/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back.html",
       "created_at": "2026-12-26T22:24:39.809091+00:00",
@@ -29390,6 +29586,24 @@
   ],
   "last_failures": [
     {
+      "url": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/",
+      "reason": "quality gate rejected draft: Elephant commentary is not specific to this story",
+      "at": "2026-12-27T06:30:40.003142+00:00",
+      "pipeline_version": "2"
+    },
+    {
+      "url": "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/",
+      "reason": "quality gate rejected draft: a fact has no exact source evidence",
+      "at": "2026-12-27T06:30:40.003142+00:00",
+      "pipeline_version": "2"
+    },
+    {
+      "url": "https://openai.com/index/opening-an-openai-office-in-canada",
+      "reason": "quality gate rejected draft: a fact has no exact source evidence",
+      "at": "2026-12-27T06:30:40.003142+00:00",
+      "pipeline_version": "2"
+    },
+    {
       "url": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/",
       "reason": "quality gate rejected draft: a fact has no exact source evidence; Elephant commentary is not specific to this story",
       "at": "2026-12-26T22:24:39.809091+00:00",
@@ -29438,24 +29652,6 @@
       "pipeline_version": "2"
     },
     {
-      "url": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/",
-      "reason": "quality gate rejected draft: a fact has no exact source evidence",
-      "at": "2026-12-26T06:37:21.952746+00:00",
-      "pipeline_version": "2"
-    },
-    {
-      "url": "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/",
-      "reason": "quality gate rejected draft: a fact has no exact source evidence; a fact has no exact source evidence",
-      "at": "2026-12-26T06:37:21.952746+00:00",
-      "pipeline_version": "2"
-    },
-    {
-      "url": "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/",
-      "reason": "quality gate rejected draft: a fact has no exact source evidence",
-      "at": "2026-12-26T06:37:21.952746+00:00",
-      "pipeline_version": "2"
-    },
-    {
       "url": "https://the-decoder.com/nvidias-open-source-nano-code2video-agent-turns-code-into-editable-3d-scenes/",
       "reason": "quality gate rejected draft: hype language is present",
       "at": "2026-12-25T18:59:00.463692+00:00",
@@ -29498,12 +29694,6 @@
       "pipeline_version": "2"
     },
     {
-      "url": "https://openai.com/index/chatgpt-financial-services-updates",
-      "reason": "quality gate rejected draft: a fact has no exact source evidence",
-      "at": "2026-12-24T14:24:17.673838+00:00",
-      "pipeline_version": "2"
-    },
-    {
       "url": "https://www.theverge.com/ai-artificial-intelligence/1061790/grammarly-expert-review-ai-lawsuit-settlement",
       "reason": "quality gate rejected draft: Elephant commentary is not specific to this story",
       "at": "2026-12-24T06:41:15.669664+00:00",
@@ -29524,12 +29714,6 @@
     {
       "url": "https://the-decoder.com/anthropic-filters-out-select-training-data-that-could-turn-claude-against-the-company/",
       "reason": "",
-      "at": "2026-12-23T06:30:58.158248+00:00",
-      "pipeline_version": "2"
-    },
-    {
-      "url": "https://openai.com/index/opening-an-openai-office-in-canada",
-      "reason": "quality gate rejected draft: a fact has no exact source evidence; a fact has no exact source evidence",
       "at": "2026-12-23T06:30:58.158248+00:00",
       "pipeline_version": "2"
     },

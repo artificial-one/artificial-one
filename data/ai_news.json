@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-26T22:24:07.469828+00:00",
+  "updated_at": "2026-12-27T06:30:36.652232+00:00",
   "items": [
     {
       "title": "North Korean crypto hacks are reportedly powered by AI and social engineering",
@@ -15,6 +15,21 @@
         "url": "ai-tool-finder.html",
         "offer_id": ""
       }
+    },
+    {
+      "title": "Anthropic's internal \"Model 7\" can solve complex problems without showing its work",
+      "url": "https://the-decoder.com/anthropics-internal-model-7-can-solve-complex-problems-without-showing-its-work/",
+      "source": "The Decoder",
+      "published_at": "2026-12-26T19:10:36+00:00",
+      "display_date": "Dec 26, 2026",
+      "category": "Models & LLMs",
+      "description": "Anthropic's unreleased Model 7 solves tough math problems without spelling out its reasoning and can even write attack code in fewer than 320 characters. Its ability to do so much \"in its head\" could make AI systems much harder to monitor. In a study by METR, the model also saw through about half of the automated safety tests it encountered. The article Anthropic's internal \"Model 7\" can solve complex problems without showing its work appeared first on The Decoder .",
+      "related": {
+        "title": "Evaluate Pinecone for this workflow",
+        "url": "partner-offers/pinecone-vector-database.html",
+        "offer_id": "pinecone"
+      },
+      "archive_url": "news/2026/12/26/anthropic-s-internal-model-7-can-solve-complex-problems-without-showing-its-work.html"
     },
     {
       "title": "Study finds AI chatbots abandon safe medical advice when users push back",
@@ -118,20 +133,6 @@
       }
     },
     {
-      "title": "Researchers strip 97% of neurons from Alibaba's Qwen model and find its reasoning core still intact",
-      "url": "https://the-decoder.com/researchers-strip-97-of-neurons-from-alibabas-qwen-model-and-find-its-reasoning-core-still-intact/",
-      "source": "The Decoder",
-      "published_at": "2026-12-26T08:00:06+00:00",
-      "display_date": "Dec 26, 2026",
-      "category": "Models & LLMs",
-      "description": "Project Cale has isolated a \"reasoning core\" with just around 3 billion parameters from Alibaba's 35-billion-parameter Qwen model without retraining it. Even after the team removed 97 percent of its MoE neurons, the model could still solve logic problems and use tools, though it lost factual knowledge. The developers hope to bring powerful AI models to laptops and smartphones that can run them locally. The article Researchers strip 97% of neurons from Alibaba's Qwen model and find its reasoning",
-      "related": {
-        "title": "Evaluate Rank Prompt for this workflow",
-        "url": "partner-offers/rank-prompt-ai-visibility.html",
-        "offer_id": "rank-prompt"
-      }
-    },
-    {
       "title": "2026 was the year AI pace-quitting became a thing",
       "url": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/",
       "source": "TechCrunch AI",
@@ -171,7 +172,8 @@
         "title": "Evaluate Pinecone for this workflow",
         "url": "partner-offers/pinecone-vector-database.html",
         "offer_id": "pinecone"
-      }
+      },
+      "archive_url": "news/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude.html"
     },
     {
       "title": "Meta employees knew AI answers might ‘drive traffic away from publishers’",
@@ -288,7 +290,8 @@
         "title": "Evaluate Pinecone for this workflow",
         "url": "partner-offers/pinecone-vector-database.html",
         "offer_id": "pinecone"
-      }
+      },
+      "archive_url": "news/2026/12/22/the-new-chatgpt-for-financial-services-gets-smarter-with-gpt-6-3-astra.html"
     },
     {
       "title": "An update on OpenAI’s approach to safety cases",
