@@ -1,7 +1,73 @@
 {
   "version": 1,
-  "updated_at": "2026-12-27T06:30:40.003142+00:00",
+  "updated_at": "2026-12-27T13:56:45.844319+00:00",
   "articles": [
+    {
+      "path": "news/2026/12/27/openai-says-its-ai-has-now-solved-the-stronger-version-of-a-millennium-prize-probl.html",
+      "created_at": "2026-12-27T13:56:45.844319+00:00",
+      "source": {
+        "title": "OpenAI says its AI has now solved the stronger version of a Millennium Prize Problem",
+        "url": "https://the-decoder.com/openai-says-its-ai-has-now-solved-the-stronger-version-of-a-millennium-prize-problem/",
+        "source": "The Decoder",
+        "published_at": "2026-12-27T10:45:24+00:00",
+        "display_date": "Dec 27, 2026",
+        "category": "Models & LLMs",
+        "description": "OpenAI says its AI proved the stronger version of the Birch and Swinnerton-Dyer conjecture in just six days. Math professor Abhishek Saha says the model developed two new theories that could fill hefty books. He sees signs of \"something RSI-like,\" or recursive self-improvement, at OpenAI. The article OpenAI says its AI has now solved the stronger version of a Millennium Prize Problem appeared first on The Decoder .",
+        "related": {
+          "title": "Evaluate Pinecone for this workflow",
+          "url": "partner-offers/pinecone-vector-database.html",
+          "offer_id": "pinecone"
+        }
+      },
+      "article": {
+        "headline": "OpenAI Solves Stronger Version of Math Conjecture in Weeks",
+        "summary": "OpenAI claims its AI solved a complex math problem in weeks, with experts calling it a breakthrough. The model developed new theories and improved proofs rapidly.",
+        "facts": [
+          {
+            "statement": "OpenAI's AI solved a stronger version of the Birch and Swinnerton-Dyer conjecture",
+            "evidence": "OpenAI says its AI has proved the stronger form of the Birch and Swinnerton-Dyer conjecture"
+          },
+          {
+            "statement": "The model developed new mathematical theories in weeks",
+            "evidence": "the model developed two new mathematical theories, one of which alone spans four lengthy companion papers"
+          },
+          {
+            "statement": "The proof transition was rapid",
+            "evidence": "It took OpenAI just six days to go from the weaker proof to the stronger one"
+          }
+        ],
+        "why_it_matters": "This breakthrough highlights the potential of AI in solving complex mathematical problems, raising questions about the speed and depth of AI-driven innovation. It also underscores the need for independent verification in scientific claims.",
+        "elephant_take": "🐘 鼋 The speed at which OpenAI's AI solved a major math problem is staggering, but the real test is whether the proof holds up under scrutiny. It's a glimpse into how AI might reshape research, but not all breakthroughs are created equal.",
+        "caveat": "The claims require independent verification and may be overhyped. The mathematical community must confirm the results before accepting them as valid.",
+        "who_should_care": [
+          "Mathematicians",
+          "AI Researchers",
+          "Tech Companies"
+        ],
+        "what_to_do": [
+          "Verify the proof through peer review",
+          "Monitor OpenAI's progress in mathematical research",
+          "Stay skeptical of rapid AI breakthroughs",
+          "Engage with the academic community for validation"
+        ],
+        "sensitive": false
+      },
+      "quality": {
+        "approved": true,
+        "score": 95,
+        "issues": []
+      },
+      "links": {
+        "guide_url": "search-intent/pinecone-vector-database-pricing.html",
+        "guide_title": "Open the practical buyer guide",
+        "comparison_url": "comparison-lab.html",
+        "comparison_title": "Compare the strongest alternatives",
+        "review_url": "partner-offers/pinecone-vector-database.html",
+        "review_title": "Evaluate Pinecone for this workflow",
+        "elephant_url": "index.html?task=Explain%20what%20OpenAI%20says%20its%20AI%20has%20now%20solved%20the%20stronger%20version%20of%20a%20Millennium%20Prize%20Problem%20changes%20for%20my%20workflow%20and%20help%20me%20choose%20the%20right%20tools#build",
+        "offer_id": "pinecone"
+      }
+    },
     {
       "path": "news/2026/12/26/anthropic-s-internal-model-7-can-solve-complex-problems-without-showing-its-work.html",
       "created_at": "2026-12-27T06:30:40.003142+00:00",
@@ -29586,6 +29652,36 @@
   ],
   "last_failures": [
     {
+      "url": "https://the-decoder.com/pangrams-ai-detector-isnt-nearly-as-trustworthy-as-some-people-think-new-testing-shows/",
+      "reason": "quality gate rejected draft: a fact has no exact source evidence; a fact has no exact source evidence; a fact has no exact source evidence",
+      "at": "2026-12-27T13:56:45.844319+00:00",
+      "pipeline_version": "2"
+    },
+    {
+      "url": "https://the-decoder.com/dont-push-chatgpt-and-other-chatbots-too-hard-on-medical-advice-study-warns/",
+      "reason": "quality gate rejected draft: a fact has no exact source evidence; a fact has no exact source evidence",
+      "at": "2026-12-27T13:56:45.844319+00:00",
+      "pipeline_version": "2"
+    },
+    {
+      "url": "https://the-decoder.com/ai-generated-more-than-100000-fake-citations-in-scientific-papers-last-year-and-peer-review-missed-nearly-half/",
+      "reason": "quality gate rejected draft: a fact has no exact source evidence",
+      "at": "2026-12-27T13:56:45.844319+00:00",
+      "pipeline_version": "2"
+    },
+    {
+      "url": "https://the-decoder.com/alibaba-says-its-new-ai-music-model-happyshrimp-2-0-can-copy-a-singers-voice-accent-and-all/",
+      "reason": "quality gate rejected draft: a fact has no exact source evidence; a fact has no exact source evidence",
+      "at": "2026-12-27T13:56:45.844319+00:00",
+      "pipeline_version": "2"
+    },
+    {
+      "url": "https://openai.com/index/voyager",
+      "reason": "quality gate rejected draft: a fact has no exact source evidence; a fact has no exact source evidence; a fact has no exact source evidence",
+      "at": "2026-12-27T13:56:45.844319+00:00",
+      "pipeline_version": "2"
+    },
+    {
       "url": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/",
       "reason": "quality gate rejected draft: Elephant commentary is not specific to this story",
       "at": "2026-12-27T06:30:40.003142+00:00",
@@ -29625,24 +29721,6 @@
       "url": "https://www.theverge.com/ai-artificial-intelligence/1062107/anthropic-metr-evaluation-cheating-safeguards",
       "reason": "quality gate rejected draft: a fact has no exact source evidence; a fact has no exact source evidence",
       "at": "2026-12-26T22:24:39.809091+00:00",
-      "pipeline_version": "2"
-    },
-    {
-      "url": "https://the-decoder.com/dont-push-chatgpt-and-other-chatbots-too-hard-on-medical-advice-study-warns/",
-      "reason": "quality gate rejected draft: a fact has no exact source evidence",
-      "at": "2026-12-26T13:42:01.980479+00:00",
-      "pipeline_version": "2"
-    },
-    {
-      "url": "https://the-decoder.com/ai-generated-more-than-100000-fake-citations-in-scientific-papers-last-year-and-peer-review-missed-nearly-half/",
-      "reason": "quality gate rejected draft: a fact has no exact source evidence",
-      "at": "2026-12-26T13:42:01.980479+00:00",
-      "pipeline_version": "2"
-    },
-    {
-      "url": "https://the-decoder.com/alibaba-says-its-new-ai-music-model-happyshrimp-2-0-can-copy-a-singers-voice-accent-and-all/",
-      "reason": "quality gate rejected draft: a fact has no exact source evidence",
-      "at": "2026-12-26T13:42:01.980479+00:00",
       "pipeline_version": "2"
     },
     {
@@ -29743,12 +29821,6 @@
     },
     {
       "url": "https://techcrunch.com/2026/12/21/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/",
-      "reason": "quality gate rejected draft: a fact has no exact source evidence; a fact has no exact source evidence",
-      "at": "2026-12-21T16:09:40.016854+00:00",
-      "pipeline_version": "2"
-    },
-    {
-      "url": "https://openai.com/index/voyager",
       "reason": "quality gate rejected draft: a fact has no exact source evidence; a fact has no exact source evidence",
       "at": "2026-12-21T16:09:40.016854+00:00",
       "pipeline_version": "2"
