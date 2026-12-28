@@ -1,10 +1,91 @@
 {
   "coverage": {
     "scheduled_checks": 75,
-    "successful_checks": 57,
+    "successful_checks": 67,
     "tracked_sources": 240
   },
   "events": [
+    {
+      "detected_on": "2026-12-28",
+      "id": "f4397f4c04466b81",
+      "kind": "pricing or plan",
+      "message": "A repeated vendor-source observation indicates a pricing or plan change. Recheck the current details before deciding or purchasing.",
+      "source_url": "https://speechify.com",
+      "tool_id": "speechify",
+      "tool_name": "Speechify"
+    },
+    {
+      "detected_on": "2026-12-28",
+      "id": "cab07cf71120c77a",
+      "kind": "availability",
+      "message": "A repeated vendor-source observation indicates a availability change. Recheck the current details before deciding or purchasing.",
+      "source_url": "https://sourcegraph.com/cody",
+      "tool_id": "sourcegraph-cody",
+      "tool_name": "Sourcegraph Cody"
+    },
+    {
+      "detected_on": "2026-12-28",
+      "id": "33f79882b6ee83e5",
+      "kind": "pricing or plan",
+      "message": "A repeated vendor-source observation indicates a pricing or plan change. Recheck the current details before deciding or purchasing.",
+      "source_url": "https://submagic.co",
+      "tool_id": "submagic",
+      "tool_name": "Submagic"
+    },
+    {
+      "detected_on": "2026-12-28",
+      "id": "e49b68106e688595",
+      "kind": "pricing or plan",
+      "message": "A repeated vendor-source observation indicates a pricing or plan change. Recheck the current details before deciding or purchasing.",
+      "source_url": "https://synthesia.io",
+      "tool_id": "synthesia",
+      "tool_name": "Synthesia"
+    },
+    {
+      "detected_on": "2026-12-28",
+      "id": "832e452710a84fe3",
+      "kind": "pricing or plan",
+      "message": "A repeated vendor-source observation indicates a pricing or plan change. Recheck the current details before deciding or purchasing.",
+      "source_url": "https://voicemod.net",
+      "tool_id": "voicemod",
+      "tool_name": "Voicemod"
+    },
+    {
+      "detected_on": "2026-12-28",
+      "id": "e0b39ea42e40132a",
+      "kind": "pricing or plan",
+      "message": "A repeated vendor-source observation indicates a pricing or plan change. Recheck the current details before deciding or purchasing.",
+      "source_url": "https://www.amplemarket.com",
+      "tool_id": "amplemarket",
+      "tool_name": "Amplemarket"
+    },
+    {
+      "detected_on": "2026-12-28",
+      "id": "6cb5a8fdf27b4c23",
+      "kind": "pricing or plan",
+      "message": "A repeated vendor-source observation indicates a pricing or plan change. Recheck the current details before deciding or purchasing.",
+      "source_url": "https://www.castmagic.io/affiliate-terms",
+      "tool_id": "castmagic",
+      "tool_name": "Castmagic"
+    },
+    {
+      "detected_on": "2026-12-28",
+      "id": "7776ac18182b1605",
+      "kind": "pricing or plan",
+      "message": "A repeated vendor-source observation indicates a pricing or plan change. Recheck the current details before deciding or purchasing.",
+      "source_url": "https://www.databox.com/",
+      "tool_id": "databox",
+      "tool_name": "Databox"
+    },
+    {
+      "detected_on": "2026-12-28",
+      "id": "2a3f1fbac60f6a0d",
+      "kind": "pricing or plan",
+      "message": "A repeated vendor-source observation indicates a pricing or plan change. Recheck the current details before deciding or purchasing.",
+      "source_url": "https://www.descript.com/",
+      "tool_id": "descript",
+      "tool_name": "Descript"
+    },
     {
       "detected_on": "2026-12-27",
       "id": "f7bfa45144e49584",
@@ -1723,90 +1804,9 @@
       "source_url": "https://dovetail.com",
       "tool_id": "dovetail",
       "tool_name": "Dovetail"
-    },
-    {
-      "detected_on": "2026-11-21",
-      "id": "50befe3901c0ec68",
-      "kind": "pricing or plan",
-      "message": "A repeated vendor-source observation indicates a pricing or plan change. Recheck the current details before deciding or purchasing.",
-      "source_url": "https://fathom.video",
-      "tool_id": "fathom",
-      "tool_name": "Fathom"
-    },
-    {
-      "detected_on": "2026-11-21",
-      "id": "d1ed9d1d2345d39e",
-      "kind": "pricing or plan",
-      "message": "A repeated vendor-source observation indicates a pricing or plan change. Recheck the current details before deciding or purchasing.",
-      "source_url": "https://closerscopy.com",
-      "tool_id": "closers-copy",
-      "tool_name": "Closers Copy"
-    },
-    {
-      "detected_on": "2026-11-21",
-      "id": "5dfc238cb504caa3",
-      "kind": "pricing or plan",
-      "message": "A repeated vendor-source observation indicates a pricing or plan change. Recheck the current details before deciding or purchasing.",
-      "source_url": "https://heygen.com",
-      "tool_id": "heygen",
-      "tool_name": "HeyGen"
-    },
-    {
-      "detected_on": "2026-11-21",
-      "id": "5455eb616857733f",
-      "kind": "pricing or plan",
-      "message": "A repeated vendor-source observation indicates a pricing or plan change. Recheck the current details before deciding or purchasing.",
-      "source_url": "https://hootsuite.com",
-      "tool_id": "hootsuite-insights",
-      "tool_name": "Hootsuite Insights"
-    },
-    {
-      "detected_on": "2026-11-21",
-      "id": "a5dec17fabde7028",
-      "kind": "pricing or plan",
-      "message": "A repeated vendor-source observation indicates a pricing or plan change. Recheck the current details before deciding or purchasing.",
-      "source_url": "https://hyperwrite.ai",
-      "tool_id": "hyperwrite",
-      "tool_name": "Hyperwrite"
-    },
-    {
-      "detected_on": "2026-11-20",
-      "id": "256fb5b0099026c4",
-      "kind": "availability",
-      "message": "A repeated vendor-source observation indicates a availability change. Recheck the current details before deciding or purchasing.",
-      "source_url": "https://hubstaff.com/",
-      "tool_id": "hubstaff",
-      "tool_name": "Hubstaff"
-    },
-    {
-      "detected_on": "2026-11-20",
-      "id": "b8b6246256249585",
-      "kind": "availability",
-      "message": "A repeated vendor-source observation indicates a availability change. Recheck the current details before deciding or purchasing.",
-      "source_url": "https://anyword.com",
-      "tool_id": "anyword",
-      "tool_name": "Anyword"
-    },
-    {
-      "detected_on": "2026-11-19",
-      "id": "31bc2aa45c14cb1d",
-      "kind": "pricing or plan",
-      "message": "A repeated vendor-source observation indicates a pricing or plan change. Recheck the current details before deciding or purchasing.",
-      "source_url": "https://otter.ai",
-      "tool_id": "otter-ai",
-      "tool_name": "Otter.ai"
-    },
-    {
-      "detected_on": "2026-11-19",
-      "id": "522ce51266dd1857",
-      "kind": "pricing or plan",
-      "message": "A repeated vendor-source observation indicates a pricing or plan change. Recheck the current details before deciding or purchasing.",
-      "source_url": "https://marketmuse.com",
-      "tool_id": "marketmuse",
-      "tool_name": "MarketMuse"
     }
   ],
   "method": "two-consecutive-observation vendor-source monitor",
-  "updated_at": "2026-12-27",
+  "updated_at": "2026-12-28",
   "version": 1
 }
