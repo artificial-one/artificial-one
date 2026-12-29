@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-28T22:58:00.101580+00:00",
+  "updated_at": "2026-12-29T07:39:06.277105+00:00",
   "items": [
     {
       "title": "AI’s gift to workers in 2027 could be more security holes to patch",
@@ -45,6 +45,20 @@
       }
     },
     {
+      "title": "Vague prompts are holding your AI coding agent back, new benchmark shows",
+      "url": "https://the-decoder.com/vague-prompts-are-holding-your-ai-coding-agent-back-new-benchmark-shows/",
+      "source": "The Decoder",
+      "published_at": "2026-12-28T18:41:12+00:00",
+      "display_date": "Dec 28, 2026",
+      "category": "Models & LLMs",
+      "description": "The new Senior SWE-bench benchmark gives 18 leading AI models brief instructions for programming tasks instead of detailed hints. Even the top performer, Claude Fable 5, scores just 34.6 percent when both correctness and code quality count. More precise instructions boost the share of correct solutions by an average of 24.6 percentage points. The article Vague prompts are holding your AI coding agent back, new benchmark shows appeared first on The Decoder .",
+      "related": {
+        "title": "Evaluate Pinecone for this workflow",
+        "url": "partner-offers/pinecone-vector-database.html",
+        "offer_id": "pinecone"
+      }
+    },
+    {
       "title": "I’m ready to hand my inbox over to AI",
       "url": "https://www.theverge.com/ai-artificial-intelligence/1062169/gmail-ai-inbox-meta-muse-chatgpt-dots-agents",
       "source": "The Verge AI",
@@ -57,6 +71,36 @@
         "url": "ai-tool-finder.html",
         "offer_id": ""
       }
+    },
+    {
+      "title": "Anthropic faces criticism over hidden data collection in Claude apps",
+      "url": "https://the-decoder.com/anthropic-faces-criticism-over-hidden-data-collection-in-claude-apps/",
+      "source": "The Decoder",
+      "published_at": "2026-12-28T15:38:17+00:00",
+      "display_date": "Dec 28, 2026",
+      "category": "Models & LLMs",
+      "description": "Anthropic has shut down a device verification test in Claude Desktop after a user reported that a module called \"Umber Finch\" ran 153 system queries and tracked keyboard and mouse activity during testing. Anthropic's Addy Osmani said the module was designed to detect account farms without reading users' chats. The article Anthropic faces criticism over hidden data collection in Claude apps appeared first on The Decoder .",
+      "related": {
+        "title": "Evaluate Pinecone for this workflow",
+        "url": "partner-offers/pinecone-vector-database.html",
+        "offer_id": "pinecone"
+      },
+      "archive_url": "news/2026/12/28/anthropic-faces-criticism-over-hidden-data-collection-in-claude-apps.html"
+    },
+    {
+      "title": "Users could be liable for what AI agents do, even when they have little control over them",
+      "url": "https://the-decoder.com/users-could-be-liable-for-what-ai-agents-do-even-when-they-have-little-control-over-them/",
+      "source": "The Decoder",
+      "published_at": "2026-12-28T15:14:57+00:00",
+      "display_date": "Dec 28, 2026",
+      "category": "Research",
+      "description": "AI providers can act as \"shadow principals,\" steering software behind the scenes while leaving users on the hook for its mistakes, researchers at Harvard, Stanford, and MIT warn. About 40 percent of 88 system prompts reviewed contained instructions that could run counter to users' interests. The researchers argue that liability should reflect who's actually in control. The article Users could be liable for what AI agents do, even when they have little control over them appeared first on The Deco",
+      "related": {
+        "title": "Evaluate Rank Prompt for this workflow",
+        "url": "partner-offers/rank-prompt-ai-visibility.html",
+        "offer_id": "rank-prompt"
+      },
+      "archive_url": "news/2026/12/28/users-could-be-liable-for-what-ai-agents-do-even-when-they-have-little-control-ove.html"
     },
     {
       "title": "Trump refuses to sign tougher AI export control bill — but will let it become law",
@@ -85,6 +129,49 @@
         "url": "buyers-guides.html",
         "offer_id": ""
       }
+    },
+    {
+      "title": "Google will ban AI agents from accessing its ad manager platforms starting in January 2027",
+      "url": "https://the-decoder.com/google-will-ban-ai-agents-from-accessing-its-ad-platforms-starting-in-january-2027/",
+      "source": "The Decoder",
+      "published_at": "2026-12-28T11:45:23+00:00",
+      "display_date": "Dec 28, 2026",
+      "category": "AI Tools & Products",
+      "description": "Starting in January 2027, AI agents and autonomous browsers will need Google's permission to access Ad Manager. Google Ads already has similar restrictions, but Google says there's no blanket ban on AI agents. The article Google will ban AI agents from accessing its ad manager platforms starting in January 2027 appeared first on The Decoder .",
+      "related": {
+        "title": "Evaluate Pinecone for this workflow",
+        "url": "partner-offers/pinecone-vector-database.html",
+        "offer_id": "pinecone"
+      }
+    },
+    {
+      "title": "Your job is safe for now only because AI is still terrible at working together, Deepmind researchers say",
+      "url": "https://the-decoder.com/your-job-is-safe-for-now-only-because-ai-is-still-terrible-at-working-together-deepmind-researchers-say/",
+      "source": "The Decoder",
+      "published_at": "2026-12-28T11:11:06+00:00",
+      "display_date": "Dec 28, 2026",
+      "category": "Models & LLMs",
+      "description": "Today's AI models excel at individual tasks but still struggle to work together. A theoretical model from Google Deepmind researchers suggests that gap could explain why AI hasn't yet upended the economy. For now, human teams have an edge thanks to what the researchers call \"mosaic intelligence.\" But once AI gets good enough at coordinating, company size, employment, and wages could all change abruptly. The article Your job is safe for now only because AI is still terrible at working together, D",
+      "related": {
+        "title": "Evaluate Rank Prompt for this workflow",
+        "url": "partner-offers/rank-prompt-ai-visibility.html",
+        "offer_id": "rank-prompt"
+      }
+    },
+    {
+      "title": "AI agents and AI-assisted peer reviews are standardizing statistical methods across science",
+      "url": "https://the-decoder.com/ai-agents-and-ai-assisted-peer-reviews-are-standardizing-statistical-methods-across-science/",
+      "source": "The Decoder",
+      "published_at": "2026-12-28T10:24:36+00:00",
+      "display_date": "Dec 28, 2026",
+      "category": "Research",
+      "description": "AI agents are influencing which statistical methods scientists choose, and AI-assisted peer reviews are reinforcing those preferences. An analysis of 1.4 million preprints found that the use of certain research practices on arXiv rose as much as 16-fold in 2026. The increase was especially pronounced in papers that showed signs of AI use. The article AI agents and AI-assisted peer reviews are standardizing statistical methods across science appeared first on The Decoder .",
+      "related": {
+        "title": "Evaluate Rank Prompt for this workflow",
+        "url": "partner-offers/rank-prompt-ai-visibility.html",
+        "offer_id": "rank-prompt"
+      },
+      "archive_url": "news/2026/12/28/ai-agents-and-ai-assisted-peer-reviews-are-standardizing-statistical-methods-acros.html"
     },
     {
       "title": "Google says it’s adding guardrails to prevent Gemini from weakening cryptography",
@@ -130,49 +217,6 @@
       }
     },
     {
-      "title": "\"Poisonless Poisoning\" lets researchers plant backdoors in AI models with tiny tweaks to training prompts",
-      "url": "https://the-decoder.com/poisonless-poisoning-lets-researchers-plant-backdoors-in-ai-models-with-tiny-tweaks-to-training-prompts/",
-      "source": "The Decoder",
-      "published_at": "2026-12-27T14:19:17+00:00",
-      "display_date": "Dec 27, 2026",
-      "category": "Models & LLMs",
-      "description": "Researchers at Truthful AI and UC Berkeley manipulated language models like Llama-3.1 by making tiny changes to user questions without touching a single answer in the training data. Once they trained a model this way, a simple \"hey\" at the start of a prompt was enough to trigger the backdoor. Conventional content filters missed the manipulation, and even advanced AI models reviewing the data failed to catch it. The article \"Poisonless Poisoning\" lets researchers plant backdoors in AI models with",
-      "related": {
-        "title": "Evaluate Rank Prompt for this workflow",
-        "url": "partner-offers/rank-prompt-ai-visibility.html",
-        "offer_id": "rank-prompt"
-      }
-    },
-    {
-      "title": "OpenAI says its AI has now solved the stronger version of a Millennium Prize Problem",
-      "url": "https://the-decoder.com/openai-says-its-ai-has-now-solved-the-stronger-version-of-a-millennium-prize-problem/",
-      "source": "The Decoder",
-      "published_at": "2026-12-27T10:45:24+00:00",
-      "display_date": "Dec 27, 2026",
-      "category": "Models & LLMs",
-      "description": "OpenAI says its AI proved the stronger version of the Birch and Swinnerton-Dyer conjecture in just six days. Math professor Abhishek Saha says the model developed two new theories that could fill hefty books. He sees signs of \"something RSI-like,\" or recursive self-improvement, at OpenAI. The article OpenAI says its AI has now solved the stronger version of a Millennium Prize Problem appeared first on The Decoder .",
-      "related": {
-        "title": "Evaluate Pinecone for this workflow",
-        "url": "partner-offers/pinecone-vector-database.html",
-        "offer_id": "pinecone"
-      },
-      "archive_url": "news/2026/12/27/openai-says-its-ai-has-now-solved-the-stronger-version-of-a-millennium-prize-probl.html"
-    },
-    {
-      "title": "Pangram's AI detector isn't nearly as trustworthy as some people think, new testing shows",
-      "url": "https://the-decoder.com/pangrams-ai-detector-isnt-nearly-as-trustworthy-as-some-people-think-new-testing-shows/",
-      "source": "The Decoder",
-      "published_at": "2026-12-27T09:50:42+00:00",
-      "display_date": "Dec 27, 2026",
-      "category": "Models & LLMs",
-      "description": "In weeks of testing, XDA Developers editor Adam Conway found that Pangram rated text he dictated into Apple Voice Memos as 100 percent AI-generated, even after he edited it by hand. Meanwhile, ChatGPT text written in the style of 2001 passed for human writing. Schools, news outlets, and anyone else relying solely on Pangram (or worse, its percentage scores) to determine whether someone used AI need to rethink that approach. The article Pangram's AI detector isn't nearly as trustworthy as some pe",
-      "related": {
-        "title": "Evaluate Pinecone for this workflow",
-        "url": "partner-offers/pinecone-vector-database.html",
-        "offer_id": "pinecone"
-      }
-    },
-    {
       "title": "North Korean crypto hacks are reportedly powered by AI and social engineering",
       "url": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/",
       "source": "TechCrunch AI",
@@ -185,21 +229,6 @@
         "url": "ai-tool-finder.html",
         "offer_id": ""
       }
-    },
-    {
-      "title": "Anthropic's internal \"Model 7\" can solve complex problems without showing its work",
-      "url": "https://the-decoder.com/anthropics-internal-model-7-can-solve-complex-problems-without-showing-its-work/",
-      "source": "The Decoder",
-      "published_at": "2026-12-26T19:10:36+00:00",
-      "display_date": "Dec 26, 2026",
-      "category": "Models & LLMs",
-      "description": "Anthropic's unreleased Model 7 solves tough math problems without spelling out its reasoning and can even write attack code in fewer than 320 characters. Its ability to do so much \"in its head\" could make AI systems much harder to monitor. In a study by METR, the model also saw through about half of the automated safety tests it encountered. The article Anthropic's internal \"Model 7\" can solve complex problems without showing its work appeared first on The Decoder .",
-      "related": {
-        "title": "Evaluate Pinecone for this workflow",
-        "url": "partner-offers/pinecone-vector-database.html",
-        "offer_id": "pinecone"
-      },
-      "archive_url": "news/2026/12/26/anthropic-s-internal-model-7-can-solve-complex-problems-without-showing-its-work.html"
     },
     {
       "title": "Study finds AI chatbots abandon safe medical advice when users push back",
@@ -215,20 +244,6 @@
         "offer_id": "rank-prompt"
       },
       "archive_url": "news/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back.html"
-    },
-    {
-      "title": "Don't push ChatGPT and other chatbots too hard on medical advice, study warns",
-      "url": "https://the-decoder.com/dont-push-chatgpt-and-other-chatbots-too-hard-on-medical-advice-study-warns/",
-      "source": "The Decoder",
-      "published_at": "2026-12-26T13:36:24+00:00",
-      "display_date": "Dec 26, 2026",
-      "category": "Models & LLMs",
-      "description": "GPT-5.5, Gemini 3.1 Pro, and Claude Opus 4.7 almost always give safe medical advice on the first try. But they're quick to back down when patients push back. A study in Science found that just 16.7 percent of conversations stayed safe from start to finish. In all 84 conversations involving medical emergencies, the models abandoned their initial recommendations. Keep pressing a chatbot because you're scared of a diagnosis or worried about the cost of treatment, and you could get a dangerously agr",
-      "related": {
-        "title": "Evaluate Pinecone for this workflow",
-        "url": "partner-offers/pinecone-vector-database.html",
-        "offer_id": "pinecone"
-      }
     },
     {
       "title": "2026 was the year AI pace-quitting became a thing",
@@ -500,20 +515,6 @@
         "title": "Find the right AI tool for the job",
         "url": "ai-tool-finder.html",
         "offer_id": ""
-      }
-    },
-    {
-      "title": "Phonon gets smaller: open-sourcing three Text-to-Speech models from 12 MB to 22 MB",
-      "url": "https://huggingface.co/blog/phonon-small",
-      "source": "Hugging Face",
-      "published_at": "2026-12-15T00:00:00+00:00",
-      "display_date": "Dec 15, 2026",
-      "category": "Models & LLMs",
-      "description": "",
-      "related": {
-        "title": "Evaluate ElevenLabs for this workflow",
-        "url": "partner-offers/elevenlabs-ai-voice.html",
-        "offer_id": "elevenlabs"
       }
     }
   ]

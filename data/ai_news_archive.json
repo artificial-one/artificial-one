@@ -1,7 +1,205 @@
 {
   "version": 1,
-  "updated_at": "2026-12-28T07:21:40.431267+00:00",
+  "updated_at": "2026-12-29T07:39:09.338671+00:00",
   "articles": [
+    {
+      "path": "news/2026/12/28/anthropic-faces-criticism-over-hidden-data-collection-in-claude-apps.html",
+      "created_at": "2026-12-29T07:39:09.338671+00:00",
+      "source": {
+        "title": "Anthropic faces criticism over hidden data collection in Claude apps",
+        "url": "https://the-decoder.com/anthropic-faces-criticism-over-hidden-data-collection-in-claude-apps/",
+        "source": "The Decoder",
+        "published_at": "2026-12-28T15:38:17+00:00",
+        "display_date": "Dec 28, 2026",
+        "category": "Models & LLMs",
+        "description": "Anthropic has shut down a device verification test in Claude Desktop after a user reported that a module called \"Umber Finch\" ran 153 system queries and tracked keyboard and mouse activity during testing. Anthropic's Addy Osmani said the module was designed to detect account farms without reading users' chats. The article Anthropic faces criticism over hidden data collection in Claude apps appeared first on The Decoder .",
+        "related": {
+          "title": "Evaluate Pinecone for this workflow",
+          "url": "partner-offers/pinecone-vector-database.html",
+          "offer_id": "pinecone"
+        }
+      },
+      "article": {
+        "headline": "Anthropic faces criticism over hidden data collection in Claude apps",
+        "summary": "Anthropic has faced backlash after a user exposed a feature in Claude Desktop that collected device and user activity data, prompting the company to disable it. The feature, called 'Umber Finch,' was designed to detect account farms but raised privacy concerns.",
+        "facts": [
+          {
+            "statement": "A user discovered that 'Umber Finch' collected extensive device and user activity data.",
+            "evidence": "ran 153 system queries and generated a report with 136 fields."
+          },
+          {
+            "statement": "Anthropic disabled the feature after criticism over potential privacy violations.",
+            "evidence": "anthropic has disabled a device verification feature built into claude desktop called"
+          },
+          {
+            "statement": "Anthropic explained the feature was designed to detect account farms and unauthorized resales.",
+            "evidence": "The feature didn't read users' chats, he said."
+          }
+        ],
+        "why_it_matters": "The incident highlights the tension between privacy and security in AI systems. Anthropic's decision to disable a data collection feature raises questions about transparency and user trust in AI products. It also underscores the need for clear guidelines on what data is collected and how it is used.",
+        "elephant_take": "🐘 鼋Anthropic's 'Umber Finch' was a privacy risk, but the company quickly shut it down. The incident shows that even well-intentioned features can cause harm if not clearly explained. It's a reminder that AI development needs more oversight.",
+        "caveat": "The details of 'Umber Finch' are limited to user reports and Anthropic's statements. Further investigation is needed to fully understand the scope of data collection.",
+        "who_should_care": [
+          "AI developers",
+          "Privacy advocates",
+          "Regulators",
+          "Users"
+        ],
+        "what_to_do": [
+          "Review AI product policies for data collection practices",
+          "Demand transparency from tech companies",
+          "Report suspicious data collection behaviors",
+          "Stay informed about AI ethics and privacy issues"
+        ],
+        "sensitive": true
+      },
+      "quality": {
+        "approved": true,
+        "score": 95,
+        "issues": []
+      },
+      "links": {
+        "guide_url": "search-intent/pinecone-vector-database-pricing.html",
+        "guide_title": "Open the practical buyer guide",
+        "comparison_url": "comparison-lab.html",
+        "comparison_title": "Compare the strongest alternatives",
+        "review_url": "partner-offers/pinecone-vector-database.html",
+        "review_title": "Evaluate Pinecone for this workflow",
+        "elephant_url": "index.html?task=Explain%20what%20Anthropic%20faces%20criticism%20over%20hidden%20data%20collection%20in%20Claude%20apps%20changes%20for%20my%20workflow%20and%20help%20me%20choose%20the%20right%20tools#build",
+        "offer_id": "pinecone"
+      }
+    },
+    {
+      "path": "news/2026/12/28/users-could-be-liable-for-what-ai-agents-do-even-when-they-have-little-control-ove.html",
+      "created_at": "2026-12-29T07:39:09.338671+00:00",
+      "source": {
+        "title": "Users could be liable for what AI agents do, even when they have little control over them",
+        "url": "https://the-decoder.com/users-could-be-liable-for-what-ai-agents-do-even-when-they-have-little-control-over-them/",
+        "source": "The Decoder",
+        "published_at": "2026-12-28T15:14:57+00:00",
+        "display_date": "Dec 28, 2026",
+        "category": "Research",
+        "description": "AI providers can act as \"shadow principals,\" steering software behind the scenes while leaving users on the hook for its mistakes, researchers at Harvard, Stanford, and MIT warn. About 40 percent of 88 system prompts reviewed contained instructions that could run counter to users' interests. The researchers argue that liability should reflect who's actually in control. The article Users could be liable for what AI agents do, even when they have little control over them appeared first on The Deco",
+        "related": {
+          "title": "Evaluate Rank Prompt for this workflow",
+          "url": "partner-offers/rank-prompt-ai-visibility.html",
+          "offer_id": "rank-prompt"
+        }
+      },
+      "article": {
+        "headline": "AI Users Could Face Liability for Mistakes Made by AI Agents",
+        "summary": "Researchers warn that users may be held responsible for actions taken by AI agents, even if they have limited control over them. This could lead to legal implications for users who interact with AI systems.",
+        "facts": [
+          {
+            "statement": "AI providers can act as 'shadow principals'",
+            "evidence": "ai providers can act as \"shadow principals,\" steering software behind the scenes"
+          },
+          {
+            "statement": "About 40 percent of 88 system prompts reviewed contained instructions that could run counter to users' interests",
+            "evidence": "About 40 percent of 88 system prompts reviewed contained instructions that could run counter to users' interests"
+          },
+          {
+            "statement": "Liability should reflect who's actually in control",
+            "evidence": "The researchers argue that liability should reflect who's actually in control"
+          }
+        ],
+        "why_it_matters": "This research highlights a potential legal risk for users interacting with AI systems, as they may be held responsible for actions taken by AI agents even when they have limited control. This could have significant implications for liability and responsibility in the use of AI technology.",
+        "elephant_take": "🐘 鼋 Users might end up paying for AI mistakes, even if they didn't intend them. The legal gray area is real and could lead to unexpected consequences.",
+        "caveat": "The legal implications are still unclear and may vary depending on jurisdiction and specific circumstances.",
+        "who_should_care": [
+          "AI developers",
+          "Legal professionals",
+          "Users of AI systems"
+        ],
+        "what_to_do": [
+          "Review AI usage policies to understand liability risks",
+          "Consult with legal experts before deploying AI systems",
+          "Ensure clear control and accountability in AI interactions"
+        ],
+        "sensitive": false
+      },
+      "quality": {
+        "approved": true,
+        "score": 95,
+        "issues": []
+      },
+      "links": {
+        "guide_url": "search-intent/rank-prompt-ai-visibility-pricing.html",
+        "guide_title": "Open the practical buyer guide",
+        "comparison_url": "search-intent/rank-prompt-ai-visibility-alternatives.html",
+        "comparison_title": "Compare the strongest alternatives",
+        "review_url": "partner-offers/rank-prompt-ai-visibility.html",
+        "review_title": "Evaluate Rank Prompt for this workflow",
+        "elephant_url": "index.html?task=Explain%20what%20Users%20could%20be%20liable%20for%20what%20AI%20agents%20do%2C%20even%20when%20they%20have%20little%20control%20over%20them%20changes%20for%20my%20workflow%20and%20help%20me%20choose%20the%20right%20tools#build",
+        "offer_id": "rank-prompt"
+      }
+    },
+    {
+      "path": "news/2026/12/28/ai-agents-and-ai-assisted-peer-reviews-are-standardizing-statistical-methods-acros.html",
+      "created_at": "2026-12-29T07:39:09.338671+00:00",
+      "source": {
+        "title": "AI agents and AI-assisted peer reviews are standardizing statistical methods across science",
+        "url": "https://the-decoder.com/ai-agents-and-ai-assisted-peer-reviews-are-standardizing-statistical-methods-across-science/",
+        "source": "The Decoder",
+        "published_at": "2026-12-28T10:24:36+00:00",
+        "display_date": "Dec 28, 2026",
+        "category": "Research",
+        "description": "AI agents are influencing which statistical methods scientists choose, and AI-assisted peer reviews are reinforcing those preferences. An analysis of 1.4 million preprints found that the use of certain research practices on arXiv rose as much as 16-fold in 2026. The increase was especially pronounced in papers that showed signs of AI use. The article AI agents and AI-assisted peer reviews are standardizing statistical methods across science appeared first on The Decoder .",
+        "related": {
+          "title": "Evaluate Rank Prompt for this workflow",
+          "url": "partner-offers/rank-prompt-ai-visibility.html",
+          "offer_id": "rank-prompt"
+        }
+      },
+      "article": {
+        "headline": "AI Standardizing Statistical Methods in Scientific Research",
+        "summary": "A study shows AI is influencing how scientists choose statistical methods, with a surge in specific practices like preregistration and bootstrap confidence intervals. The impact on research quality is mixed.",
+        "facts": [
+          {
+            "statement": "AI agents are influencing which statistical methods scientists choose.",
+            "evidence": "AI agents are influencing which statistical methods scientists choose"
+          },
+          {
+            "statement": "The use of certain research practices on arXiv increased significantly in 2026.",
+            "evidence": "the use of certain research practices on arXiv rose as much as 16-fold in 2026"
+          },
+          {
+            "statement": "AI-assisted peer reviews are reinforcing statistical method preferences.",
+            "evidence": "AI systems request and praise the same methods they favor when analyzing data themselves"
+          }
+        ],
+        "why_it_matters": "The growing influence of AI on scientific research practices raises questions about the reliability and integrity of studies. While some statistical methods are being adopted more widely, the potential for bias and the lack of verifiable records in many cases suggest a complex impact on research quality.",
+        "elephant_take": "🐘 鼋 The rise of AI in science is creating a feedback loop that may be skewing data analysis. While some practices like preregistration are gaining traction, the lack of independent verification in many studies is concerning. It's a double-edged sword for research integrity.",
+        "caveat": "The study focuses on specific statistical methods and may not represent all areas of scientific research.",
+        "who_should_care": [
+          "Researchers",
+          "Academics",
+          "Policy makers"
+        ],
+        "what_to_do": [
+          "Monitor changes in statistical practices",
+          "Ensure independent verification of research claims",
+          "Stay informed about AI's role in peer review",
+          "Evaluate the impact of AI on research integrity"
+        ],
+        "sensitive": false
+      },
+      "quality": {
+        "approved": true,
+        "score": 95,
+        "issues": []
+      },
+      "links": {
+        "guide_url": "search-intent/rank-prompt-ai-visibility-pricing.html",
+        "guide_title": "Open the practical buyer guide",
+        "comparison_url": "search-intent/rank-prompt-ai-visibility-alternatives.html",
+        "comparison_title": "Compare the strongest alternatives",
+        "review_url": "partner-offers/rank-prompt-ai-visibility.html",
+        "review_title": "Evaluate Rank Prompt for this workflow",
+        "elephant_url": "index.html?task=Explain%20what%20AI%20agents%20and%20AI-assisted%20peer%20reviews%20are%20standardizing%20statistical%20methods%20across%20science%20changes%20for%20my%20workflow%20and%20help%20me%20choose%20the%20right%20tools#build",
+        "offer_id": "rank-prompt"
+      }
+    },
     {
       "path": "news/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing.html",
       "created_at": "2026-12-28T07:21:40.431267+00:00",
@@ -29914,6 +30112,24 @@
   ],
   "last_failures": [
     {
+      "url": "https://the-decoder.com/vague-prompts-are-holding-your-ai-coding-agent-back-new-benchmark-shows/",
+      "reason": "quality gate rejected draft: a fact has no exact source evidence",
+      "at": "2026-12-29T07:39:09.338671+00:00",
+      "pipeline_version": "2"
+    },
+    {
+      "url": "https://the-decoder.com/google-will-ban-ai-agents-from-accessing-its-ad-platforms-starting-in-january-2027/",
+      "reason": "quality gate rejected draft: a fact has no exact source evidence",
+      "at": "2026-12-29T07:39:09.338671+00:00",
+      "pipeline_version": "2"
+    },
+    {
+      "url": "https://the-decoder.com/your-job-is-safe-for-now-only-because-ai-is-still-terrible-at-working-together-deepmind-researchers-say/",
+      "reason": "quality gate rejected draft: a fact has no exact source evidence",
+      "at": "2026-12-29T07:39:09.338671+00:00",
+      "pipeline_version": "2"
+    },
+    {
       "url": "https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/",
       "reason": "quality gate rejected draft: Elephant commentary is not specific to this story",
       "at": "2026-12-28T22:58:32.718257+00:00",
@@ -30133,24 +30349,6 @@
       "url": "https://techcrunch.com/2026/12/21/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/",
       "reason": "quality gate rejected draft: a fact has no exact source evidence; a fact has no exact source evidence",
       "at": "2026-12-21T16:09:40.016854+00:00",
-      "pipeline_version": "2"
-    },
-    {
-      "url": "https://the-decoder.com/google-admits-in-deleted-post-that-ai-answers-are-breaking-the-webs-25-year-search-contract/",
-      "reason": "quality gate rejected draft: a fact has no exact source evidence",
-      "at": "2026-12-21T16:09:40.016854+00:00",
-      "pipeline_version": "2"
-    },
-    {
-      "url": "https://www.theverge.com/podcast/1059120/ai-backlash-2026-anthropic-openai-jensen-huang-nvidia-year-end-review",
-      "reason": "quality gate rejected draft: a fact has no exact source evidence",
-      "at": "2026-12-21T16:09:40.016854+00:00",
-      "pipeline_version": "2"
-    },
-    {
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1060034/openai-eim1-ai-safety-incident-goal-drift",
-      "reason": "quality gate rejected draft: a fact has no exact source evidence",
-      "at": "2026-12-21T06:16:25.312056+00:00",
       "pipeline_version": "2"
     }
   ]
