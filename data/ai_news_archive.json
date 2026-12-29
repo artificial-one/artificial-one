@@ -1,7 +1,138 @@
 {
   "version": 1,
-  "updated_at": "2026-12-29T07:39:09.338671+00:00",
+  "updated_at": "2026-12-29T20:27:43.729160+00:00",
   "articles": [
+    {
+      "path": "news/2026/12/29/hacker-steals-code-from-two-of-google-s-gemini-ai-models.html",
+      "created_at": "2026-12-29T20:27:43.729160+00:00",
+      "source": {
+        "title": "Hacker steals code from two of Google's Gemini AI models",
+        "url": "https://the-decoder.com/hacker-steals-code-from-two-of-googles-gemini-ai-models/",
+        "source": "The Decoder",
+        "published_at": "2026-12-29T17:35:23+00:00",
+        "display_date": "Dec 29, 2026",
+        "category": "Models & LLMs",
+        "description": "Google says an attacker exploited a vulnerability involving an employee's credentials to break into a testing environment on December 24 and 25, 2026, and steal code from Gemini 4 Hydrogen and Gemini 4 Carbon. The company found no signs that the attacker accessed user data. With other AI companies facing similar threats, Google is calling on the industry to work together to fend off attacks. The article Hacker steals code from two of Google's Gemini AI models appeared first on The Decoder .",
+        "related": {
+          "title": "Evaluate Pinecone for this workflow",
+          "url": "partner-offers/pinecone-vector-database.html",
+          "offer_id": "pinecone"
+        }
+      },
+      "article": {
+        "headline": "Google AI Models Breached by Hacker",
+        "summary": "A hacker accessed Google's testing environment and stole code from two of its Gemini AI models in early 2027. The incident highlights security vulnerabilities in AI systems and calls for industry-wide collaboration to prevent similar breaches.",
+        "facts": [
+          {
+            "statement": "A hacker breached Google's testing environment and stole code from two Gemini AI models.",
+            "evidence": "Hacker steals code from two of Google's Gemini AI models"
+          },
+          {
+            "statement": "The breach occurred in December 2026 involving an employee's credentials.",
+            "evidence": "exploited a vulnerability involving an employee's credentials"
+          },
+          {
+            "statement": "Google found no signs of data access or model tampering during the breach.",
+            "evidence": "found no signs of model tampering or insider involvement"
+          }
+        ],
+        "why_it_matters": "This incident underscores the vulnerabilities in AI security and the need for collective defense against cyber threats. It raises concerns about the potential risks of superintelligent AI if such breaches become more common.",
+        "elephant_take": "🐘 鼋 Google's Gemini models were targeted, but no user data was compromised. The breach highlights a critical flaw in AI security that could have far-reaching implications if not addressed.",
+        "caveat": "The incident does not indicate a breach of user data or other models, but it underscores the need for stronger industry-wide security measures.",
+        "who_should_care": [
+          "AI developers",
+          "Cybersecurity experts",
+          "Tech companies"
+        ],
+        "what_to_do": [
+          "Strengthen internal security protocols",
+          "Collaborate with industry peers on threat intelligence",
+          "Conduct regular security audits",
+          "Monitor for suspicious activity in AI systems"
+        ],
+        "sensitive": false
+      },
+      "quality": {
+        "approved": true,
+        "score": 95,
+        "issues": []
+      },
+      "links": {
+        "guide_url": "search-intent/pinecone-vector-database-pricing.html",
+        "guide_title": "Open the practical buyer guide",
+        "comparison_url": "comparison-lab.html",
+        "comparison_title": "Compare the strongest alternatives",
+        "review_url": "partner-offers/pinecone-vector-database.html",
+        "review_title": "Evaluate Pinecone for this workflow",
+        "elephant_url": "index.html?task=Explain%20what%20Hacker%20steals%20code%20from%20two%20of%20Google%27s%20Gemini%20AI%20models%20changes%20for%20my%20workflow%20and%20help%20me%20choose%20the%20right%20tools#build",
+        "offer_id": "pinecone"
+      }
+    },
+    {
+      "path": "news/2026/12/29/the-latest-ai-news-we-announced-in-december-2026.html",
+      "created_at": "2026-12-29T20:27:43.729160+00:00",
+      "source": {
+        "title": "The latest AI news we announced in December 2026",
+        "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026/",
+        "source": "Google AI",
+        "published_at": "2026-12-29T15:00:00+00:00",
+        "display_date": "Dec 29, 2026",
+        "category": "Models & LLMs",
+        "description": "Curved arc highlighting Frontier & creative models above cards for Gemini Titanium, Nano Banana 3, and Lyria 4 on light blue.",
+        "related": {
+          "title": "Evaluate Pinecone for this workflow",
+          "url": "partner-offers/pinecone-vector-database.html",
+          "offer_id": "pinecone"
+        }
+      },
+      "article": {
+        "headline": "Google Announces New AI Models in December 2026",
+        "summary": "Google unveiled several new AI models in December 2026, including Gemini Helium, Titanium, and Nano Banana 3, highlighting advancements in efficiency, security, and creative tools.",
+        "facts": [
+          {
+            "statement": "Google announced a wave of new AI models in December 2026.",
+            "evidence": "Here’s a look back at some of our AI announcements from December."
+          },
+          {
+            "statement": "Gemini Helium offers improved performance with lower latency and cost.",
+            "evidence": "Building on the strengths of Gemini Hydrogen, Helium delivers stronger performance at lower latency and cost."
+          },
+          {
+            "statement": "Gemini Titanium is a cybersecurity model that detects more vulnerabilities than competitors.",
+            "evidence": "Titanium discovered 5x more verified vulnerabilities than competing models in its class."
+          }
+        ],
+        "why_it_matters": "Google's December 2026 AI announcements highlight progress in efficiency, security, and creative tools. These advancements could reshape industries by improving real-world performance and reducing costs.",
+        "elephant_take": "🐘 鼋 Google’s latest AI models are as flashy as a banana, but the real value lies in their practical applications. Gemini Helium and Titanium show Google is serious about both innovation and security.",
+        "caveat": "The claims about performance improvements should be verified with independent testing.",
+        "who_should_care": [
+          "AI developers",
+          "Cybersecurity professionals",
+          "Creative professionals"
+        ],
+        "what_to_do": [
+          "Evaluate the claims with independent testing",
+          "Stay updated on Google's AI advancements",
+          "Explore new tools for creative and business use cases"
+        ],
+        "sensitive": false
+      },
+      "quality": {
+        "approved": true,
+        "score": 95,
+        "issues": []
+      },
+      "links": {
+        "guide_url": "search-intent/pinecone-vector-database-pricing.html",
+        "guide_title": "Open the practical buyer guide",
+        "comparison_url": "comparison-lab.html",
+        "comparison_title": "Compare the strongest alternatives",
+        "review_url": "partner-offers/pinecone-vector-database.html",
+        "review_title": "Evaluate Pinecone for this workflow",
+        "elephant_url": "index.html?task=Explain%20what%20The%20latest%20AI%20news%20we%20announced%20in%20December%202026%20changes%20for%20my%20workflow%20and%20help%20me%20choose%20the%20right%20tools#build",
+        "offer_id": "pinecone"
+      }
+    },
     {
       "path": "news/2026/12/28/anthropic-faces-criticism-over-hidden-data-collection-in-claude-apps.html",
       "created_at": "2026-12-29T07:39:09.338671+00:00",
@@ -30112,6 +30243,30 @@
   ],
   "last_failures": [
     {
+      "url": "https://the-decoder.com/someone-may-have-proved-part-of-the-grand-unified-theory-of-mathematics-with-ai/",
+      "reason": "quality gate rejected draft: a fact has no exact source evidence; a fact has no exact source evidence; Elephant commentary is not specific to this story",
+      "at": "2026-12-29T20:27:43.729160+00:00",
+      "pipeline_version": "2"
+    },
+    {
+      "url": "https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments/",
+      "reason": "quality gate rejected draft: a fact has no exact source evidence",
+      "at": "2026-12-29T20:27:43.729160+00:00",
+      "pipeline_version": "2"
+    },
+    {
+      "url": "https://techcrunch.com/2026/12/29/ai-will-get-cheaper-to-use-and-pricier-to-build-in-2027/",
+      "reason": "quality gate rejected draft: Elephant commentary is not specific to this story",
+      "at": "2026-12-29T20:27:43.729160+00:00",
+      "pipeline_version": "2"
+    },
+    {
+      "url": "https://www.theverge.com/games/1063188/sony-playstation-policy-update-ai-training",
+      "reason": "quality gate rejected draft: a fact has no exact source evidence",
+      "at": "2026-12-29T20:27:43.729160+00:00",
+      "pipeline_version": "2"
+    },
+    {
       "url": "https://the-decoder.com/vague-prompts-are-holding-your-ai-coding-agent-back-new-benchmark-shows/",
       "reason": "quality gate rejected draft: a fact has no exact source evidence",
       "at": "2026-12-29T07:39:09.338671+00:00",
@@ -30325,30 +30480,6 @@
       "url": "https://the-decoder.com/how-to-prompt-claude-opus-5-6-according-to-anthropics-new-guide/",
       "reason": "quality gate rejected draft: a fact has no exact source evidence; a fact has no exact source evidence",
       "at": "2026-12-22T14:35:54.440443+00:00",
-      "pipeline_version": "2"
-    },
-    {
-      "url": "https://the-decoder.com/claude-code-creator-boris-cherny-says-the-software-singularity-has-arrived/",
-      "reason": "quality gate rejected draft: a fact has no exact source evidence",
-      "at": "2026-12-22T14:35:54.440443+00:00",
-      "pipeline_version": "2"
-    },
-    {
-      "url": "https://the-decoder.com/anthropic-launches-claude-opus-5-6-and-sonnet-5-6-with-improved-computer-use-and-spatial-reasoning/",
-      "reason": "quality gate rejected draft: a fact has no exact source evidence; Elephant commentary is not specific to this story",
-      "at": "2026-12-22T00:59:29.467405+00:00",
-      "pipeline_version": "2"
-    },
-    {
-      "url": "https://techcrunch.com/2026/12/21/google-blames-editorial-lapse-for-deleted-blog-post-on-ai-search-and-traffic-declines/",
-      "reason": "quality gate rejected draft: a fact has no exact source evidence",
-      "at": "2026-12-22T00:59:29.467405+00:00",
-      "pipeline_version": "2"
-    },
-    {
-      "url": "https://techcrunch.com/2026/12/21/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/",
-      "reason": "quality gate rejected draft: a fact has no exact source evidence; a fact has no exact source evidence",
-      "at": "2026-12-21T16:09:40.016854+00:00",
       "pipeline_version": "2"
     }
   ]
