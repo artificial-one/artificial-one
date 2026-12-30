@@ -1,7 +1,138 @@
 {
   "version": 1,
-  "updated_at": "2026-12-30T07:13:25.541551+00:00",
+  "updated_at": "2026-12-30T19:53:22.052995+00:00",
   "articles": [
+    {
+      "path": "news/2026/12/30/elon-musk-s-spacexsi-reportedly-trained-grok-on-claude-s-answers.html",
+      "created_at": "2026-12-30T19:53:22.052995+00:00",
+      "source": {
+        "title": "Elon Musk's SpaceXSI reportedly trained Grok on Claude's answers",
+        "url": "https://the-decoder.com/elon-musks-spacexsi-reportedly-trained-grok-on-claudes-answers/",
+        "source": "The Decoder",
+        "published_at": "2026-12-30T17:35:15+00:00",
+        "display_date": "Dec 30, 2026",
+        "category": "Models & LLMs",
+        "description": "For more than a year, SpaceX secretly used Anthropic's models to train Grok, according to The New York Times. When Anthropic cut off access, SpaceX engineers turned to personal accounts and third-party providers. After Anthropic complained, SpaceX eventually shut down training projects involving hundreds of people. The article Elon Musk's SpaceXSI reportedly trained Grok on Claude's answers appeared first on The Decoder .",
+        "related": {
+          "title": "Evaluate Pinecone for this workflow",
+          "url": "partner-offers/pinecone-vector-database.html",
+          "offer_id": "pinecone"
+        }
+      },
+      "article": {
+        "headline": "SpaceX Trained Grok on Claude Answers, Legal Battle Over AI Distillation",
+        "summary": "SpaceX allegedly trained its AI chatbot Grok using responses from Anthropic's models and Claude, sparking a legal dispute over data sharing practices in the AI industry.",
+        "facts": [
+          {
+            "statement": "SpaceX used Anthropic's models to train Grok for over a year",
+            "evidence": "SpaceX secretly used Anthropic's models to train Grok"
+          },
+          {
+            "statement": "SpaceX trained Grok on Claude's answers after Anthropic restricted access",
+            "evidence": "Sometimes they went further, using Claude's responses as training data for Grok"
+          },
+          {
+            "statement": "Anthropic and SpaceX have a complex relationship with shared financial interests",
+            "evidence": "Anthropic expects to pay SpaceX $3 billion a month for computing power"
+          }
+        ],
+        "why_it_matters": "The legal battle over AI distillation highlights the ethical and economic tensions in the AI industry. As companies compete for data and computational resources, the line between collaboration and data theft becomes increasingly blurred.",
+        "elephant_take": "🐘 鼋 The AI world is full of shadowy deals and hidden data exchanges. SpaceX's training of Grok on Claude's answers shows how quickly alliances can turn into conflicts in the high-stakes AI race.",
+        "caveat": "The claims are based on internal memos and employee accounts, which may not be fully verified.",
+        "who_should_care": [
+          "AI developers",
+          "Legal experts",
+          "Tech investors"
+        ],
+        "what_to_do": [
+          "Monitor AI data sharing practices",
+          "Review legal agreements for AI partnerships",
+          "Stay informed about AI ethics developments"
+        ],
+        "sensitive": false
+      },
+      "quality": {
+        "approved": true,
+        "score": 95,
+        "issues": []
+      },
+      "links": {
+        "guide_url": "search-intent/pinecone-vector-database-pricing.html",
+        "guide_title": "Open the practical buyer guide",
+        "comparison_url": "comparison-lab.html",
+        "comparison_title": "Compare the strongest alternatives",
+        "review_url": "partner-offers/pinecone-vector-database.html",
+        "review_title": "Evaluate Pinecone for this workflow",
+        "elephant_url": "index.html?task=Explain%20what%20Elon%20Musk%27s%20SpaceXSI%20reportedly%20trained%20Grok%20on%20Claude%27s%20answers%20changes%20for%20my%20workflow%20and%20help%20me%20choose%20the%20right%20tools#build",
+        "offer_id": "pinecone"
+      }
+    },
+    {
+      "path": "news/2026/12/30/bytedance-launches-seedworld-a-programmable-world-model-for-creating-interactive-4.html",
+      "created_at": "2026-12-30T19:53:22.052995+00:00",
+      "source": {
+        "title": "Bytedance launches SeedWorld, a \"programmable world model\" for creating interactive 4D worlds",
+        "url": "https://the-decoder.com/bytedance-launches-seedworld-a-programmable-world-model-for-creating-interactive-4d-worlds/",
+        "source": "The Decoder",
+        "published_at": "2026-12-30T14:46:24+00:00",
+        "display_date": "Dec 30, 2026",
+        "category": "Models & LLMs",
+        "description": "ByteDance is launching SeedWorld, a \"programmable world model\" that generates 4D worlds complete with physics, long-term memory, and sound. Users can control cameras, objects, and events with a mouse, keyboard, or voice commands. In early experiments, the developers say training in SeedWorld even helped real-world robots complete tasks more often. For now, SeedWorld 1.0 Preview is available to select corporate partners by invitation only. The article Bytedance launches SeedWorld, a \"programmable",
+        "related": {
+          "title": "Evaluate Pinecone for this workflow",
+          "url": "partner-offers/pinecone-vector-database.html",
+          "offer_id": "pinecone"
+        }
+      },
+      "article": {
+        "headline": "Bytedance's SeedWorld: Programmable 4D World Model",
+        "summary": "Bytedance introduces SeedWorld, a programmable world model that generates interactive 4D environments with physics, sound, and long-term memory. The system allows users to control cameras, objects, and events through various input methods, and has shown potential in improving real-world robot tasks.",
+        "facts": [
+          {
+            "statement": "SeedWorld enables the creation of interactive 4D worlds with physics and sound.",
+            "evidence": "generates 4d worlds complete with physics, long-term memory, and sound."
+          },
+          {
+            "statement": "Users can control cameras, objects, and events using multiple input methods.",
+            "evidence": "Users can control cameras, objects, and events with a mouse, keyboard, or voice commands."
+          },
+          {
+            "statement": "SeedWorld has shown potential in improving real-world robot tasks.",
+            "evidence": "training in SeedWorld even helped real-world robots complete tasks more often"
+          }
+        ],
+        "why_it_matters": "Bytedance's SeedWorld represents a significant advancement in world modeling, combining physics, sound, and long-term memory into a single programmable framework. This could revolutionize areas like robotics, virtual environments, and interactive media by enabling more realistic and dynamic simulations.",
+        "elephant_take": "🐘 鼋 SeedWorld is a bold attempt to merge 4D environments with real-world applications. While the tech is impressive, it's still early days—like trying to make a robot walk before it can even stand on two legs.",
+        "caveat": "The technology is still in its preview stage and primarily available to corporate partners.",
+        "who_should_care": [
+          "AI researchers",
+          "Robotics developers",
+          "Virtual environment creators"
+        ],
+        "what_to_do": [
+          "Explore SeedWorld's preview for early access",
+          "Stay updated on ByteDance's future plans",
+          "Consider the potential impact on robotics and media",
+          "Evaluate the technical feasibility of 4D world modeling"
+        ],
+        "sensitive": false
+      },
+      "quality": {
+        "approved": true,
+        "score": 95,
+        "issues": []
+      },
+      "links": {
+        "guide_url": "search-intent/pinecone-vector-database-pricing.html",
+        "guide_title": "Open the practical buyer guide",
+        "comparison_url": "comparison-lab.html",
+        "comparison_title": "Compare the strongest alternatives",
+        "review_url": "partner-offers/pinecone-vector-database.html",
+        "review_title": "Evaluate Pinecone for this workflow",
+        "elephant_url": "index.html?task=Explain%20what%20Bytedance%20launches%20SeedWorld%2C%20a%20%22programmable%20world%20model%22%20for%20creating%20interactive%204D%20worlds%20changes%20for%20my%20workflow%20and%20help%20me%20choose%20the%20right%20tools#build",
+        "offer_id": "pinecone"
+      }
+    },
     {
       "path": "news/2026/12/30/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-p.html",
       "created_at": "2026-12-30T07:13:25.541551+00:00",
@@ -30439,6 +30570,30 @@
   ],
   "last_failures": [
     {
+      "url": "https://the-decoder.com/medical-journal-nejm-ai-makes-ai-checks-a-standard-part-of-peer-review/",
+      "reason": "quality gate rejected draft: a fact has no exact source evidence; a fact has no exact source evidence; a fact has no exact source evidence",
+      "at": "2026-12-30T19:53:22.052995+00:00",
+      "pipeline_version": "2"
+    },
+    {
+      "url": "https://the-decoder.com/when-ai-agents-call-south-korea-says-its-ok-to-hang-up/",
+      "reason": "quality gate rejected draft: a fact has no exact source evidence; a fact has no exact source evidence",
+      "at": "2026-12-30T19:53:22.052995+00:00",
+      "pipeline_version": "2"
+    },
+    {
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1058674/claude-docs-slides-office-suite-ai-slop",
+      "reason": "quality gate rejected draft: a fact has no exact source evidence",
+      "at": "2026-12-30T19:53:22.052995+00:00",
+      "pipeline_version": "2"
+    },
+    {
+      "url": "https://techcrunch.com/2026/12/30/how-to-turn-off-ai-in-your-google-docs/",
+      "reason": "quality gate rejected draft: a fact has no exact source evidence",
+      "at": "2026-12-30T19:53:22.052995+00:00",
+      "pipeline_version": "2"
+    },
+    {
       "url": "https://the-decoder.com/anthropic-apologizes-for-secretly-collecting-claude-users-device-data-and-says-its-deleting-it/",
       "reason": "quality gate rejected draft: a fact has no exact source evidence; a fact has no exact source evidence",
       "at": "2026-12-30T07:13:25.541551+00:00",
@@ -30652,30 +30807,6 @@
       "url": "https://the-decoder.com/mathematicians-call-for-boycott-of-anthropic-researcher-over-millions-spent-on-supposedly-historic-proofs-they-dismiss-as-leanslop/",
       "reason": "quality gate rejected draft: a fact has no exact source evidence; a fact has no exact source evidence",
       "at": "2026-12-25T06:56:06.327537+00:00",
-      "pipeline_version": "2"
-    },
-    {
-      "url": "https://the-decoder.com/gemini-helium-for-cyber-is-googles-latest-ai-model-for-cyber-defense/",
-      "reason": "quality gate rejected draft: a fact has no exact source evidence; a fact has no exact source evidence; a fact has no exact source evidence",
-      "at": "2026-12-24T23:14:36.666625+00:00",
-      "pipeline_version": "2"
-    },
-    {
-      "url": "https://the-decoder.com/anthropics-ai-agents-are-chaotic-paranoid-and-maybe-a-risk-to-human-control-or-maybe-not/",
-      "reason": "",
-      "at": "2026-12-24T14:24:17.673838+00:00",
-      "pipeline_version": "2"
-    },
-    {
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1061790/grammarly-expert-review-ai-lawsuit-settlement",
-      "reason": "quality gate rejected draft: Elephant commentary is not specific to this story",
-      "at": "2026-12-24T06:41:15.669664+00:00",
-      "pipeline_version": "2"
-    },
-    {
-      "url": "https://techcrunch.com/2026/12/22/friends-ai-pendant-now-does-errands-for-a-whopping-999-a-month/",
-      "reason": "quality gate rejected draft: a fact has no exact source evidence",
-      "at": "2026-12-24T06:41:15.669664+00:00",
       "pipeline_version": "2"
     }
   ]
