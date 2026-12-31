@@ -1,7 +1,78 @@
 {
   "version": 1,
-  "updated_at": "2026-12-30T19:53:18.153440+00:00",
+  "updated_at": "2026-12-31T20:11:35.074901+00:00",
   "items": [
+    {
+      "title": "AI is coming up with math that even experts find strange",
+      "url": "https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/",
+      "source": "TechCrunch AI",
+      "published_at": "2026-12-31T19:27:58+00:00",
+      "display_date": "Dec 31, 2026",
+      "category": "AI Tools & Products",
+      "description": "AI may be coming up with ideas of its own now, including a strange new kind of math.",
+      "related": {
+        "title": "Find the right AI tool for the job",
+        "url": "ai-tool-finder.html",
+        "offer_id": ""
+      },
+      "archive_url": "news/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange.html"
+    },
+    {
+      "title": "The AI graveyard: a running list of projects and startups that didn’t make it",
+      "url": "https://techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it/",
+      "source": "TechCrunch AI",
+      "published_at": "2026-12-31T18:30:00+00:00",
+      "display_date": "Dec 31, 2026",
+      "category": "AI Business",
+      "description": "From Apple's repeatedly delayed Siri AI to OpenAI's messy \"super app\" launch, here's a look at the AI projects that shut down or missed expectations.",
+      "related": {
+        "title": "Model the value of an AI subscription",
+        "url": "calculators/ai-software-roi-calculator.html",
+        "offer_id": ""
+      }
+    },
+    {
+      "title": "Claude made a biology problem more complicated than it needed to be, critics say",
+      "url": "https://the-decoder.com/claude-made-a-biology-problem-more-complicated-than-it-needed-to-be-critics-say/",
+      "source": "The Decoder",
+      "published_at": "2026-12-31T13:31:12+00:00",
+      "display_date": "Dec 31, 2026",
+      "category": "Models & LLMs",
+      "description": "Experts are questioning another \"Claude Conjecture,\" an AI-generated hypothesis from a $100 million research funding program. They say Claude ignored biological and spatial constraints and drew on a series of questionable analogies to build a highly speculative case. The criticism raises broader questions about the use of generative AI in science. The article Claude made a biology problem more complicated than it needed to be, critics say appeared first on The Decoder .",
+      "related": {
+        "title": "Evaluate Pinecone for this workflow",
+        "url": "partner-offers/pinecone-vector-database.html",
+        "offer_id": "pinecone"
+      }
+    },
+    {
+      "title": "Changing one word flips AI detector Pangram's verdict from 100 percent AI to fully human",
+      "url": "https://the-decoder.com/changing-one-word-flips-ai-detector-pangrams-verdict-from-100-percent-ai-to-fully-human/",
+      "source": "The Decoder",
+      "published_at": "2026-12-31T12:33:29+00:00",
+      "display_date": "Dec 31, 2026",
+      "category": "Models & LLMs",
+      "description": "Replacing \"Claude\" with \"Chrome\" in one post flipped AI detector Pangram's verdict from 100 percent AI to 100 percent human. CEO Max Spero says improvements are in the works, but Pangram remains a black box even to its own team. The article Changing one word flips AI detector Pangram's verdict from 100 percent AI to fully human appeared first on The Decoder .",
+      "related": {
+        "title": "Evaluate Pinecone for this workflow",
+        "url": "partner-offers/pinecone-vector-database.html",
+        "offer_id": "pinecone"
+      }
+    },
+    {
+      "title": "Anthropic fends off hackers as CEO Dario Amodei pledges to make security its \"top priority\"",
+      "url": "https://the-decoder.com/anthropic-fends-off-hackers-as-ceo-dario-amodei-pledges-to-make-security-its-top-priority/",
+      "source": "The Decoder",
+      "published_at": "2026-12-31T11:07:55+00:00",
+      "display_date": "Dec 31, 2026",
+      "category": "Models & LLMs",
+      "description": "Unlike Google, Anthropic kept hackers out this week, but CEO Dario Amodei says luck can play a big role. The company has moved some of its best developers into security roles and will make security its \"top priority\" next year. Amodei says there's no point in democracies maintaining a lead in AI if they can't protect their models from theft. The article Anthropic fends off hackers as CEO Dario Amodei pledges to make security its \"top priority\" appeared first on The Decoder .",
+      "related": {
+        "title": "Evaluate Pinecone for this workflow",
+        "url": "partner-offers/pinecone-vector-database.html",
+        "offer_id": "pinecone"
+      }
+    },
     {
       "title": "Medical journal NEJM AI makes AI checks a standard part of peer review",
       "url": "https://the-decoder.com/medical-journal-nejm-ai-makes-ai-checks-a-standard-part-of-peer-review/",
@@ -14,7 +85,8 @@
         "title": "Browse independent AI software buying guides",
         "url": "buyers-guides.html",
         "offer_id": ""
-      }
+      },
+      "archive_url": "news/2026/12/30/medical-journal-nejm-ai-makes-ai-checks-a-standard-part-of-peer-review.html"
     },
     {
       "title": "Elon Musk's SpaceXSI reportedly trained Grok on Claude's answers",
@@ -74,21 +146,6 @@
       }
     },
     {
-      "title": "Bytedance launches SeedWorld, a \"programmable world model\" for creating interactive 4D worlds",
-      "url": "https://the-decoder.com/bytedance-launches-seedworld-a-programmable-world-model-for-creating-interactive-4d-worlds/",
-      "source": "The Decoder",
-      "published_at": "2026-12-30T14:46:24+00:00",
-      "display_date": "Dec 30, 2026",
-      "category": "Models & LLMs",
-      "description": "ByteDance is launching SeedWorld, a \"programmable world model\" that generates 4D worlds complete with physics, long-term memory, and sound. Users can control cameras, objects, and events with a mouse, keyboard, or voice commands. In early experiments, the developers say training in SeedWorld even helped real-world robots complete tasks more often. For now, SeedWorld 1.0 Preview is available to select corporate partners by invitation only. The article Bytedance launches SeedWorld, a \"programmable",
-      "related": {
-        "title": "Evaluate Pinecone for this workflow",
-        "url": "partner-offers/pinecone-vector-database.html",
-        "offer_id": "pinecone"
-      },
-      "archive_url": "news/2026/12/30/bytedance-launches-seedworld-a-programmable-world-model-for-creating-interactive-4.html"
-    },
-    {
       "title": "Google’s Gemini AI code breach is being investigated by the FBI",
       "url": "https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi",
       "source": "The Verge AI",
@@ -102,20 +159,6 @@
         "offer_id": "pinecone"
       },
       "archive_url": "news/2026/12/30/google-s-gemini-ai-code-breach-is-being-investigated-by-the-fbi.html"
-    },
-    {
-      "title": "Anthropic limits Zero Data Retention for businesses using Claude Opus 5.6",
-      "url": "https://the-decoder.com/anthropic-limits-zero-data-retention-for-businesses-using-claude-opus-5-6/",
-      "source": "The Decoder",
-      "published_at": "2026-12-30T11:21:33+00:00",
-      "display_date": "Dec 30, 2026",
-      "category": "Models & LLMs",
-      "description": "Anthropic now keeps Claude Opus 5.6 prompts and responses for 30 days by default, even for companies with Zero Data Retention (ZDR) agreements. The company says it needs that data to guard against targeted jailbreaks, state-sponsored espionage, and data extortion. The article Anthropic limits Zero Data Retention for businesses using Claude Opus 5.6 appeared first on The Decoder .",
-      "related": {
-        "title": "Evaluate Pinecone for this workflow",
-        "url": "partner-offers/pinecone-vector-database.html",
-        "offer_id": "pinecone"
-      }
     },
     {
       "title": "Google pulls yet another Pixel AI feature that it hyped at launch",
@@ -133,35 +176,6 @@
       "archive_url": "news/2026/12/30/google-pulls-yet-another-pixel-ai-feature-that-it-hyped-at-launch.html"
     },
     {
-      "title": "Alphabet calls the Gemini code theft \"material\" but won't say whether model weights were stolen too",
-      "url": "https://the-decoder.com/alphabet-calls-the-gemini-code-theft-material-but-wont-say-whether-model-weights-were-stolen-too/",
-      "source": "The Decoder",
-      "published_at": "2026-12-30T10:08:23+00:00",
-      "display_date": "Dec 30, 2026",
-      "category": "Models & LLMs",
-      "description": "Google says an attacker exploited a vulnerability involving an employee's credentials to break into a testing environment on December 24 and 25, 2026, and steal code from Gemini 4 Hydrogen and Gemini 4 Carbon. The company found no signs that the attacker accessed user data. With other AI companies facing similar threats, Google is calling on the industry to work together to fend off attacks. The article Alphabet calls the Gemini code theft \"material\" but won't say whether model weights were stol",
-      "related": {
-        "title": "Evaluate Pinecone for this workflow",
-        "url": "partner-offers/pinecone-vector-database.html",
-        "offer_id": "pinecone"
-      }
-    },
-    {
-      "title": "Meta AI chief Alexandr Wang says his remarks about humans being \"so stupid\" that AI will replace them were a thought experiment",
-      "url": "https://the-decoder.com/meta-ai-chief-alexandr-wang-says-his-remarks-about-humans-being-so-stupid-that-ai-will-replace-them-were-a-thought-experiment/",
-      "source": "The Decoder",
-      "published_at": "2026-12-30T09:41:34+00:00",
-      "display_date": "Dec 30, 2026",
-      "category": "AI Tools & Products",
-      "description": "Meta AI chief Alexandr Wang told a private gathering that humans were stupid compared with AI, according to The New York Times. In the scenario he laid out, AI would replace workers and entrepreneurs, and a handful of big AI labs like Meta would soon control the global economy. Wang says the debate deliberately focused on worst-case scenarios. The article Meta AI chief Alexandr Wang says his remarks about humans being \"so stupid\" that AI will replace them were a thought experiment appeared first",
-      "related": {
-        "title": "Find the right AI tool for the job",
-        "url": "ai-tool-finder.html",
-        "offer_id": ""
-      },
-      "archive_url": "news/2026/12/30/meta-ai-chief-alexandr-wang-says-his-remarks-about-humans-being-so-stupid-that-ai.html"
-    },
-    {
       "title": "Meta has been selling a sunny story about AI, but in private, its chief AI officer painted a different picture",
       "url": "https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/",
       "source": "TechCrunch AI",
@@ -175,6 +189,20 @@
         "offer_id": ""
       },
       "archive_url": "news/2026/12/30/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-p.html"
+    },
+    {
+      "title": "Agentic Resource Discovery 1.0 and Banyan: Connecting Agents to the World's Open Data",
+      "url": "https://huggingface.co/blog/agentic-resource-discovery",
+      "source": "Hugging Face",
+      "published_at": "2026-12-30T00:00:00+00:00",
+      "display_date": "Dec 30, 2026",
+      "category": "AI Tools & Products",
+      "description": "",
+      "related": {
+        "title": "Evaluate Pinecone for this workflow",
+        "url": "partner-offers/pinecone-vector-database.html",
+        "offer_id": "pinecone"
+      }
     },
     {
       "title": "Meta’s AI chief called humans ‘stupid’ and predicted a post-AI society where humans don’t work",
@@ -273,34 +301,6 @@
       "related": {
         "title": "Browse independent AI software buying guides",
         "url": "buyers-guides.html",
-        "offer_id": ""
-      }
-    },
-    {
-      "title": "Can a word-guessing game keep AI under control?",
-      "url": "https://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/",
-      "source": "TechCrunch AI",
-      "published_at": "2026-12-28T21:27:00+00:00",
-      "display_date": "Dec 28, 2026",
-      "category": "Models & LLMs",
-      "description": "Perplexity offers a way to accurately measure the capabilities of frontier AI models — but it's not as simple as it sounds.",
-      "related": {
-        "title": "Evaluate Pinecone for this workflow",
-        "url": "partner-offers/pinecone-vector-database.html",
-        "offer_id": "pinecone"
-      }
-    },
-    {
-      "title": "When OpenAI ships your roadmap: 5 lessons for AI founders in 2027",
-      "url": "https://techcrunch.com/2026/12/28/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027/",
-      "source": "TechCrunch AI",
-      "published_at": "2026-12-28T20:33:01+00:00",
-      "display_date": "Dec 28, 2026",
-      "category": "AI Business",
-      "description": "As OpenAI and Anthropic expand into new markets, a venture capitalist and two tech executives share five lessons for AI startup founders looking to stay competitive and succeed in 2027.",
-      "related": {
-        "title": "Model the value of an AI subscription",
-        "url": "calculators/ai-software-roi-calculator.html",
         "offer_id": ""
       }
     },
