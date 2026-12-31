@@ -1,7 +1,202 @@
 {
   "version": 1,
-  "updated_at": "2026-12-30T19:53:22.052995+00:00",
+  "updated_at": "2026-12-31T07:17:31.769353+00:00",
   "articles": [
+    {
+      "path": "news/2026/12/30/google-s-gemini-ai-code-breach-is-being-investigated-by-the-fbi.html",
+      "created_at": "2026-12-31T07:17:31.769353+00:00",
+      "source": {
+        "title": "Google’s Gemini AI code breach is being investigated by the FBI",
+        "url": "https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi",
+        "source": "The Verge AI",
+        "published_at": "2026-12-30T14:28:47+00:00",
+        "display_date": "Dec 30, 2026",
+        "category": "Models & LLMs",
+        "description": "The FBI is reportedly investigating the cyberattack against Google that enabled hackers to steal code from two recently released Gemini AI models. Citing \"a person familiar with the matter,\" the Financial Times reports that Google is working with the agency to resolve the incident, though the extent of what was stolen from the Gemini 4 […]",
+        "related": {
+          "title": "Evaluate Pinecone for this workflow",
+          "url": "partner-offers/pinecone-vector-database.html",
+          "offer_id": "pinecone"
+        }
+      },
+      "article": {
+        "headline": "Google's Gemini AI Code Breach Under FBI Investigation",
+        "summary": "Google is investigating a cyberattack that allowed hackers to steal code from its Gemini AI models, with the FBI involved in the investigation. The extent of what was stolen remains unclear, and Google has not confirmed details.",
+        "facts": [
+          {
+            "statement": "The FBI is investigating a cyberattack on Google's Gemini AI models.",
+            "evidence": "FBI is reportedly investigating the cyberattack against Google"
+          },
+          {
+            "statement": "Hackers obtained code from two recently released Gemini AI models.",
+            "evidence": "Hackers obtained copies of Gemini 4 Hydrogen and Carbon model codes"
+          },
+          {
+            "statement": "Google has not confirmed the details of what was stolen in the breach.",
+            "evidence": "the extent of what was stolen remains"
+          }
+        ],
+        "why_it_matters": "A major cybersecurity incident involving Google's AI models highlights the risks of data breaches in the AI industry. The FBI's involvement suggests a serious threat to both Google and other companies, emphasizing the need for stronger security measures and collective defense against cyber threats.",
+        "elephant_take": "🐘 鼋 The FBI is looking into a breach that let hackers get code from Google’s new AI models. It’s a big deal because AI models are like digital gold, and losing access to their code could be a major problem. But Google says they’re working on it and no other models were touched.",
+        "caveat": "The details of the breach remain unclear, and Google has not provided a full explanation of what was stolen or how the attack happened.",
+        "who_should_care": [
+          "AI developers",
+          "Cybersecurity experts",
+          "Tech companies"
+        ],
+        "what_to_do": [
+          "Monitor for updates on the FBI investigation",
+          "Review AI security protocols",
+          "Stay informed about AI-related cyber threats"
+        ],
+        "sensitive": false
+      },
+      "quality": {
+        "approved": true,
+        "score": 95,
+        "issues": []
+      },
+      "links": {
+        "guide_url": "search-intent/pinecone-vector-database-pricing.html",
+        "guide_title": "Open the practical buyer guide",
+        "comparison_url": "comparison-lab.html",
+        "comparison_title": "Compare the strongest alternatives",
+        "review_url": "partner-offers/pinecone-vector-database.html",
+        "review_title": "Evaluate Pinecone for this workflow",
+        "elephant_url": "index.html?task=Explain%20what%20Google%E2%80%99s%20Gemini%20AI%20code%20breach%20is%20being%20investigated%20by%20the%20FBI%20changes%20for%20my%20workflow%20and%20help%20me%20choose%20the%20right%20tools#build",
+        "offer_id": "pinecone"
+      }
+    },
+    {
+      "path": "news/2026/12/30/google-pulls-yet-another-pixel-ai-feature-that-it-hyped-at-launch.html",
+      "created_at": "2026-12-31T07:17:31.769353+00:00",
+      "source": {
+        "title": "Google pulls yet another Pixel AI feature that it hyped at launch",
+        "url": "https://www.theverge.com/tech/1063485/google-pixel-ai-removes-camera-coach-feature",
+        "source": "The Verge AI",
+        "published_at": "2026-12-30T11:00:48+00:00",
+        "display_date": "Dec 30, 2026",
+        "category": "AI Tools & Products",
+        "description": "After making its debut on the Pixel 10 last year, Google is now scrapping the Camera Coach feature that's designed to help you take better photos. In an email sent to Pixel users, Google says Camera Coach will be automatically removed from the Camera app on Pixel 10 and Pixel 11 devices on January 31st, […]",
+        "related": {
+          "title": "Find the right AI tool for the job",
+          "url": "ai-tool-finder.html",
+          "offer_id": ""
+        }
+      },
+      "article": {
+        "headline": "Google Removes AI Feature It Hyped At Launch",
+        "summary": "Google is removing a previously hyped AI feature, Camera Coach, from its Pixel phones, citing limited use as the reason. This follows the removal of another feature, Daily Hub, last year.",
+        "facts": [
+          {
+            "statement": "Google is removing the Camera Coach feature from Pixel 10 and 11 devices.",
+            "evidence": "Camera Coach will be removed from Pixel 10 and Pixel 11 devices at the end of January."
+          },
+          {
+            "statement": "The removal of Camera Coach is attributed to limited use.",
+            "evidence": "it’s because the feature saw"
+          },
+          {
+            "statement": "Camera Coach was designed to help users take better photos using AI.",
+            "evidence": "it mostly serves as a software demo for how ai tech can assist"
+          }
+        ],
+        "why_it_matters": "Google's decision to remove a previously hyped AI feature raises questions about its commitment to supporting new technologies. This move could signal a broader trend of discontinuing features that fail to gain traction, highlighting the challenges of maintaining user interest in rapidly evolving AI tools.",
+        "elephant_take": "🐘 鼋 Google's 'Camera Coach' is a software demo for AI photography, but its removal after a year suggests a lack of long-term support. It's a reminder that even with hype, features can fade if they don't resonate with users.",
+        "caveat": "The decision to remove Camera Coach may reflect broader challenges in sustaining AI innovations.",
+        "who_should_care": [
+          "AI developers",
+          "Pixel users",
+          "Tech analysts"
+        ],
+        "what_to_do": [
+          "Check for updates on Pixel features",
+          "Review AI tool usage patterns",
+          "Monitor Google's product lifecycle decisions"
+        ],
+        "sensitive": false
+      },
+      "quality": {
+        "approved": true,
+        "score": 95,
+        "issues": []
+      },
+      "links": {
+        "guide_url": "buyers-guides.html",
+        "guide_title": "Open the practical buyer guide",
+        "comparison_url": "comparison-lab.html",
+        "comparison_title": "Compare the strongest alternatives",
+        "review_url": "ai-tool-finder.html",
+        "review_title": "Find the right AI tool for the job",
+        "elephant_url": "index.html?task=Explain%20what%20Google%20pulls%20yet%20another%20Pixel%20AI%20feature%20that%20it%20hyped%20at%20launch%20changes%20for%20my%20workflow%20and%20help%20me%20choose%20the%20right%20tools#build",
+        "offer_id": ""
+      }
+    },
+    {
+      "path": "news/2026/12/30/meta-ai-chief-alexandr-wang-says-his-remarks-about-humans-being-so-stupid-that-ai.html",
+      "created_at": "2026-12-31T07:17:31.769353+00:00",
+      "source": {
+        "title": "Meta AI chief Alexandr Wang says his remarks about humans being \"so stupid\" that AI will replace them were a thought experiment",
+        "url": "https://the-decoder.com/meta-ai-chief-alexandr-wang-says-his-remarks-about-humans-being-so-stupid-that-ai-will-replace-them-were-a-thought-experiment/",
+        "source": "The Decoder",
+        "published_at": "2026-12-30T09:41:34+00:00",
+        "display_date": "Dec 30, 2026",
+        "category": "AI Tools & Products",
+        "description": "Meta AI chief Alexandr Wang told a private gathering that humans were stupid compared with AI, according to The New York Times. In the scenario he laid out, AI would replace workers and entrepreneurs, and a handful of big AI labs like Meta would soon control the global economy. Wang says the debate deliberately focused on worst-case scenarios. The article Meta AI chief Alexandr Wang says his remarks about humans being \"so stupid\" that AI will replace them were a thought experiment appeared first",
+        "related": {
+          "title": "Find the right AI tool for the job",
+          "url": "ai-tool-finder.html",
+          "offer_id": ""
+        }
+      },
+      "article": {
+        "headline": "Meta AI Chief's Remarks on AI Replacing Humans: A Thought Experiment",
+        "summary": "Meta AI chief Alexandr Wang's remarks about humans being 'so stupid' that AI will replace them were described as a thought experiment. Wang discussed scenarios where AI would surpass humans in making money and building businesses, with a handful of big AI labs controlling the global economy.",
+        "facts": [
+          {
+            "statement": "Wang described AI replacing human workers and entrepreneurs.",
+            "evidence": "AI would surpass humans at making money and building businesses"
+          },
+          {
+            "statement": "Wang called humans 'retards' in a private gathering.",
+            "evidence": "wang called humans \"retards,\" according to the new york times"
+          },
+          {
+            "statement": "Wang's remarks were part of an exercise exploring AI's future impact.",
+            "evidence": "Wang's remarks were part of an exercise that used deliberately provocative hypotheticals"
+          }
+        ],
+        "why_it_matters": "The debate around AI's role in the economy and society is intensifying. Wang's remarks highlight the potential for AI to disrupt traditional economic models, raising questions about who will control the future of work and how societies will adapt.",
+        "elephant_take": "🐘 鼋 The idea that a handful of AI labs could control the global economy is both fascinating and concerning. It’s a thought experiment that underscores the power imbalance in tech, but it’s also a reminder that even the most powerful systems are shaped by human choices.",
+        "caveat": "Wang's remarks were taken out of context and may not reflect his overall views on AI.",
+        "who_should_care": [
+          "AI researchers",
+          "Economists",
+          "Tech investors"
+        ],
+        "what_to_do": [
+          "Monitor AI development trends",
+          "Consider ethical implications of AI control",
+          "Evaluate potential economic impacts of AI adoption"
+        ],
+        "sensitive": false
+      },
+      "quality": {
+        "approved": true,
+        "score": 95,
+        "issues": []
+      },
+      "links": {
+        "guide_url": "buyers-guides.html",
+        "guide_title": "Open the practical buyer guide",
+        "comparison_url": "comparison-lab.html",
+        "comparison_title": "Compare the strongest alternatives",
+        "review_url": "ai-tool-finder.html",
+        "review_title": "Find the right AI tool for the job",
+        "elephant_url": "index.html?task=Explain%20what%20Meta%20AI%20chief%20Alexandr%20Wang%20says%20his%20remarks%20about%20humans%20being%20%22so%20stupid%22%20that%20AI%20will%20replace%20them%20were%20a%20thought%20experiment%20changes%20for%20my%20workflow%20and%20help%20me%20choose%20the%20right%20tools#build",
+        "offer_id": ""
+      }
+    },
     {
       "path": "news/2026/12/30/elon-musk-s-spacexsi-reportedly-trained-grok-on-claude-s-answers.html",
       "created_at": "2026-12-30T19:53:22.052995+00:00",
@@ -30570,6 +30765,24 @@
   ],
   "last_failures": [
     {
+      "url": "https://the-decoder.com/anthropic-limits-zero-data-retention-for-businesses-using-claude-opus-5-6/",
+      "reason": "quality gate rejected draft: a fact has no exact source evidence",
+      "at": "2026-12-31T07:17:31.769353+00:00",
+      "pipeline_version": "2"
+    },
+    {
+      "url": "https://the-decoder.com/alphabet-calls-the-gemini-code-theft-material-but-wont-say-whether-model-weights-were-stolen-too/",
+      "reason": "quality gate rejected draft: a fact has no exact source evidence; a fact has no exact source evidence",
+      "at": "2026-12-31T07:17:31.769353+00:00",
+      "pipeline_version": "2"
+    },
+    {
+      "url": "https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments/",
+      "reason": "quality gate rejected draft: a fact has no exact source evidence; a fact has no exact source evidence",
+      "at": "2026-12-31T07:17:31.769353+00:00",
+      "pipeline_version": "2"
+    },
+    {
       "url": "https://the-decoder.com/medical-journal-nejm-ai-makes-ai-checks-a-standard-part-of-peer-review/",
       "reason": "quality gate rejected draft: a fact has no exact source evidence; a fact has no exact source evidence; a fact has no exact source evidence",
       "at": "2026-12-30T19:53:22.052995+00:00",
@@ -30614,12 +30827,6 @@
     {
       "url": "https://the-decoder.com/someone-may-have-proved-part-of-the-grand-unified-theory-of-mathematics-with-ai/",
       "reason": "quality gate rejected draft: a fact has no exact source evidence; a fact has no exact source evidence; Elephant commentary is not specific to this story",
-      "at": "2026-12-29T20:27:43.729160+00:00",
-      "pipeline_version": "2"
-    },
-    {
-      "url": "https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments/",
-      "reason": "quality gate rejected draft: a fact has no exact source evidence",
       "at": "2026-12-29T20:27:43.729160+00:00",
       "pipeline_version": "2"
     },
@@ -30795,18 +31002,6 @@
       "url": "https://the-decoder.com/ai-agents-still-struggle-to-turn-meeting-videos-into-finished-file-edits-study-shows/",
       "reason": "quality gate rejected draft: a fact has no exact source evidence",
       "at": "2026-12-25T18:59:00.463692+00:00",
-      "pipeline_version": "2"
-    },
-    {
-      "url": "https://the-decoder.com/new-text-models-aim-to-fool-ai-detectors-into-thinking-a-human-wrote-the-text/",
-      "reason": "quality gate rejected draft: a fact has no exact source evidence; a fact has no exact source evidence",
-      "at": "2026-12-25T18:59:00.463692+00:00",
-      "pipeline_version": "2"
-    },
-    {
-      "url": "https://the-decoder.com/mathematicians-call-for-boycott-of-anthropic-researcher-over-millions-spent-on-supposedly-historic-proofs-they-dismiss-as-leanslop/",
-      "reason": "quality gate rejected draft: a fact has no exact source evidence; a fact has no exact source evidence",
-      "at": "2026-12-25T06:56:06.327537+00:00",
       "pipeline_version": "2"
     }
   ]
