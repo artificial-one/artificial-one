@@ -1,7 +1,205 @@
 {
   "version": 1,
-  "updated_at": "2026-12-31T20:11:38.885597+00:00",
+  "updated_at": "2027-01-01T07:37:11.405771+00:00",
   "articles": [
+    {
+      "path": "news/2026/12/30/when-ai-agents-call-south-korea-says-it-s-ok-to-hang-up.html",
+      "created_at": "2027-01-01T07:37:11.405771+00:00",
+      "source": {
+        "title": "When AI agents call, South Korea says it's OK to hang up",
+        "url": "https://the-decoder.com/when-ai-agents-call-south-korea-says-its-ok-to-hang-up/",
+        "source": "The Decoder",
+        "published_at": "2026-12-30T16:38:56+00:00",
+        "display_date": "Dec 30, 2026",
+        "category": "AI Tools & Products",
+        "description": "South Korea has issued emergency guidelines giving government employees discretion to hang up on AI agents. In less than two months, the number of people using one such app each week has grown roughly 50-fold to about 1.17 million. The article When AI agents call, South Korea says it's OK to hang up appeared first on The Decoder .",
+        "related": {
+          "title": "Evaluate Pinecone for this workflow",
+          "url": "partner-offers/pinecone-vector-database.html",
+          "offer_id": "pinecone"
+        }
+      },
+      "article": {
+        "headline": "South Korea allows government workers to hang up on AI agents",
+        "summary": "South Korea has issued guidelines allowing government employees to hang up on AI agents, as the technology overwhelms public systems. The move comes after a surge in usage of an AI app, with over 1.17 million weekly users.",
+        "facts": [
+          {
+            "statement": "South Korea has issued emergency guidelines allowing government workers to hang up on AI agents",
+            "evidence": "government employees can now decide for themselves when to hang up on an AI agent"
+          },
+          {
+            "statement": "The AI app Pickle has seen a 50-fold increase in weekly users",
+            "evidence": "the AI agent app Pickle alone had about 1.17 million weekly users"
+          },
+          {
+            "statement": "AI agents are causing issues with public systems and caller satisfaction",
+            "evidence": "requests from ai agents are being dismissed out of hand , ignored , or blocked altogether"
+          }
+        ],
+        "why_it_matters": "South Korea's move highlights the challenges of managing AI in public services. As AI agents grow more capable, they're overwhelming human systems and creating new problems that require careful regulation.",
+        "elephant_take": "🐘 鼋 South Korea is trying to balance AI efficiency with human oversight. The government is giving workers leeway to cut ties with AI agents, but the system is still struggling to keep up with the speed of AI.",
+        "caveat": "The solution is not a simple ban, but a complex balancing act between AI capabilities and human needs.",
+        "who_should_care": [
+          "Public officials",
+          "AI developers",
+          "Tech companies",
+          "Regulators"
+        ],
+        "what_to_do": [
+          "Monitor AI system performance",
+          "Implement clear AI identification protocols",
+          "Train staff to handle AI interactions",
+          "Review legal responsibilities of AI agents"
+        ],
+        "sensitive": true
+      },
+      "quality": {
+        "approved": true,
+        "score": 95,
+        "issues": []
+      },
+      "links": {
+        "guide_url": "search-intent/pinecone-vector-database-pricing.html",
+        "guide_title": "Open the practical buyer guide",
+        "comparison_url": "comparison-lab.html",
+        "comparison_title": "Compare the strongest alternatives",
+        "review_url": "partner-offers/pinecone-vector-database.html",
+        "review_title": "Evaluate Pinecone for this workflow",
+        "elephant_url": "index.html?task=Explain%20what%20When%20AI%20agents%20call%2C%20South%20Korea%20says%20it%27s%20OK%20to%20hang%20up%20changes%20for%20my%20workflow%20and%20help%20me%20choose%20the%20right%20tools#build",
+        "offer_id": "pinecone"
+      }
+    },
+    {
+      "path": "news/2026/12/29/nvidia-s-biggest-startup-bets-since-2023-from-ai-labs-to-robots.html",
+      "created_at": "2027-01-01T07:37:11.405771+00:00",
+      "source": {
+        "title": "Nvidia’s biggest startup bets since 2023, from AI labs to robots",
+        "url": "https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments/",
+        "source": "TechCrunch AI",
+        "published_at": "2026-12-29T16:05:00+00:00",
+        "display_date": "Dec 29, 2026",
+        "category": "AI Business",
+        "description": "Over the last few years, Nvidia has used its ballooning fortunes to invest in more than 100 AI startups. Here are the semiconductor giant's largest investments.",
+        "related": {
+          "title": "Model the value of an AI subscription",
+          "url": "calculators/ai-software-roi-calculator.html",
+          "offer_id": ""
+        }
+      },
+      "article": {
+        "headline": "Nvidia's AI investments and their impact on the tech industry",
+        "summary": "Nvidia has invested heavily in AI startups since 2023, with significant investments in companies like OpenAI. These investments have helped accelerate the AI industry's growth, but also raised concerns about Nvidia's role in shaping the future of AI.",
+        "facts": [
+          {
+            "statement": "Nvidia has invested in over 100 AI startups since 2023",
+            "evidence": "Nvidia has used its ballooning fortunes to invest in more than 100 AI startups"
+          },
+          {
+            "statement": "Nvidia's investments have accelerated the AI industry's momentum",
+            "evidence": "high-performance gpus power the most influential technology companies in the"
+          },
+          {
+            "statement": "Nvidia has invested over $100 billion in OpenAI over time",
+            "evidence": "announced in september 2025 that it would invest up to $100 billion in openai over"
+          }
+        ],
+        "why_it_matters": "Nvidia's investments in AI startups have had a significant impact on the tech industry, accelerating the growth of AI and shaping its future. However, these investments also raise questions about the company's role in influencing the development of AI technology.",
+        "elephant_take": "🐘 鼋 Nvidia's AI investments are a double-edged sword, fueling innovation while raising concerns about its influence on the industry. The company's $100 billion bet on OpenAI is a bold move that could reshape the future of AI.",
+        "caveat": "The article highlights the potential risks and ethical implications of Nvidia's large-scale investments in AI startups.",
+        "who_should_care": [
+          "AI investors",
+          "Tech industry analysts",
+          "Regulators"
+        ],
+        "what_to_do": [
+          "Monitor Nvidia's investment strategies closely",
+          "Evaluate the impact of AI startups on the industry",
+          "Assess the ethical implications of large-scale AI investments"
+        ],
+        "sensitive": false
+      },
+      "quality": {
+        "approved": true,
+        "score": 95,
+        "issues": []
+      },
+      "links": {
+        "guide_url": "buyers-guides.html",
+        "guide_title": "Open the practical buyer guide",
+        "comparison_url": "comparison-lab.html",
+        "comparison_title": "Compare the strongest alternatives",
+        "review_url": "calculators/ai-software-roi-calculator.html",
+        "review_title": "Model the value of an AI subscription",
+        "elephant_url": "index.html?task=Explain%20what%20Nvidia%E2%80%99s%20biggest%20startup%20bets%20since%202023%2C%20from%20AI%20labs%20to%20robots%20changes%20for%20my%20workflow%20and%20help%20me%20choose%20the%20right%20tools#build",
+        "offer_id": ""
+      }
+    },
+    {
+      "path": "news/2026/12/29/ai-will-get-cheaper-to-use-and-pricier-to-build-in-2027.html",
+      "created_at": "2027-01-01T07:37:11.405771+00:00",
+      "source": {
+        "title": "AI will get cheaper to use, and pricier to build, in 2027",
+        "url": "https://techcrunch.com/2026/12/29/ai-will-get-cheaper-to-use-and-pricier-to-build-in-2027/",
+        "source": "TechCrunch AI",
+        "published_at": "2026-12-29T15:45:00+00:00",
+        "display_date": "Dec 29, 2026",
+        "category": "AI Tools & Products",
+        "description": "AI investors and founders predict cheaper intelligence, infrastructure consolidation, and pressure on frontier labs’ pricing power in 2027, reshaping how AI companies compete and where investors place their next bets.",
+        "related": {
+          "title": "Find the right AI tool for the job",
+          "url": "ai-tool-finder.html",
+          "offer_id": ""
+        }
+      },
+      "article": {
+        "headline": "AI Costs Shift in 2027: Cheaper to Use, More Expensive to Build",
+        "summary": "In 2027, AI will be cheaper to use but more expensive to build, reshaping competition and investment strategies. The Jevons paradox is losing steam as usage increases without matching revenue growth, while infrastructure costs rise due to supply shortages and rising interest rates.",
+        "facts": [
+          {
+            "statement": "AI will be cheaper to use in 2027",
+            "evidence": "AI will get cheaper to use, and pricier to build, in 2027"
+          },
+          {
+            "statement": "Infrastructure costs for AI will increase in 2027",
+            "evidence": "the AI buildout is getting more expensive amid increased GPU prices"
+          },
+          {
+            "statement": "AI usage growth may not match revenue growth in 2027",
+            "evidence": "token consumption has surged 89%, but overall token spending has remained flat"
+          }
+        ],
+        "why_it_matters": "The shift in AI costs could reshape how companies invest and compete. As AI becomes more affordable to use, businesses may question whether the high costs of building AI models are justified. This could lead to a slowdown in investment and a shift toward more accessible, open-source alternatives.",
+        "elephant_take": "🐘 鼋 The Jevons paradox is losing steam as AI usage grows without matching revenue gains. Enterprises are starting to question if the cost of top-tier models is worth it, while cheaper open-weight models may democratize AI access.",
+        "caveat": "The economic model for AI is still uncertain, with potential risks for companies relying on large capital expenditures.",
+        "who_should_care": [
+          "AI investors",
+          "Enterprise leaders",
+          "Infrastructure providers"
+        ],
+        "what_to_do": [
+          "Evaluate the cost-benefit of AI investments",
+          "Explore open-weight alternatives for cost efficiency",
+          "Monitor GPU prices and supply chain trends",
+          "Assess the ROI of high-end AI models"
+        ],
+        "sensitive": false
+      },
+      "quality": {
+        "approved": true,
+        "score": 95,
+        "issues": []
+      },
+      "links": {
+        "guide_url": "buyers-guides.html",
+        "guide_title": "Open the practical buyer guide",
+        "comparison_url": "comparison-lab.html",
+        "comparison_title": "Compare the strongest alternatives",
+        "review_url": "ai-tool-finder.html",
+        "review_title": "Find the right AI tool for the job",
+        "elephant_url": "index.html?task=Explain%20what%20AI%20will%20get%20cheaper%20to%20use%2C%20and%20pricier%20to%20build%2C%20in%202027%20changes%20for%20my%20workflow%20and%20help%20me%20choose%20the%20right%20tools#build",
+        "offer_id": ""
+      }
+    },
     {
       "path": "news/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange.html",
       "created_at": "2026-12-31T20:11:38.885597+00:00",
@@ -30898,6 +31096,24 @@
   ],
   "last_failures": [
     {
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1058674/claude-docs-slides-office-suite-ai-slop",
+      "reason": "quality gate rejected draft: a fact has no exact source evidence",
+      "at": "2027-01-01T07:37:11.405771+00:00",
+      "pipeline_version": "2"
+    },
+    {
+      "url": "https://techcrunch.com/2026/12/30/how-to-turn-off-ai-in-your-google-docs/",
+      "reason": "quality gate rejected draft: a fact has no exact source evidence",
+      "at": "2027-01-01T07:37:11.405771+00:00",
+      "pipeline_version": "2"
+    },
+    {
+      "url": "https://huggingface.co/blog/agentic-resource-discovery",
+      "reason": "quality gate rejected draft: a fact has no exact source evidence; a fact has no exact source evidence; hype language is present",
+      "at": "2027-01-01T07:37:11.405771+00:00",
+      "pipeline_version": "2"
+    },
+    {
       "url": "https://techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it/",
       "reason": "quality gate rejected draft: a fact has no exact source evidence",
       "at": "2026-12-31T20:11:38.885597+00:00",
@@ -30934,30 +31150,6 @@
       "pipeline_version": "2"
     },
     {
-      "url": "https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments/",
-      "reason": "quality gate rejected draft: a fact has no exact source evidence; a fact has no exact source evidence",
-      "at": "2026-12-31T07:17:31.769353+00:00",
-      "pipeline_version": "2"
-    },
-    {
-      "url": "https://the-decoder.com/when-ai-agents-call-south-korea-says-its-ok-to-hang-up/",
-      "reason": "quality gate rejected draft: a fact has no exact source evidence; a fact has no exact source evidence",
-      "at": "2026-12-30T19:53:22.052995+00:00",
-      "pipeline_version": "2"
-    },
-    {
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1058674/claude-docs-slides-office-suite-ai-slop",
-      "reason": "quality gate rejected draft: a fact has no exact source evidence",
-      "at": "2026-12-30T19:53:22.052995+00:00",
-      "pipeline_version": "2"
-    },
-    {
-      "url": "https://techcrunch.com/2026/12/30/how-to-turn-off-ai-in-your-google-docs/",
-      "reason": "quality gate rejected draft: a fact has no exact source evidence",
-      "at": "2026-12-30T19:53:22.052995+00:00",
-      "pipeline_version": "2"
-    },
-    {
       "url": "https://the-decoder.com/anthropic-apologizes-for-secretly-collecting-claude-users-device-data-and-says-its-deleting-it/",
       "reason": "quality gate rejected draft: a fact has no exact source evidence; a fact has no exact source evidence",
       "at": "2026-12-30T07:13:25.541551+00:00",
@@ -30978,12 +31170,6 @@
     {
       "url": "https://the-decoder.com/someone-may-have-proved-part-of-the-grand-unified-theory-of-mathematics-with-ai/",
       "reason": "quality gate rejected draft: a fact has no exact source evidence; a fact has no exact source evidence; Elephant commentary is not specific to this story",
-      "at": "2026-12-29T20:27:43.729160+00:00",
-      "pipeline_version": "2"
-    },
-    {
-      "url": "https://techcrunch.com/2026/12/29/ai-will-get-cheaper-to-use-and-pricier-to-build-in-2027/",
-      "reason": "quality gate rejected draft: Elephant commentary is not specific to this story",
       "at": "2026-12-29T20:27:43.729160+00:00",
       "pipeline_version": "2"
     },
