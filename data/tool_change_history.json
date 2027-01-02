@@ -1,10 +1,55 @@
 {
   "coverage": {
     "scheduled_checks": 75,
-    "successful_checks": 63,
+    "successful_checks": 64,
     "tracked_sources": 240
   },
   "events": [
+    {
+      "detected_on": "2027-01-02",
+      "id": "7c68a5ecd2582800",
+      "kind": "pricing or plan",
+      "message": "A repeated vendor-source observation indicates a pricing or plan change. Recheck the current details before deciding or purchasing.",
+      "source_url": "https://contentstudio.io",
+      "tool_id": "contentstudio",
+      "tool_name": "ContentStudio"
+    },
+    {
+      "detected_on": "2027-01-02",
+      "id": "a4896f30d2cf6dcf",
+      "kind": "pricing or plan",
+      "message": "A repeated vendor-source observation indicates a pricing or plan change. Recheck the current details before deciding or purchasing.",
+      "source_url": "https://jenni.ai",
+      "tool_id": "jenni-ai",
+      "tool_name": "Jenni AI"
+    },
+    {
+      "detected_on": "2027-01-02",
+      "id": "3d3f7d1f1d4f1f06",
+      "kind": "availability",
+      "message": "A repeated vendor-source observation indicates a availability change. Recheck the current details before deciding or purchasing.",
+      "source_url": "https://listnr.tech",
+      "tool_id": "listnr",
+      "tool_name": "Listnr"
+    },
+    {
+      "detected_on": "2027-01-02",
+      "id": "eb97a87911bac55a",
+      "kind": "availability",
+      "message": "A repeated vendor-source observation indicates a availability change. Recheck the current details before deciding or purchasing.",
+      "source_url": "https://murf.ai",
+      "tool_id": "murf-studio",
+      "tool_name": "Murf Studio"
+    },
+    {
+      "detected_on": "2027-01-02",
+      "id": "e4840ac0ee0ec09e",
+      "kind": "availability",
+      "message": "A repeated vendor-source observation indicates a availability change. Recheck the current details before deciding or purchasing.",
+      "source_url": "https://murf.ai",
+      "tool_id": "murf-ai",
+      "tool_name": "Murf AI"
+    },
     {
       "detected_on": "2027-01-01",
       "id": "169d2d917430977c",
@@ -1759,54 +1804,9 @@
       "source_url": "https://veed.io",
       "tool_id": "veed-io",
       "tool_name": "Veed.io"
-    },
-    {
-      "detected_on": "2026-11-23",
-      "id": "7e9e1e86440c7c07",
-      "kind": "pricing or plan",
-      "message": "A repeated vendor-source observation indicates a pricing or plan change. Recheck the current details before deciding or purchasing.",
-      "source_url": "https://wellsaidlabs.com",
-      "tool_id": "wellsaid-labs",
-      "tool_name": "WellSaid Labs"
-    },
-    {
-      "detected_on": "2026-11-23",
-      "id": "4e45a89a8d0b93e8",
-      "kind": "pricing or plan",
-      "message": "A repeated vendor-source observation indicates a pricing or plan change. Recheck the current details before deciding or purchasing.",
-      "source_url": "https://elevenlabs.io/",
-      "tool_id": "elevenlabs",
-      "tool_name": "ElevenLabs"
-    },
-    {
-      "detected_on": "2026-11-23",
-      "id": "f3d273262002d722",
-      "kind": "pricing or plan",
-      "message": "A repeated vendor-source observation indicates a pricing or plan change. Recheck the current details before deciding or purchasing.",
-      "source_url": "https://www.close.com/partners/partner-program-agreement",
-      "tool_id": "close",
-      "tool_name": "Close"
-    },
-    {
-      "detected_on": "2026-11-23",
-      "id": "b4508ee3712a8628",
-      "kind": "pricing or plan",
-      "message": "A repeated vendor-source observation indicates a pricing or plan change. Recheck the current details before deciding or purchasing.",
-      "source_url": "https://typecast.ai",
-      "tool_id": "typecast",
-      "tool_name": "Typecast"
-    },
-    {
-      "detected_on": "2026-11-23",
-      "id": "c7cb431db5b743d8",
-      "kind": "pricing or plan",
-      "message": "A repeated vendor-source observation indicates a pricing or plan change. Recheck the current details before deciding or purchasing.",
-      "source_url": "https://www.mrpeasy.com/",
-      "tool_id": "mrpeasy",
-      "tool_name": "MRPeasy"
     }
   ],
   "method": "two-consecutive-observation vendor-source monitor",
-  "updated_at": "2027-01-01",
+  "updated_at": "2027-01-02",
   "version": 1
 }
