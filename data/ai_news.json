@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2027-01-01T20:28:06.163099+00:00",
+  "updated_at": "2027-01-02T07:03:57.127049+00:00",
   "items": [
     {
       "title": "Hackers had a busy holiday season as AI made cyberattacks cheaper and easier to automate",
@@ -114,7 +114,8 @@
         "title": "Model the value of an AI subscription",
         "url": "calculators/ai-software-roi-calculator.html",
         "offer_id": ""
-      }
+      },
+      "archive_url": "news/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didn-t-make-it.html"
     },
     {
       "title": "Claude made a biology problem more complicated than it needed to be, critics say",
@@ -152,20 +153,6 @@
       "display_date": "Dec 31, 2026",
       "category": "AI Tools & Products",
       "description": "",
-      "related": {
-        "title": "Evaluate Pinecone for this workflow",
-        "url": "partner-offers/pinecone-vector-database.html",
-        "offer_id": "pinecone"
-      }
-    },
-    {
-      "title": "Claude’s office suite is a logical step toward workplace slopification",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1058674/claude-docs-slides-office-suite-ai-slop",
-      "source": "The Verge AI",
-      "published_at": "2026-12-30T16:07:27+00:00",
-      "display_date": "Dec 30, 2026",
-      "category": "Models & LLMs",
-      "description": "Claude's version of Google Docs makes perfect sense. If you spend a lot of time with Claude at work, and I know people who do, then why not have a handy place to build shareable documents right alongside the chatbot? But something slippery nagged at me as I tried using Claude's office suite over the […]",
       "related": {
         "title": "Evaluate Pinecone for this workflow",
         "url": "partner-offers/pinecone-vector-database.html",
@@ -517,6 +504,20 @@
         "title": "Find the right AI tool for the job",
         "url": "ai-tool-finder.html",
         "offer_id": ""
+      }
+    },
+    {
+      "title": "Phonon gets smaller: open-sourcing three Text-to-Speech models from 12 MB to 22 MB",
+      "url": "https://huggingface.co/blog/phonon-small",
+      "source": "Hugging Face",
+      "published_at": "2026-12-15T00:00:00+00:00",
+      "display_date": "Dec 15, 2026",
+      "category": "Models & LLMs",
+      "description": "",
+      "related": {
+        "title": "Evaluate ElevenLabs for this workflow",
+        "url": "partner-offers/elevenlabs-ai-voice.html",
+        "offer_id": "elevenlabs"
       }
     }
   ]

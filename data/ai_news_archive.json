@@ -1,7 +1,72 @@
 {
   "version": 1,
-  "updated_at": "2027-01-01T20:28:10.072145+00:00",
+  "updated_at": "2027-01-02T07:04:29.720997+00:00",
   "articles": [
+    {
+      "path": "news/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didn-t-make-it.html",
+      "created_at": "2027-01-02T07:04:29.720997+00:00",
+      "source": {
+        "title": "The AI graveyard: a running list of projects and startups that didn’t make it",
+        "url": "https://techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it/",
+        "source": "TechCrunch AI",
+        "published_at": "2026-12-31T18:30:00+00:00",
+        "display_date": "Dec 31, 2026",
+        "category": "AI Business",
+        "description": "From Apple's repeatedly delayed Siri AI to OpenAI's messy \"super app\" launch, here's a look at the AI projects that shut down or missed expectations.",
+        "related": {
+          "title": "Model the value of an AI subscription",
+          "url": "calculators/ai-software-roi-calculator.html",
+          "offer_id": ""
+        }
+      },
+      "article": {
+        "headline": "AI Startups and Projects Face Shutdown as Industry Struggles",
+        "summary": "The AI industry is witnessing a wave of shutdowns and reevaluations as companies struggle with technical challenges, funding issues, and market demands. Notable examples include the bankruptcy of Character.ai and the closure of OpenAI-backed Mem.",
+        "facts": [
+          {
+            "statement": "Several AI startups have shut down or pivoted due to financial and technical challenges.",
+            "evidence": "The AI graveyard: a running list of projects and startups that didn’t make it"
+          },
+          {
+            "statement": "A 2025 report highlights that 42% of companies abandon AI initiatives before production.",
+            "evidence": "According to a 2025 report from S&P Global Market Intelligence"
+          },
+          {
+            "statement": "Google discontinued its experimental AI app builder Opal after a year-long experiment.",
+            "evidence": "Google discontinued Opal on November 17, 2026"
+          }
+        ],
+        "why_it_matters": "The AI industry is experiencing a high rate of failure, with many projects failing to meet expectations. This highlights the challenges of developing and scaling AI technologies, as well as the importance of sustainable business models in the field.",
+        "elephant_take": "🐘 鼋 The AI graveyard is a reminder that even with big budgets and ambitious goals, not every project will succeed. It's a cautionary tale for investors and developers alike.",
+        "caveat": "The data is based on a 2025 report and may not reflect the full picture of the AI industry's challenges.",
+        "who_should_care": [
+          "AI Investors",
+          "Tech Companies",
+          "Startups"
+        ],
+        "what_to_do": [
+          "Conduct thorough market research before launching an AI project",
+          "Ensure sustainable funding and business models for AI initiatives",
+          "Monitor technical feasibility and scalability of AI solutions"
+        ],
+        "sensitive": false
+      },
+      "quality": {
+        "approved": true,
+        "score": 95,
+        "issues": []
+      },
+      "links": {
+        "guide_url": "buyers-guides.html",
+        "guide_title": "Open the practical buyer guide",
+        "comparison_url": "comparison-lab.html",
+        "comparison_title": "Compare the strongest alternatives",
+        "review_url": "calculators/ai-software-roi-calculator.html",
+        "review_title": "Model the value of an AI subscription",
+        "elephant_url": "index.html?task=Explain%20what%20The%20AI%20graveyard%3A%20a%20running%20list%20of%20projects%20and%20startups%20that%20didn%E2%80%99t%20make%20it%20changes%20for%20my%20workflow%20and%20help%20me%20choose%20the%20right%20tools#build",
+        "offer_id": ""
+      }
+    },
     {
       "path": "news/2027/01/01/anthropic-says-it-unintentionally-sent-chat-and-location-data-to-a-third-party.html",
       "created_at": "2027-01-01T20:28:10.072145+00:00",
@@ -31162,6 +31227,36 @@
   ],
   "last_failures": [
     {
+      "url": "https://the-decoder.com/claude-made-a-biology-problem-more-complicated-than-it-needed-to-be-critics-say/",
+      "reason": "",
+      "at": "2027-01-02T07:04:29.720997+00:00",
+      "pipeline_version": "2"
+    },
+    {
+      "url": "https://the-decoder.com/changing-one-word-flips-ai-detector-pangrams-verdict-from-100-percent-ai-to-fully-human/",
+      "reason": "",
+      "at": "2027-01-02T07:04:29.720997+00:00",
+      "pipeline_version": "2"
+    },
+    {
+      "url": "https://huggingface.co/blog/agentic-resource-discovery",
+      "reason": "quality gate rejected draft: hype language is present",
+      "at": "2027-01-02T07:04:29.720997+00:00",
+      "pipeline_version": "2"
+    },
+    {
+      "url": "https://techcrunch.com/2026/12/30/how-to-turn-off-ai-in-your-google-docs/",
+      "reason": "quality gate rejected draft: a fact has no exact source evidence",
+      "at": "2027-01-02T07:04:29.720997+00:00",
+      "pipeline_version": "2"
+    },
+    {
+      "url": "https://www.theverge.com/games/1063188/sony-playstation-policy-update-ai-training",
+      "reason": "quality gate rejected draft: a fact has no exact source evidence",
+      "at": "2027-01-02T07:04:29.720997+00:00",
+      "pipeline_version": "2"
+    },
+    {
       "url": "https://the-decoder.com/hackers-had-a-busy-holiday-season-as-ai-made-cyberattacks-cheaper-and-easier-to-automate/",
       "reason": "quality gate rejected draft: a fact has no exact source evidence",
       "at": "2027-01-01T20:28:10.072145+00:00",
@@ -31195,36 +31290,6 @@
       "url": "https://www.theverge.com/ai-artificial-intelligence/1058674/claude-docs-slides-office-suite-ai-slop",
       "reason": "quality gate rejected draft: a fact has no exact source evidence",
       "at": "2027-01-01T07:37:11.405771+00:00",
-      "pipeline_version": "2"
-    },
-    {
-      "url": "https://techcrunch.com/2026/12/30/how-to-turn-off-ai-in-your-google-docs/",
-      "reason": "quality gate rejected draft: a fact has no exact source evidence",
-      "at": "2027-01-01T07:37:11.405771+00:00",
-      "pipeline_version": "2"
-    },
-    {
-      "url": "https://huggingface.co/blog/agentic-resource-discovery",
-      "reason": "quality gate rejected draft: a fact has no exact source evidence; a fact has no exact source evidence; hype language is present",
-      "at": "2027-01-01T07:37:11.405771+00:00",
-      "pipeline_version": "2"
-    },
-    {
-      "url": "https://techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it/",
-      "reason": "quality gate rejected draft: a fact has no exact source evidence",
-      "at": "2026-12-31T20:11:38.885597+00:00",
-      "pipeline_version": "2"
-    },
-    {
-      "url": "https://the-decoder.com/claude-made-a-biology-problem-more-complicated-than-it-needed-to-be-critics-say/",
-      "reason": "quality gate rejected draft: a fact has no exact source evidence",
-      "at": "2026-12-31T20:11:38.885597+00:00",
-      "pipeline_version": "2"
-    },
-    {
-      "url": "https://the-decoder.com/changing-one-word-flips-ai-detector-pangrams-verdict-from-100-percent-ai-to-fully-human/",
-      "reason": "quality gate rejected draft: a fact has no exact source evidence; a fact has no exact source evidence",
-      "at": "2026-12-31T20:11:38.885597+00:00",
       "pipeline_version": "2"
     },
     {
@@ -31266,12 +31331,6 @@
     {
       "url": "https://the-decoder.com/someone-may-have-proved-part-of-the-grand-unified-theory-of-mathematics-with-ai/",
       "reason": "quality gate rejected draft: a fact has no exact source evidence; a fact has no exact source evidence; Elephant commentary is not specific to this story",
-      "at": "2026-12-29T20:27:43.729160+00:00",
-      "pipeline_version": "2"
-    },
-    {
-      "url": "https://www.theverge.com/games/1063188/sony-playstation-policy-update-ai-training",
-      "reason": "quality gate rejected draft: a fact has no exact source evidence",
       "at": "2026-12-29T20:27:43.729160+00:00",
       "pipeline_version": "2"
     },
